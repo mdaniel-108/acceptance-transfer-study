@@ -1,0 +1,25 @@
+,aoje_participant,aoje_problem
+tokens | sgd,0.0112,0.0072
+tokens | bnb,-0.0037,0.0038
+tokens | svd_gb,0.0237,0.1338
+structure | lr,0.0619,0.0701
+structure | rf,0.4322,0.3448
+structure | et,-0.2316,-0.2818
+structure | gb,-0.0006,0.1074
+structure | mlp,-0.0176,-0.0116
+execution | lr,-0.0805,0.1778
+execution | rf,0.4099,0.1894
+execution | et,-0.8426,-0.475
+execution | gb,0.5841,0.6711
+execution | mlp,0.7623,0.2726
+process | lr,-0.1752,-0.1746
+process | rf,0.1212,0.2328
+process | et,0.3045,0.3785
+process | gb,0.1258,0.2154
+process | mlp,0.454,0.256
+code_emb | lr,-0.1756,0.1158
+code_emb | gb,-0.3382,-0.2251
+code_emb | mlp,0.0388,0.0927
+code_emb+statement | lr,0.3251,0.0044
+code_emb+statement | gb,0.3305,0.2216
+code_emb+statement | mlp,0.1805,0.0937

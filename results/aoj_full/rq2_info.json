@@ -1,0 +1,34 @@
+{
+  "pck_origin_problems": 37,
+  "pck_origin_submissions": 9216,
+  "pck_problem_accepted_range": [
+    0.0979,
+    0.6
+  ],
+  "aoj_problems_in_range": 980,
+  "aoj_submissions_in_range": 247297,
+  "token_params": {
+    "alpha": 0.0001
+  },
+  "gb_params": {
+    "max_depth": 3,
+    "max_iter": 300
+  },
+  "aoj_unseen_problem_control": {
+    "token_sgd": {
+      "roc_auc_all": 0.6549,
+      "roc_auc_matched": 0.6181,
+      "within_matched": 0.6162
+    },
+    "struct_gb": {
+      "roc_auc_all": 0.6267,
+      "roc_auc_matched": 0.5831,
+      "within_matched": 0.5703
+    },
+    "problem_rate": {
+      "roc_auc_all": 0.4995,
+      "roc_auc_matched": 0.4989,
+      "within_matched": 0.5
+    }
+  }
+}

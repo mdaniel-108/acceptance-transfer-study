@@ -1,0 +1,32 @@
+"""Locations of the inputs and work files. None of the private inputs is in this repository; set the environment
+variables to run the pipeline on a machine that holds the data (see README, "What is not included").
+
+Project CodeNet is public (https://github.com/IBM/Project_CodeNet); the contest records are private."""
+import os
+
+_ROOT = os.environ.get("ACCEPT_DATA_ROOT", "/data/acceptance")
+
+# Project CodeNet (public): the extracted metadata folder and the full archive
+CODENET = os.environ.get("ACCEPT_CODENET", os.path.join(_ROOT, "codenet", "Project_CodeNet"))
+CODENET_TAR = os.environ.get("ACCEPT_CODENET_TAR", os.path.join(_ROOT, "codenet", "Project_CodeNet.tar.gz"))
+# list of CodeNet problems excluded because an earlier project used them (CSV with a problem_id column)
+EXCLUDED_PROBLEMS = os.environ.get("ACCEPT_EXCLUDED_PROBLEMS", os.path.join(_ROOT, "codenet", "excluded_problems.csv"))
+
+# work files: extracted code, feature caches, predictions, sandbox inputs and outputs (not released)
+WORK = os.environ.get("ACCEPT_WORK", os.path.join(_ROOT, "work"))
+WORK_CN = os.environ.get("ACCEPT_WORK_CN", os.path.join(WORK, "cn"))
+# the same folders as seen from inside WSL, where the sandbox runs
+WORK_WSL = os.environ.get("ACCEPT_WORK_WSL", WORK)
+WORK_CN_WSL = os.environ.get("ACCEPT_WORK_CN_WSL", WORK_CN)
+
+# PCK 2026 contest (private): judge submissions with code, audit linkage table, platform records, problem
+# statements and their sample cases (contest copyright)
+PCK_DATA = os.environ.get("ACCEPT_PCK_DATA", os.path.join(_ROOT, "pck2026", "judge"))
+PCK_LINKAGE = os.environ.get("ACCEPT_PCK_LINKAGE", os.path.join(_ROOT, "pck2026", "audit", "submission_linkage.csv"))
+PCK_RECORDS = os.environ.get("ACCEPT_PCK_RECORDS", os.path.join(_ROOT, "pck2026", "platform_records.zip"))
+PCK_STATEMENTS = os.environ.get("ACCEPT_PCK_STATEMENTS", os.path.join(_ROOT, "pck2026", "statements"))
+PCK_SAMPLE_TESTS = os.environ.get("ACCEPT_PCK_SAMPLE_TESTS", os.path.join(_ROOT, "pck2026", "sample_tests.json"))
+
+# frozen code model (Hugging Face cache, offline)
+HF_HOME = os.environ.get("ACCEPT_HF_HOME", os.path.join(_ROOT, "hf"))
+QWEN_DIR = os.environ.get("ACCEPT_QWEN_DIR", os.path.join(HF_HOME, "hub", "models--Qwen--Qwen2.5-Coder-0.5B", "snapshots", "main"))

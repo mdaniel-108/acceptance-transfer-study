@@ -1,0 +1,39 @@
+setting,model,kind,n,roc_auc,lo,hi,within_problem_auc,cal_slope,share_replicates_above_0
+participant,AI-log,level,1047,0.6611,0.5832,0.7404,0.647,0.7869,
+participant,process + AI-log,level,1047,0.7493,0.6779,0.8114,0.7075,1.1187,
+participant,setting (all groups),level,1047,0.7288,0.6397,0.8034,0.6987,0.8491,
+participant,process + AI-log + setting,level,1047,0.789,0.72,0.845,0.7722,1.0551,
+participant,process + AI-log + stage,level,1047,0.7938,0.7232,0.8495,0.7767,1.0062,
+participant,process + AI-log + pdf,level,1047,0.7433,0.6723,0.8073,0.7021,1.109,
+participant,process + AI-log + route,level,1047,0.7426,0.6736,0.8049,0.7029,1.0353,
+participant,process + AI-log + thread,level,1047,0.7432,0.6722,0.8059,0.6955,1.1134,
+participant,execution,level,1047,0.7825,0.6804,0.8692,0.7077,1.0857,
+participant,execution + process + AI-log,level,1047,0.8797,0.8085,0.9323,0.8188,1.0547,
+participant,execution + process + AI-log + setting,level,1047,0.899,0.8406,0.9439,0.8623,1.137,
+participant,process + AI-log + setting minus process + AI-log,difference,1047,0.0397,-0.0027,0.0892,,,0.966
+participant,setting (all groups) minus AI-log,difference,1047,0.0677,-0.0332,0.1675,,,0.912
+participant,process + AI-log + stage minus process + AI-log,difference,1047,0.0445,0.0038,0.0944,,,0.9825
+participant,process + AI-log + pdf minus process + AI-log,difference,1047,-0.0059,-0.0184,0.0034,,,0.1085
+participant,process + AI-log + route minus process + AI-log,difference,1047,-0.0067,-0.0252,0.0109,,,0.2035
+participant,process + AI-log + thread minus process + AI-log,difference,1047,-0.006,-0.0204,0.0037,,,0.1165
+participant,execution + process + AI-log + setting minus execution + process + AI-log,difference,1047,0.0193,-0.005,0.0501,,,0.949
+participant,execution + process + AI-log minus execution,difference,1047,0.0972,0.0405,0.1762,,,0.9995
+problem,AI-log,level,1047,0.6448,0.5559,0.7319,0.6563,0.6691,
+problem,process + AI-log,level,1047,0.7184,0.6386,0.7889,0.7228,0.9354,
+problem,setting (all groups),level,1047,0.7399,0.6362,0.826,0.7529,0.8671,
+problem,process + AI-log + setting,level,1047,0.7499,0.6674,0.8235,0.7818,0.9712,
+problem,process + AI-log + stage,level,1047,0.7578,0.6787,0.8292,0.7927,1.0556,
+problem,process + AI-log + pdf,level,1047,0.7213,0.6431,0.792,0.7281,0.9555,
+problem,process + AI-log + route,level,1047,0.7158,0.637,0.7833,0.7233,0.9169,
+problem,process + AI-log + thread,level,1047,0.7203,0.6412,0.7908,0.727,0.9542,
+problem,execution,level,1047,0.7492,0.6485,0.8469,0.73,0.7044,
+problem,execution + process + AI-log,level,1047,0.8717,0.8053,0.9236,0.826,1.1293,
+problem,execution + process + AI-log + setting,level,1047,0.8926,0.8438,0.9349,0.8745,1.1042,
+problem,process + AI-log + setting minus process + AI-log,difference,1047,0.0315,-0.0032,0.0751,,,0.9575
+problem,setting (all groups) minus AI-log,difference,1047,0.095,-0.01,0.198,,,0.9595
+problem,process + AI-log + stage minus process + AI-log,difference,1047,0.0394,0.0068,0.0815,,,0.99
+problem,process + AI-log + pdf minus process + AI-log,difference,1047,0.0029,-0.0023,0.0094,,,0.87
+problem,process + AI-log + route minus process + AI-log,difference,1047,-0.0026,-0.0203,0.0116,,,0.366
+problem,process + AI-log + thread minus process + AI-log,difference,1047,0.0019,-0.0084,0.0119,,,0.6625
+problem,execution + process + AI-log + setting minus execution + process + AI-log,difference,1047,0.0209,0.0005,0.0517,,,0.9785
+problem,execution + process + AI-log minus execution,difference,1047,0.1225,0.0574,0.2085,,,1.0

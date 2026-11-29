@@ -1,0 +1,91 @@
+{
+  "identity_probe_accuracy_100_problems": {
+    "tokens": 0.9808,
+    "structure": 0.4436
+  },
+  "identity_probe_chance": 0.01,
+  "per_problem_unseen": [
+    {
+      "model": "token_sgd",
+      "problems": 1433,
+      "share_above_0_5": 0.956,
+      "auc_quantiles": {
+        "0.1": 0.538,
+        "0.25": 0.58,
+        "0.5": 0.629,
+        "0.75": 0.683,
+        "0.9": 0.733
+      },
+      "spearman": {
+        "acc": {
+          "rho": 0.343,
+          "lo": 0.294,
+          "hi": 0.389
+        },
+        "n": {
+          "rho": 0.011,
+          "lo": -0.042,
+          "hi": 0.07
+        },
+        "users": {
+          "rho": 0.281,
+          "lo": 0.23,
+          "hi": 0.33
+        },
+        "stmt": {
+          "rho": -0.135,
+          "lo": -0.187,
+          "hi": -0.081
+        },
+        "code_len": {
+          "rho": -0.213,
+          "lo": -0.263,
+          "hi": -0.16
+        }
+      }
+    },
+    {
+      "model": "struct_gb",
+      "problems": 1433,
+      "share_above_0_5": 0.853,
+      "auc_quantiles": {
+        "0.1": 0.481,
+        "0.25": 0.528,
+        "0.5": 0.579,
+        "0.75": 0.634,
+        "0.9": 0.69
+      },
+      "spearman": {
+        "acc": {
+          "rho": 0.249,
+          "lo": 0.197,
+          "hi": 0.299
+        },
+        "n": {
+          "rho": 0.085,
+          "lo": 0.03,
+          "hi": 0.137
+        },
+        "users": {
+          "rho": 0.246,
+          "lo": 0.196,
+          "hi": 0.298
+        },
+        "stmt": {
+          "rho": -0.044,
+          "lo": -0.095,
+          "hi": 0.008
+        },
+        "code_len": {
+          "rho": -0.194,
+          "lo": -0.243,
+          "hi": -0.141
+        }
+      }
+    }
+  ],
+  "learning_curve_test": {
+    "test_problems": 286,
+    "test_submissions": 71527
+  }
+}

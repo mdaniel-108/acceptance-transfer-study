@@ -1,0 +1,50 @@
+{
+  "rule": "comments and whitespace removed; char 5-gram TF-IDF (hashed 2^22, streaming smooth IDF over AOJ+PCK); cosine >= 0.90",
+  "aoj_n": 360598,
+  "pck_n": 1047,
+  "pck_vs_aoj": {
+    "pairs": 0,
+    "pck_submissions_with_aoj_near_duplicate": 0,
+    "pck_problems_involved": 0,
+    "aoj_submissions_involved": 0,
+    "aoj_problems_involved": 0,
+    "best_similarity_quantiles": {
+      "0.5": 0.2476,
+      "0.9": 0.4071,
+      "0.99": 0.6304,
+      "1.0": 0.8848
+    },
+    "pck_submissions_best_at_least": {
+      "0.5": 33,
+      "0.7": 4,
+      "0.8": 2,
+      "0.9": 0
+    }
+  },
+  "aoj_within_problem": {
+    "pairs": 479665,
+    "pairs_between_different_users": 51016,
+    "submissions_in_a_pair": 216594,
+    "submissions_in_a_cross_user_pair": 16739,
+    "problems_with_a_cross_user_pair": 1246
+  },
+  "aoj_exact_across_problems": {
+    "distinct_codes_in_more_than_one_problem": 574,
+    "submissions_involved": 1770,
+    "median_normalized_length": 475.0,
+    "users_involved": 675
+  },
+  "purge_effect": {
+    "repeats": 1,
+    "bootstrap_replicates": 500,
+    "parameters": "modal RQ1 choice per setting",
+    "random": {
+      "training_rows_purged_per_fold_mean": 5796.0,
+      "training_rows_per_fold_mean": 288478.4
+    },
+    "participant": {
+      "training_rows_purged_per_fold_mean": 4814.8,
+      "training_rows_per_fold_mean": 288478.4
+    }
+  }
+}

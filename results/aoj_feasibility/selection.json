@@ -1,0 +1,125 @@
+{
+  "rule": {
+    "languages": [
+      "C",
+      "C++",
+      "Java"
+    ],
+    "min_submissions": 100,
+    "min_users": 30,
+    "accepted_share": [
+      0.05,
+      0.95
+    ],
+    "cap_per_problem": 300,
+    "seed": 20261128,
+    "earlier_problems_excluded": true
+  },
+  "aizu_problems": 2534,
+  "excluded_earlier": 60,
+  "no_metadata": 0,
+  "ineligible": 1032,
+  "eligible_problems": 1433,
+  "selected_submissions": 360598,
+  "selected_users": 14106,
+  "accepted_share": 0.5107,
+  "status": [
+    [
+      "Accepted",
+      184141
+    ],
+    [
+      "Wrong Answer",
+      104226
+    ],
+    [
+      "Time Limit Exceeded",
+      21317
+    ],
+    [
+      "Runtime Error",
+      20033
+    ],
+    [
+      "Compile Error",
+      19800
+    ],
+    [
+      "Memory Limit Exceeded",
+      6185
+    ],
+    [
+      "WA: Presentation Error",
+      4834
+    ],
+    [
+      "Output Limit Exceeded",
+      62
+    ]
+  ],
+  "language": [
+    [
+      "C++",
+      288559
+    ],
+    [
+      "C",
+      40378
+    ],
+    [
+      "Java",
+      31661
+    ]
+  ],
+  "users_with_ge5_problems": 5236,
+  "years": [
+    [
+      2009,
+      1259
+    ],
+    [
+      2010,
+      7997
+    ],
+    [
+      2011,
+      20013
+    ],
+    [
+      2012,
+      26910
+    ],
+    [
+      2013,
+      31560
+    ],
+    [
+      2014,
+      35581
+    ],
+    [
+      2015,
+      42876
+    ],
+    [
+      2016,
+      54442
+    ],
+    [
+      2017,
+      54151
+    ],
+    [
+      2018,
+      45154
+    ],
+    [
+      2019,
+      25236
+    ],
+    [
+      2020,
+      15419
+    ]
+  ]
+}

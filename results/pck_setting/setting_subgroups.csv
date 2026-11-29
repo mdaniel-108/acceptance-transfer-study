@@ -1,0 +1,9 @@
+subgroup,n,accepted,participants,problems,execution,process + AI-log,execution + process + AI-log + setting
+highest unlocked stage on the problem: none (no attempt yet),195,51,13,13,0.746 (0.503-0.940),0.770 (0.610-0.857),0.923 (0.799-0.989)
+highest unlocked stage on the problem: 1,410,59,20,13,0.812 (0.648-0.922),0.757 (0.564-0.905),0.958 (0.909-0.989)
+highest unlocked stage on the problem: 2 or more,442,128,20,13,0.699 (0.602-0.833),0.645 (0.519-0.747),0.793 (0.699-0.885)
+route: no AI-derived code,95,43,14,12,0.767 (0.529-1.000),0.684 (0.478-0.828),0.916 (0.742-1.000)
+route: copy-paste,827,160,21,13,0.758 (0.659-0.851),0.718 (0.618-0.798),0.892 (0.834-0.934)
+route: Apply,125,35,10,13,0.745 (0.592-0.915),0.611 (0.445-0.816),0.826 (0.639-0.970)
+"AI-derived, match from the same problem's thread",802,167,21,13,0.749 (0.658-0.843),0.701 (0.601-0.790),0.882 (0.823-0.934)
+"AI-derived, match from another problem's thread",150,28,12,12,0.800 (0.522-0.960),0.723 (0.522-0.845),0.892 (0.655-0.992)

@@ -1,0 +1,7 @@
+split,model,train_n,test_n,roc_auc,within_problem_auc
+time (problems shared),token_sgd,274851,40693,0.6005,0.5569
+time (problems shared),struct_gb,274851,40693,0.5754,0.531
+time + unseen problem,token_sgd,139037,20905,0.5424,0.5548
+time + unseen problem,struct_gb,139037,20905,0.5784,0.5205
+"time, new users only",token_sgd,274851,30459,0.6033,0.5689
+"time, new users only",struct_gb,274851,30459,0.5536,0.5207

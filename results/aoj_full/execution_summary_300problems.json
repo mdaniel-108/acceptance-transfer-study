@@ -1,0 +1,16 @@
+{
+  "aoj": {
+    "n": 30000,
+    "compile_ok": 0.9438,
+    "all_pass": 0.7169,
+    "accepted_given_all_pass": 0.5922,
+    "accepted_given_not_all_pass": 0.2778
+  },
+  "pck": {
+    "n": 1047,
+    "compile_ok": 0.9265,
+    "all_pass": 0.3553,
+    "accepted_given_all_pass": 0.4328,
+    "accepted_given_not_all_pass": 0.1141
+  }
+}

@@ -1,0 +1,25 @@
+,aoje_to_pck
+tokens | sgd,0.0059
+tokens | bnb,0.0097
+tokens | svd_gb,0.0951
+structure | lr,0.0645
+structure | rf,0.3144
+structure | et,-0.2234
+structure | gb,0.1164
+structure | mlp,-0.0275
+execution | lr,0.0473
+execution | rf,0.1734
+execution | et,-0.3643
+execution | gb,0.6981
+execution | mlp,0.2644
+process | lr,-0.1723
+process | rf,0.2731
+process | et,0.3917
+process | gb,0.1587
+process | mlp,0.2561
+code_emb | lr,0.12
+code_emb | gb,-0.1871
+code_emb | mlp,0.1045
+code_emb+statement | lr,0.0137
+code_emb+statement | gb,0.222
+code_emb+statement | mlp,0.0831

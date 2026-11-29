@@ -1,0 +1,36 @@
+analysis,model,kind,n,roc_auc,lo,hi,within_problem_auc,cal_slope,mean_prediction,target_accepted_share,share_replicates_above_0
+atcoder_e_participant,execution,level,138700,0.6394,0.6312,0.6494,0.6483,1.0096,0.5284,0.5285,
+atcoder_e_participant,execution+structure,level,138700,0.7381,0.728,0.7478,0.6868,1.0617,0.5287,0.5285,
+atcoder_e_participant,structure,level,138700,0.6468,0.6374,0.6561,0.5771,1.049,0.5288,0.5285,
+atcoder_e_participant,tokens,level,138700,0.6303,0.623,0.6387,0.583,0.2495,0.5548,0.5285,
+atcoder_e_participant,execution minus tokens,difference,138700,0.0091,-0.0015,0.0195,,,,,0.944
+atcoder_e_participant,execution+structure minus structure,difference,138700,0.0913,0.0844,0.0989,,,,,1.0
+atcoder_e_participant,execution+structure minus execution,difference,138700,0.0987,0.0906,0.107,,,,,1.0
+atcoder_e_problem,execution,level,138700,0.6382,0.6297,0.6479,0.6493,0.9936,0.5279,0.5285,
+atcoder_e_problem,execution+structure,level,138700,0.7369,0.7264,0.7467,0.6874,1.0431,0.528,0.5285,
+atcoder_e_problem,structure,level,138700,0.6465,0.6372,0.6555,0.5795,1.0492,0.5286,0.5285,
+atcoder_e_problem,tokens,level,138700,0.6213,0.6142,0.6293,0.5927,0.2394,0.6191,0.5285,
+atcoder_e_problem,execution minus tokens,difference,138700,0.017,0.0055,0.0284,,,,,0.998
+atcoder_e_problem,execution+structure minus structure,difference,138700,0.0904,0.0833,0.0982,,,,,1.0
+atcoder_e_problem,execution+structure minus execution,difference,138700,0.0986,0.0905,0.1071,,,,,1.0
+aoj_e_to_atcoder_e,execution,level,138700,0.6382,0.6298,0.6472,0.6473,0.8995,0.5117,0.5285,
+aoj_e_to_atcoder_e,execution+structure,level,138700,0.7212,0.7098,0.732,0.6805,0.9161,0.5782,0.5285,
+aoj_e_to_atcoder_e,structure,level,138700,0.6201,0.6107,0.6293,0.5712,0.9456,0.5956,0.5285,
+aoj_e_to_atcoder_e,tokens,level,138700,0.5633,0.5551,0.5703,0.5727,0.0908,0.7124,0.5285,
+aoj_e_to_atcoder_e,execution minus tokens,difference,138700,0.0749,0.063,0.0863,,,,,1.0
+aoj_e_to_atcoder_e,execution+structure minus structure,difference,138700,0.1011,0.094,0.1095,,,,,1.0
+aoj_e_to_atcoder_e,execution+structure minus execution,difference,138700,0.083,0.075,0.0901,,,,,1.0
+atcoder_e_to_aoj_e,execution,level,151542,0.6541,0.645,0.6647,0.6569,0.918,0.5178,0.5133,
+atcoder_e_to_aoj_e,execution+structure,level,151542,0.7117,0.6999,0.7233,0.6848,1.0045,0.4443,0.5133,
+atcoder_e_to_aoj_e,structure,level,151542,0.6083,0.5981,0.6192,0.5624,0.8108,0.4455,0.5133,
+atcoder_e_to_aoj_e,tokens,level,151542,0.6021,0.5937,0.6113,0.5718,0.2291,0.4327,0.5133,
+atcoder_e_to_aoj_e,execution minus tokens,difference,151542,0.0521,0.0394,0.0642,,,,,1.0
+atcoder_e_to_aoj_e,execution+structure minus structure,difference,151542,0.1034,0.0934,0.1121,,,,,1.0
+atcoder_e_to_aoj_e,execution+structure minus execution,difference,151542,0.0576,0.0491,0.065,,,,,1.0
+atcoder_e_to_pck,execution,level,1047,0.7544,0.6518,0.8536,0.7052,2.1319,0.4374,0.2273,
+atcoder_e_to_pck,execution+structure,level,1047,0.7512,0.6278,0.8478,0.6517,1.3393,0.3544,0.2273,
+atcoder_e_to_pck,structure,level,1047,0.5415,0.4088,0.6527,0.4507,0.4273,0.4132,0.2273,
+atcoder_e_to_pck,tokens,level,1047,0.5672,0.45,0.6765,0.4785,0.1264,0.4239,0.2273,
+atcoder_e_to_pck,execution minus tokens,difference,1047,0.1872,0.0804,0.2952,,,,,1.0
+atcoder_e_to_pck,execution+structure minus structure,difference,1047,0.2098,0.1263,0.3087,,,,,1.0
+atcoder_e_to_pck,execution+structure minus execution,difference,1047,-0.0032,-0.0888,0.0867,,,,,0.4135

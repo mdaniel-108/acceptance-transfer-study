@@ -1,0 +1,13 @@
+dataset,model,difference,roc_auc,lo,hi,share_replicates_above_0,replicates
+aoj_all,token_sgd,random minus participant,0.0437,0.0395,0.0485,1.0,300
+aoj_all,token_sgd,random minus problem,0.0991,0.0875,0.1117,1.0,300
+aoj_all,token_sgd,participant minus problem,0.0554,0.0439,0.0679,1.0,300
+aoj_all,struct_gb,random minus participant,0.003,0.0023,0.0037,1.0,300
+aoj_all,struct_gb,random minus problem,0.0188,0.0141,0.0238,1.0,300
+aoj_all,struct_gb,participant minus problem,0.0158,0.0111,0.0208,1.0,300
+atcoder,token_sgd,random minus participant,0.0539,0.0493,0.0585,1.0,500
+atcoder,token_sgd,random minus problem,0.0733,0.0679,0.0788,1.0,500
+atcoder,token_sgd,participant minus problem,0.0194,0.0147,0.024,1.0,500
+atcoder,struct_gb,random minus participant,0.003,0.0022,0.0039,1.0,500
+atcoder,struct_gb,random minus problem,0.0045,0.0036,0.0055,1.0,500
+atcoder,struct_gb,participant minus problem,0.0014,0.0005,0.0023,1.0,500

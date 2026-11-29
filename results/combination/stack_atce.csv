@@ -1,0 +1,109 @@
+analysis,model,kind,roc_auc,lo,hi,within_problem_auc,w_lo,w_hi,cal_slope
+atce_participant,L1 tokens | sgd,level,0.597,0.5894,0.6034,0.5561,0.5494,0.5621,0.0408
+atce_participant,L1 tokens | bnb,level,0.6207,0.6102,0.6285,0.5348,0.5255,0.5418,0.3446
+atce_participant,L1 tokens | svd_gb,level,0.6565,0.6479,0.6646,0.5854,0.5769,0.5922,1.225
+atce_participant,L1 structure | lr,level,0.6278,0.6174,0.6358,0.566,0.5579,0.5722,0.9735
+atce_participant,L1 structure | rf,level,0.6501,0.6405,0.6581,0.5788,0.5703,0.5853,1.1509
+atce_participant,L1 structure | et,level,0.6408,0.6299,0.6488,0.5668,0.5585,0.5727,1.5832
+atce_participant,L1 structure | gb,level,0.6471,0.637,0.655,0.5778,0.5695,0.5843,1.0553
+atce_participant,L1 structure | mlp,level,0.6445,0.6349,0.6523,0.5761,0.5675,0.5827,0.958
+atce_participant,L1 execution | lr,level,0.6322,0.623,0.6398,0.6445,0.6351,0.6522,0.9984
+atce_participant,L1 execution | rf,level,0.6374,0.6291,0.6463,0.6478,0.6376,0.6569,1.0068
+atce_participant,L1 execution | et,level,0.6344,0.6265,0.6431,0.6475,0.6373,0.6563,1.131
+atce_participant,L1 execution | gb,level,0.6396,0.6313,0.6485,0.6478,0.6383,0.6568,1.0111
+atce_participant,L1 execution | mlp,level,0.6337,0.6252,0.6436,0.6492,0.639,0.6584,1.0006
+atce_participant,L1 process | lr,level,0.666,0.6597,0.6725,0.6202,0.6103,0.623,0.9972
+atce_participant,L1 process | rf,level,0.6782,0.6714,0.6845,0.6287,0.6186,0.6315,0.9537
+atce_participant,L1 process | et,level,0.6794,0.6728,0.6856,0.6323,0.6227,0.6354,1.0747
+atce_participant,L1 process | gb,level,0.6809,0.6743,0.6871,0.6321,0.6223,0.6345,1.0122
+atce_participant,L1 process | mlp,level,0.6812,0.6749,0.6875,0.6338,0.6241,0.6368,1.0067
+atce_participant,L1 code_emb | lr,level,0.6691,0.6608,0.6766,0.6082,0.6001,0.6157,0.8683
+atce_participant,L1 code_emb | gb,level,0.6581,0.6487,0.6666,0.5938,0.5849,0.6004,1.1222
+atce_participant,L1 code_emb | mlp,level,0.6737,0.665,0.6816,0.6094,0.6002,0.6168,0.7744
+atce_participant,L1 code_emb+statement | lr,level,0.7273,0.7173,0.7342,0.6142,0.6067,0.6221,0.8611
+atce_participant,L1 code_emb+statement | gb,level,0.7117,0.7023,0.7194,0.5901,0.582,0.597,1.4042
+atce_participant,L1 code_emb+statement | mlp,level,0.7278,0.718,0.7349,0.606,0.5982,0.6132,0.7927
+atce_participant,L2 stack (logistic),level,0.8088,0.8011,0.8161,0.7366,0.7254,0.7421,1.0054
+atce_participant,L2 stack (gradient boosting),level,0.8161,0.8084,0.8237,0.7413,0.7304,0.7466,1.0342
+atce_participant,L2 stack without tokens,level,0.8084,0.8007,0.8158,0.7358,0.7249,0.7412,1.0054
+atce_participant,L2 stack without structure,level,0.8079,0.8,0.8152,0.7353,0.7242,0.7409,1.0068
+atce_participant,L2 stack without execution,level,0.7657,0.7582,0.7725,0.6677,0.6579,0.6714,1.0218
+atce_participant,L2 stack without process,level,0.7937,0.7854,0.8019,0.7082,0.698,0.7159,1.0107
+atce_participant,L2 stack without code_emb,level,0.8074,0.7997,0.8148,0.736,0.7251,0.7413,1.0072
+atce_participant,L2 stack without code_emb+statement,level,0.7849,0.777,0.7927,0.7359,0.7249,0.741,0.9956
+atce_participant,L2 mean of experts,level,0.6717,0.6636,0.6792,0.6141,0.6053,0.6195,0.4863
+atce_participant,L2 early fusion (one gradient boosting on all dense views),level,0.8051,0.7967,0.8136,0.7301,0.7186,0.7361,1.2229
+atce_participant,L4 problem-gated mixture,level,0.8046,0.7961,0.8129,0.7345,0.7229,0.7406,1.0181
+atce_participant,L2 stack (logistic) minus L1 code_emb+statement | mlp (highest layer-1 model),difference,0.081,0.0758,0.0871,,,,
+atce_participant,L2 stack (logistic) minus L1 execution | gb,difference,0.1692,0.1617,0.1766,,,,
+atce_participant,L2 stack (logistic) minus L1 process | gb,difference,0.1278,0.122,0.1346,,,,
+atce_participant,L2 stack (gradient boosting) minus L1 code_emb+statement | mlp (highest layer-1 model),difference,0.0883,0.0832,0.0948,,,,
+atce_participant,L2 stack (gradient boosting) minus L1 execution | gb,difference,0.1765,0.1694,0.1834,,,,
+atce_participant,L2 stack (gradient boosting) minus L1 process | gb,difference,0.1352,0.1291,0.1417,,,,
+atce_participant,L4 problem-gated mixture minus L1 code_emb+statement | mlp (highest layer-1 model),difference,0.0768,0.071,0.0834,,,,
+atce_participant,L4 problem-gated mixture minus L1 execution | gb,difference,0.165,0.1574,0.1727,,,,
+atce_participant,L4 problem-gated mixture minus L1 process | gb,difference,0.1237,0.1174,0.1304,,,,
+atce_participant,L2 stack (logistic) minus L2 mean of experts,difference,0.137,0.1314,0.1436,,,,
+atce_participant,L2 stack (gradient boosting) minus L2 mean of experts,difference,0.1443,0.1387,0.1511,,,,
+atce_participant,L2 stack (logistic) minus L2 early fusion (one gradient boosting on all dense views),difference,0.0036,0.0008,0.0067,,,,
+atce_participant,L2 stack (gradient boosting) minus L2 early fusion (one gradient boosting on all dense views),difference,0.0109,0.0085,0.014,,,,
+atce_participant,contribution of tokens (stack minus stack without it),difference,0.0003,0.0001,0.0006,,,,
+atce_participant,contribution of structure (stack minus stack without it),difference,0.0009,0.0004,0.0013,,,,
+atce_participant,contribution of execution (stack minus stack without it),difference,0.043,0.0388,0.0473,,,,
+atce_participant,contribution of process (stack minus stack without it),difference,0.015,0.0131,0.017,,,,
+atce_participant,contribution of code_emb (stack minus stack without it),difference,0.0014,0.0008,0.0019,,,,
+atce_participant,contribution of code_emb+statement (stack minus stack without it),difference,0.0238,0.0205,0.0268,,,,
+atce_problem,L1 tokens | sgd,level,0.5767,0.5681,0.5848,0.5666,0.5584,0.5725,0.0316
+atce_problem,L1 tokens | bnb,level,0.6251,0.6153,0.6336,0.5468,0.5375,0.5528,0.4213
+atce_problem,L1 tokens | svd_gb,level,0.6549,0.6457,0.6629,0.5873,0.5787,0.5935,1.2241
+atce_problem,L1 structure | lr,level,0.6277,0.6172,0.6357,0.5665,0.5583,0.5723,0.9811
+atce_problem,L1 structure | rf,level,0.6467,0.637,0.6548,0.5783,0.5701,0.5849,1.1185
+atce_problem,L1 structure | et,level,0.6398,0.6287,0.6477,0.5682,0.5603,0.5742,1.5832
+atce_problem,L1 structure | gb,level,0.6453,0.6352,0.6534,0.5789,0.5706,0.5855,1.0378
+atce_problem,L1 structure | mlp,level,0.6421,0.6331,0.6507,0.5784,0.5706,0.5846,0.8928
+atce_problem,L1 execution | lr,level,0.6296,0.6193,0.6403,0.6456,0.6357,0.6536,0.9881
+atce_problem,L1 execution | rf,level,0.6348,0.6267,0.644,0.6454,0.6361,0.6544,0.956
+atce_problem,L1 execution | et,level,0.6325,0.6244,0.6414,0.6482,0.6381,0.657,1.1228
+atce_problem,L1 execution | gb,level,0.6385,0.6305,0.647,0.648,0.6386,0.6563,0.9822
+atce_problem,L1 execution | mlp,level,0.631,0.6213,0.6419,0.6484,0.6382,0.6569,0.9942
+atce_problem,L1 process | lr,level,0.6661,0.66,0.6728,0.6205,0.6104,0.6232,0.9982
+atce_problem,L1 process | rf,level,0.6784,0.6721,0.6847,0.6296,0.6194,0.6327,0.9546
+atce_problem,L1 process | et,level,0.6797,0.6729,0.6859,0.633,0.6235,0.6358,1.077
+atce_problem,L1 process | gb,level,0.6811,0.6744,0.6874,0.6326,0.6228,0.6349,1.0108
+atce_problem,L1 process | mlp,level,0.6804,0.6737,0.6868,0.6342,0.6241,0.6369,0.9786
+atce_problem,L1 code_emb | lr,level,0.6666,0.6583,0.6742,0.6108,0.6026,0.618,0.8585
+atce_problem,L1 code_emb | gb,level,0.6573,0.6479,0.6661,0.5964,0.5883,0.603,1.1177
+atce_problem,L1 code_emb | mlp,level,0.6675,0.6585,0.6758,0.6124,0.6041,0.6198,0.754
+atce_problem,L1 code_emb+statement | lr,level,0.585,0.5725,0.5981,0.6367,0.6282,0.6433,0.1499
+atce_problem,L1 code_emb+statement | gb,level,0.6571,0.647,0.6654,0.6087,0.6004,0.6157,1.1492
+atce_problem,L1 code_emb+statement | mlp,level,0.6599,0.6498,0.6683,0.6275,0.619,0.6345,0.5681
+atce_problem,L2 stack (logistic),level,0.7829,0.7749,0.7905,0.7392,0.7286,0.7438,0.9966
+atce_problem,L2 stack (gradient boosting),level,0.7865,0.7779,0.7942,0.7395,0.7287,0.7441,0.9994
+atce_problem,L2 stack without tokens,level,0.7822,0.7743,0.7899,0.7386,0.7282,0.7432,0.9941
+atce_problem,L2 stack without structure,level,0.7812,0.7737,0.7887,0.7383,0.7273,0.7429,1.0018
+atce_problem,L2 stack without execution,level,0.7356,0.7276,0.7422,0.6726,0.6622,0.6761,1.0017
+atce_problem,L2 stack without process,level,0.7563,0.7474,0.7646,0.7159,0.7065,0.7227,1.0039
+atce_problem,L2 stack without code_emb,level,0.782,0.774,0.7895,0.7388,0.7284,0.7434,0.998
+atce_problem,L2 stack without code_emb+statement,level,0.7797,0.7714,0.7877,0.7351,0.7243,0.7397,0.9965
+atce_problem,L2 mean of experts,level,0.6418,0.6325,0.6494,0.6332,0.6248,0.6381,0.3927
+atce_problem,L2 early fusion (one gradient boosting on all dense views),level,0.7822,0.7735,0.7895,0.735,0.7232,0.7403,1.1195
+atce_problem,L4 problem-gated mixture,level,0.7792,0.7704,0.7872,0.7332,0.7221,0.7379,0.9899
+atce_problem,L2 stack (logistic) minus L1 process | gb (highest layer-1 model),difference,0.1018,0.0957,0.1089,,,,
+atce_problem,L2 stack (logistic) minus L1 execution | gb,difference,0.1444,0.1373,0.1516,,,,
+atce_problem,L2 stack (logistic) minus L1 process | gb (highest layer-1 model),difference,0.1018,0.0957,0.1089,,,,
+atce_problem,L2 stack (gradient boosting) minus L1 process | gb (highest layer-1 model),difference,0.1054,0.0988,0.113,,,,
+atce_problem,L2 stack (gradient boosting) minus L1 execution | gb,difference,0.148,0.1408,0.1549,,,,
+atce_problem,L2 stack (gradient boosting) minus L1 process | gb (highest layer-1 model),difference,0.1054,0.0988,0.113,,,,
+atce_problem,L4 problem-gated mixture minus L1 process | gb (highest layer-1 model),difference,0.0981,0.0921,0.1049,,,,
+atce_problem,L4 problem-gated mixture minus L1 execution | gb,difference,0.1407,0.1328,0.1475,,,,
+atce_problem,L4 problem-gated mixture minus L1 process | gb (highest layer-1 model),difference,0.0981,0.0921,0.1049,,,,
+atce_problem,L2 stack (logistic) minus L2 mean of experts,difference,0.1411,0.1339,0.149,,,,
+atce_problem,L2 stack (gradient boosting) minus L2 mean of experts,difference,0.1447,0.1371,0.1534,,,,
+atce_problem,L2 stack (logistic) minus L2 early fusion (one gradient boosting on all dense views),difference,0.0007,-0.0022,0.0034,,,,
+atce_problem,L2 stack (gradient boosting) minus L2 early fusion (one gradient boosting on all dense views),difference,0.0043,0.0016,0.0069,,,,
+atce_problem,contribution of tokens (stack minus stack without it),difference,0.0007,0.0003,0.0011,,,,
+atce_problem,contribution of structure (stack minus stack without it),difference,0.0017,0.0008,0.0024,,,,
+atce_problem,contribution of execution (stack minus stack without it),difference,0.0473,0.0431,0.0526,,,,
+atce_problem,contribution of process (stack minus stack without it),difference,0.0265,0.0236,0.0294,,,,
+atce_problem,contribution of code_emb (stack minus stack without it),difference,0.0009,0.0003,0.0014,,,,
+atce_problem,contribution of code_emb+statement (stack minus stack without it),difference,0.0032,0.0019,0.0045,,,,

@@ -1,0 +1,6 @@
+{
+  "train_years": "2009-2017",
+  "test_years": "2019-2020",
+  "test_users_new": 4510,
+  "test_users": 5019
+}

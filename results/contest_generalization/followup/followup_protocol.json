@@ -1,0 +1,25 @@
+{
+  "note": "same folds, seeds and bootstrap resamples as generalization_study.py",
+  "crossed": "participants and problems each split into 5 groups; train excludes the test cell's participant group and problem group; inner CV grouped by problem",
+  "noce_submissions": 965,
+  "noce_accepted": 238,
+  "bootstrap_usable": [
+    2000,
+    2000
+  ],
+  "loo_problem_pooled_auc_unseen_problem": {
+    "token_lr": {
+      "min": 0.5783547794117647,
+      "max": 0.6293442332664384
+    },
+    "struct_gb": {
+      "min": 0.527723194702337,
+      "max": 0.5839571212336219
+    },
+    "participant_rate": {
+      "min": 0.6421710871848739,
+      "max": 0.6597571942446043
+    }
+  },
+  "runtime_s": 729
+}

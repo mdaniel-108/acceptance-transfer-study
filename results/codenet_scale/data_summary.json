@@ -1,0 +1,46 @@
+{
+  "aoj_all": {
+    "problems": 1433,
+    "submissions": 1359391,
+    "users": 23958,
+    "trajectories": 581725,
+    "accepted_share": 0.4917,
+    "language": {
+      "C++": 866792,
+      "C": 325495,
+      "Java": 167104
+    },
+    "years": [
+      2009,
+      2020
+    ]
+  },
+  "atcoder": {
+    "problems": 1412,
+    "submissions": 414272,
+    "users": 37075,
+    "trajectories": 203255,
+    "accepted_share": 0.5268,
+    "language": {
+      "C++": 378733,
+      "Java": 22166,
+      "C": 13373
+    },
+    "years": [
+      2016,
+      2020
+    ]
+  },
+  "atcoder_all": {
+    "problems": 1412,
+    "submissions": 7374302,
+    "users": 97233,
+    "accepted_share": 0.5343,
+    "code": "not used"
+  },
+  "extracted": {
+    "atc": 414272,
+    "aoj": 859265
+  },
+  "atcoder_problems_with_sample_io": 1387
+}

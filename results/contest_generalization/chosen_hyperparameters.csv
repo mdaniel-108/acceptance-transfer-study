@@ -1,0 +1,44 @@
+setting,model,params,n_outer_folds
+participant,majority,null,25
+participant,participant_rate,null,25
+participant,problem_rate,null,25
+participant,struct_gb,"{""max_depth"": 2, ""max_iter"": 100}",7
+participant,struct_gb,"{""max_depth"": 3, ""max_iter"": 100}",18
+participant,token_lr,"{""C"": 0.1}",25
+participant+nd,majority,null,25
+participant+nd,participant_rate,null,25
+participant+nd,problem_rate,null,25
+participant+nd,struct_gb,"{""max_depth"": 2, ""max_iter"": 100}",6
+participant+nd,struct_gb,"{""max_depth"": 2, ""max_iter"": 300}",1
+participant+nd,struct_gb,"{""max_depth"": 3, ""max_iter"": 100}",18
+participant+nd,token_lr,"{""C"": 0.1}",25
+problem,majority,null,25
+problem,participant_rate,null,25
+problem,problem_rate,null,25
+problem,struct_gb,"{""max_depth"": 2, ""max_iter"": 100}",25
+problem,token_lr,"{""C"": 0.1}",25
+problem+nd,majority,null,25
+problem+nd,participant_rate,null,25
+problem+nd,problem_rate,null,25
+problem+nd,struct_gb,"{""max_depth"": 2, ""max_iter"": 100}",25
+problem+nd,token_lr,"{""C"": 0.1}",25
+random,majority,null,25
+random,participant_rate,null,25
+random,problem_rate,null,25
+random,struct_gb,"{""max_depth"": 2, ""max_iter"": 300}",2
+random,struct_gb,"{""max_depth"": 3, ""max_iter"": 100}",20
+random,struct_gb,"{""max_depth"": 3, ""max_iter"": 300}",3
+random,token_lr,"{""C"": 0.1}",25
+trajectory,majority,null,25
+trajectory,participant_rate,null,25
+trajectory,problem_rate,null,25
+trajectory,struct_gb,"{""max_depth"": 2, ""max_iter"": 100}",3
+trajectory,struct_gb,"{""max_depth"": 3, ""max_iter"": 100}",21
+trajectory,struct_gb,"{""max_depth"": 3, ""max_iter"": 300}",1
+trajectory,token_lr,"{""C"": 0.1}",25
+trajectory+nd,majority,null,25
+trajectory+nd,participant_rate,null,25
+trajectory+nd,problem_rate,null,25
+trajectory+nd,struct_gb,"{""max_depth"": 2, ""max_iter"": 100}",4
+trajectory+nd,struct_gb,"{""max_depth"": 3, ""max_iter"": 100}",21
+trajectory+nd,token_lr,"{""C"": 0.1}",25

@@ -1,0 +1,134 @@
+{
+  "data": "PCK 2026 judge dataset, datasets/pck2026_oln2026 (outside Git)",
+  "submissions": 1047,
+  "accepted": 238,
+  "accept_rate": 0.2273,
+  "participants": 21,
+  "problems": 13,
+  "trajectories": 251,
+  "verdicts": {
+    "WA": 491,
+    "AC": 238,
+    "TLE": 216,
+    "CE": 82,
+    "MLE": 20
+  },
+  "languages": {
+    "C++": 616,
+    "Java": 316,
+    "C": 115
+  },
+  "submissions_per_participant_min_median_max": [
+    7.0,
+    52.0,
+    87.0
+  ],
+  "submissions_per_problem_min_median_max": [
+    40.0,
+    73.0,
+    143.0
+  ],
+  "problem_accept_rate_min_max": [
+    0.0979,
+    0.6
+  ],
+  "participant_accept_rate_min_max": [
+    0.0962,
+    0.8571
+  ],
+  "outer_cv": "stratified (grouped) 5-fold, 5 repeats",
+  "inner_cv": "grouped stratified 3-fold on the training fold, same key; log loss; MCC threshold",
+  "token_lr": {
+    "tokens": "[A-Za-z_][A-Za-z0-9_]*|\\d+|==|!=|<=|>=|&&|\\|\\||<<|>>|\\+\\+|--|[^\\sA-Za-z0-9_]",
+    "ngrams": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 20000,
+    "binary": true,
+    "scaling": "MaxAbs",
+    "grid": [
+      {
+        "C": 0.1
+      },
+      {
+        "C": 1.0
+      },
+      {
+        "C": 10.0
+      }
+    ]
+  },
+  "struct_gb": {
+    "features": [
+      "log_chars",
+      "log_lines",
+      "n_for",
+      "n_while",
+      "n_if",
+      "n_else",
+      "n_switch",
+      "n_return",
+      "n_break_continue",
+      "max_brace_depth",
+      "n_functions",
+      "n_arrays",
+      "uses_sort",
+      "uses_map_set",
+      "uses_queue_stack",
+      "uses_vector_list",
+      "uses_long",
+      "uses_double",
+      "uses_fast_io",
+      "comment_share",
+      "lang_c",
+      "lang_java"
+    ],
+    "grid": [
+      {
+        "max_depth": 2,
+        "max_iter": 100
+      },
+      {
+        "max_depth": 2,
+        "max_iter": 300
+      },
+      {
+        "max_depth": 3,
+        "max_iter": 100
+      },
+      {
+        "max_depth": 3,
+        "max_iter": 300
+      }
+    ],
+    "fixed": "learning_rate 0.05, min_samples_leaf 10, l2 1.0"
+  },
+  "base_rate_smoothing": "(successes + 2*global)/(n + 2); unseen key -> global training rate",
+  "bootstrap": {
+    "B": 2000,
+    "scheme": "two-way participant x problem (pigeonhole)",
+    "skipped_single_class": 0
+  },
+  "near_duplicates": {
+    "rule": "char 5-gram TF-IDF cosine >= 0.90, comments and whitespace removed",
+    "pairs": 320,
+    "submissions_with_a_near_duplicate": 392,
+    "pairs_with_different_label": 35,
+    "pairs_across_trajectory": 27,
+    "pairs_across_participant": 8,
+    "pairs_across_problem": 20,
+    "groups_if_merged_instead_of_purged": {
+      "trajectory": 238,
+      "participant": 17,
+      "problem": 5
+    },
+    "training_rows_purged_per_repeat_mean": {
+      "trajectory+nd": 29.0,
+      "participant+nd": 11.0,
+      "problem+nd": 27.0
+    }
+  },
+  "runtime_s": 1020
+}

@@ -1,0 +1,29 @@
+{
+  "attempts": 1800,
+  "pdf_translations": 158,
+  "proposals": 302,
+  "submissions": 1047,
+  "accepted": 238,
+  "route_counts": {
+    "copy-paste": 827,
+    "apply": 125,
+    "none": 95
+  },
+  "route_accepted_share": {
+    "none": 0.4526,
+    "copy-paste": 0.1935,
+    "apply": 0.28
+  },
+  "submissions_after_any_attempt_on_problem": 852,
+  "submissions_with_unlocked_stage_2plus": 442,
+  "submissions_after_pdf_translation": 609,
+  "submissions_after_applied_proposal_on_problem": 148,
+  "off_thread_submissions": 150,
+  "off_thread_accepted_share": 0.1867,
+  "feature_groups": {
+    "stage": 8,
+    "pdf": 2,
+    "route": 6,
+    "thread": 2
+  }
+}

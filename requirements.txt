@@ -1,0 +1,12 @@
+# Versions used for the analyses (Python 3.13). The reproduce and figure scripts need only the first four.
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+scipy==1.18.1
+joblib==1.6.0
+# embeddings and the multi-view network (GPU)
+torch==2.11.0
+transformers==5.23.0
+# random-intercept models (code/aoj_mixed.py)
+statsmodels==0.15.0

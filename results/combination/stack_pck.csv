@@ -1,0 +1,123 @@
+analysis,model,kind,roc_auc,lo,hi,within_problem_auc,w_lo,w_hi,cal_slope
+pck_participant,L1 tokens | sgd,level,0.7669,0.6942,0.8277,0.7006,0.6173,0.788,0.0729
+pck_participant,L1 tokens | bnb,level,0.7041,0.5928,0.8082,0.7547,0.6457,0.8406,0.222
+pck_participant,L1 tokens | svd_gb,level,0.8063,0.7272,0.8654,0.7417,0.6395,0.8319,0.6805
+pck_participant,L1 structure | lr,level,0.6614,0.5595,0.7429,0.6236,0.5208,0.7209,0.5964
+pck_participant,L1 structure | rf,level,0.7398,0.6446,0.8185,0.742,0.6495,0.8263,1.5986
+pck_participant,L1 structure | et,level,0.7246,0.6419,0.7959,0.6791,0.5973,0.7653,1.8281
+pck_participant,L1 structure | gb,level,0.7512,0.6754,0.8142,0.7206,0.6321,0.7955,0.6855
+pck_participant,L1 structure | mlp,level,0.7324,0.6525,0.7952,0.6892,0.6093,0.7658,0.5046
+pck_participant,L1 execution | lr,level,0.753,0.6597,0.8449,0.7057,0.6064,0.8197,0.9685
+pck_participant,L1 execution | rf,level,0.771,0.6687,0.8648,0.7236,0.6053,0.8484,1.0529
+pck_participant,L1 execution | et,level,0.7661,0.6674,0.861,0.722,0.6107,0.8458,1.5561
+pck_participant,L1 execution | gb,level,0.7717,0.6753,0.8586,0.7042,0.594,0.8195,0.7735
+pck_participant,L1 execution | mlp,level,0.7537,0.6559,0.8476,0.703,0.602,0.8284,0.9591
+pck_participant,L1 process | lr,level,0.7027,0.606,0.7884,0.6431,0.5617,0.7124,0.8785
+pck_participant,L1 process | rf,level,0.6877,0.5818,0.7738,0.5932,0.4992,0.6781,1.147
+pck_participant,L1 process | et,level,0.6815,0.5785,0.7702,0.5784,0.4868,0.6637,1.4363
+pck_participant,L1 process | gb,level,0.6853,0.5889,0.7663,0.622,0.5346,0.701,0.5358
+pck_participant,L1 process | mlp,level,0.6781,0.5784,0.7704,0.6029,0.51,0.6813,0.8609
+pck_participant,L1 code_emb | lr,level,0.7817,0.7017,0.8445,0.7462,0.6629,0.8269,0.1792
+pck_participant,L1 code_emb | gb,level,0.8215,0.7516,0.8754,0.7709,0.6892,0.8478,0.6724
+pck_participant,L1 code_emb | mlp,level,0.8404,0.7722,0.8898,0.7953,0.7157,0.8652,0.4726
+pck_participant,L1 code_emb+statement | lr,level,0.8293,0.7657,0.8756,0.7882,0.7183,0.8526,0.2039
+pck_participant,L1 code_emb+statement | gb,level,0.8366,0.7706,0.8867,0.7823,0.6941,0.8552,0.6732
+pck_participant,L1 code_emb+statement | mlp,level,0.8556,0.791,0.9036,0.7947,0.7099,0.8735,0.4915
+pck_participant,L1 ai_log | lr,level,0.6516,0.5737,0.7297,0.6351,0.5386,0.732,0.8524
+pck_participant,L1 ai_log | rf,level,0.661,0.5801,0.7376,0.639,0.5447,0.7291,1.1314
+pck_participant,L1 ai_log | et,level,0.6454,0.5671,0.719,0.617,0.5182,0.7143,1.8728
+pck_participant,L1 ai_log | gb,level,0.6227,0.5418,0.7059,0.5884,0.4907,0.6853,0.4298
+pck_participant,L1 ai_log | mlp,level,0.6592,0.5764,0.7405,0.6413,0.5486,0.7381,0.8375
+pck_participant,L2 stack (logistic),level,0.9339,0.8899,0.9672,0.9092,0.8582,0.9579,0.8923
+pck_participant,L2 stack (gradient boosting),level,0.9351,0.8879,0.9696,0.9042,0.842,0.959,0.7381
+pck_participant,L2 stack without tokens,level,0.9341,0.8899,0.967,0.9103,0.8589,0.9585,0.9604
+pck_participant,L2 stack without structure,level,0.9327,0.8902,0.9668,0.9084,0.8621,0.957,0.9073
+pck_participant,L2 stack without execution,level,0.8699,0.8132,0.9141,0.8312,0.7647,0.8926,0.7892
+pck_participant,L2 stack without process,level,0.9338,0.8897,0.9673,0.9066,0.8547,0.9562,0.9697
+pck_participant,L2 stack without code_emb,level,0.9315,0.885,0.9656,0.9038,0.8501,0.9561,0.9056
+pck_participant,L2 stack without code_emb+statement,level,0.9309,0.8856,0.9656,0.9029,0.8481,0.9544,0.9085
+pck_participant,L2 stack without ai_log,level,0.9289,0.8821,0.9635,0.8985,0.8325,0.9535,0.8819
+pck_participant,L2 mean of experts,level,0.8606,0.7998,0.9099,0.8314,0.7587,0.8971,0.5567
+pck_participant,L2 early fusion (one gradient boosting on all dense views),level,0.9248,0.8752,0.9628,0.8794,0.8136,0.9447,0.8902
+pck_participant,L4 problem-gated mixture,level,0.892,0.8316,0.9381,0.8461,0.7632,0.9214,0.7046
+pck_participant,L2 stack (logistic) minus L1 code_emb+statement | mlp (highest layer-1 model),difference,0.0783,0.0278,0.1413,,,,
+pck_participant,L2 stack (logistic) minus L1 execution | gb,difference,0.1622,0.0905,0.25,,,,
+pck_participant,L2 stack (logistic) minus L1 process | gb,difference,0.2487,0.1715,0.3346,,,,
+pck_participant,L2 stack (gradient boosting) minus L1 code_emb+statement | mlp (highest layer-1 model),difference,0.0795,0.0328,0.1434,,,,
+pck_participant,L2 stack (gradient boosting) minus L1 execution | gb,difference,0.1635,0.0855,0.2575,,,,
+pck_participant,L2 stack (gradient boosting) minus L1 process | gb,difference,0.2499,0.1664,0.3413,,,,
+pck_participant,L4 problem-gated mixture minus L1 code_emb+statement | mlp (highest layer-1 model),difference,0.0364,-0.0213,0.1027,,,,
+pck_participant,L4 problem-gated mixture minus L1 execution | gb,difference,0.1203,0.0427,0.2081,,,,
+pck_participant,L4 problem-gated mixture minus L1 process | gb,difference,0.2068,0.1163,0.3019,,,,
+pck_participant,L2 stack (logistic) minus L2 mean of experts,difference,0.0733,0.0327,0.127,,,,
+pck_participant,L2 stack (gradient boosting) minus L2 mean of experts,difference,0.0745,0.0333,0.1279,,,,
+pck_participant,L2 stack (logistic) minus L2 early fusion (one gradient boosting on all dense views),difference,0.0092,-0.0178,0.0445,,,,
+pck_participant,L2 stack (gradient boosting) minus L2 early fusion (one gradient boosting on all dense views),difference,0.0104,-0.0129,0.0429,,,,
+pck_participant,contribution of tokens (stack minus stack without it),difference,-0.0002,-0.0139,0.0138,,,,
+pck_participant,contribution of structure (stack minus stack without it),difference,0.0012,-0.0072,0.0095,,,,
+pck_participant,contribution of execution (stack minus stack without it),difference,0.064,0.0306,0.1119,,,,
+pck_participant,contribution of process (stack minus stack without it),difference,0.0001,-0.014,0.0107,,,,
+pck_participant,contribution of code_emb (stack minus stack without it),difference,0.0025,-0.0037,0.0099,,,,
+pck_participant,contribution of code_emb+statement (stack minus stack without it),difference,0.003,-0.0059,0.0133,,,,
+pck_participant,contribution of ai_log (stack minus stack without it),difference,0.0051,-0.0068,0.0217,,,,
+pck_problem,L1 tokens | sgd,level,0.5474,0.4602,0.6315,0.5939,0.5116,0.6794,0.0058
+pck_problem,L1 tokens | bnb,level,0.5241,0.3762,0.6952,0.7197,0.5816,0.8146,0.0701
+pck_problem,L1 tokens | svd_gb,level,0.5633,0.4538,0.6822,0.656,0.5697,0.7364,0.1281
+pck_problem,L1 structure | lr,level,0.5535,0.4293,0.6709,0.6062,0.4896,0.7014,0.1417
+pck_problem,L1 structure | rf,level,0.5552,0.4419,0.6752,0.6926,0.5822,0.7827,0.2857
+pck_problem,L1 structure | et,level,0.503,0.3979,0.6295,0.6295,0.5226,0.7198,0.0174
+pck_problem,L1 structure | gb,level,0.4719,0.3644,0.6014,0.5788,0.478,0.6679,-0.0757
+pck_problem,L1 structure | mlp,level,0.5737,0.4293,0.7114,0.6016,0.4885,0.7044,0.1172
+pck_problem,L1 execution | lr,level,0.714,0.6008,0.8237,0.7084,0.6174,0.8125,0.1387
+pck_problem,L1 execution | rf,level,0.7461,0.641,0.8533,0.7355,0.6194,0.8574,0.8023
+pck_problem,L1 execution | et,level,0.737,0.6254,0.8528,0.7613,0.6556,0.8704,1.2127
+pck_problem,L1 execution | gb,level,0.7469,0.6514,0.8425,0.7206,0.6135,0.8361,0.5303
+pck_problem,L1 execution | mlp,level,0.7394,0.6257,0.8577,0.7562,0.6397,0.8735,0.7235
+pck_problem,L1 process | lr,level,0.6425,0.5501,0.7306,0.6478,0.5623,0.7207,0.6157
+pck_problem,L1 process | rf,level,0.6608,0.5612,0.7493,0.6089,0.5093,0.6925,0.8866
+pck_problem,L1 process | et,level,0.6786,0.5778,0.7687,0.6267,0.5311,0.7064,1.2914
+pck_problem,L1 process | gb,level,0.6483,0.5629,0.731,0.6237,0.5383,0.6996,0.4421
+pck_problem,L1 process | mlp,level,0.6381,0.543,0.7279,0.6448,0.5625,0.7166,0.1341
+pck_problem,L1 code_emb | lr,level,0.608,0.5069,0.7049,0.6902,0.6185,0.7618,0.0583
+pck_problem,L1 code_emb | gb,level,0.598,0.5033,0.6993,0.6908,0.6147,0.7632,0.1924
+pck_problem,L1 code_emb | mlp,level,0.5784,0.4539,0.7136,0.7179,0.6442,0.792,0.1114
+pck_problem,L1 code_emb+statement | lr,level,0.6328,0.5315,0.733,0.7193,0.657,0.7818,0.0481
+pck_problem,L1 code_emb+statement | gb,level,0.5998,0.502,0.7069,0.7088,0.6339,0.779,0.215
+pck_problem,L1 code_emb+statement | mlp,level,0.5749,0.4495,0.6987,0.7392,0.6655,0.8108,0.1094
+pck_problem,L1 ai_log | lr,level,0.6445,0.5688,0.7235,0.6481,0.5569,0.7442,0.8728
+pck_problem,L1 ai_log | rf,level,0.6513,0.5653,0.7331,0.6503,0.5537,0.7361,1.067
+pck_problem,L1 ai_log | et,level,0.637,0.5554,0.7203,0.6511,0.5578,0.7369,1.9412
+pck_problem,L1 ai_log | gb,level,0.5982,0.5088,0.6918,0.5948,0.5036,0.6957,0.3784
+pck_problem,L1 ai_log | mlp,level,0.5982,0.5177,0.683,0.607,0.52,0.7062,0.7106
+pck_problem,L2 stack (logistic),level,0.7945,0.7188,0.8616,0.7746,0.6852,0.8642,0.2994
+pck_problem,L2 stack (gradient boosting),level,0.8032,0.7304,0.8789,0.8071,0.705,0.9007,0.4615
+pck_problem,L2 stack without tokens,level,0.796,0.7193,0.8652,0.7763,0.6789,0.8652,0.2968
+pck_problem,L2 stack without structure,level,0.8009,0.7323,0.8598,0.7761,0.6831,0.8656,0.388
+pck_problem,L2 stack without execution,level,0.6729,0.598,0.7504,0.6787,0.6005,0.7535,0.5306
+pck_problem,L2 stack without process,level,0.7569,0.6562,0.8482,0.763,0.6573,0.8655,0.2348
+pck_problem,L2 stack without code_emb,level,0.8125,0.7411,0.8775,0.785,0.6884,0.882,0.3239
+pck_problem,L2 stack without code_emb+statement,level,0.8015,0.7317,0.8635,0.7689,0.6716,0.8645,0.3569
+pck_problem,L2 stack without ai_log,level,0.7887,0.7129,0.8557,0.7667,0.682,0.8565,0.2905
+pck_problem,L2 mean of experts,level,0.6583,0.5694,0.7493,0.7568,0.6943,0.8159,0.2053
+pck_problem,L2 early fusion (one gradient boosting on all dense views),level,0.7674,0.693,0.844,0.8248,0.7604,0.8935,0.4464
+pck_problem,L4 problem-gated mixture,level,0.8004,0.7164,0.889,0.7983,0.7084,0.8906,0.5375
+pck_problem,L2 stack (logistic) minus L1 execution | gb (highest layer-1 model),difference,0.0476,-0.049,0.1282,,,,
+pck_problem,L2 stack (logistic) minus L1 execution | gb (highest layer-1 model),difference,0.0476,-0.049,0.1282,,,,
+pck_problem,L2 stack (logistic) minus L1 process | gb,difference,0.1462,0.0363,0.2524,,,,
+pck_problem,L2 stack (gradient boosting) minus L1 execution | gb (highest layer-1 model),difference,0.0563,-0.0093,0.1474,,,,
+pck_problem,L2 stack (gradient boosting) minus L1 execution | gb (highest layer-1 model),difference,0.0563,-0.0093,0.1474,,,,
+pck_problem,L2 stack (gradient boosting) minus L1 process | gb,difference,0.155,0.0553,0.267,,,,
+pck_problem,L4 problem-gated mixture minus L1 execution | gb (highest layer-1 model),difference,0.0534,0.0134,0.1184,,,,
+pck_problem,L4 problem-gated mixture minus L1 execution | gb (highest layer-1 model),difference,0.0534,0.0134,0.1184,,,,
+pck_problem,L4 problem-gated mixture minus L1 process | gb,difference,0.1521,0.0413,0.2796,,,,
+pck_problem,L2 stack (logistic) minus L2 mean of experts,difference,0.1362,0.0355,0.2287,,,,
+pck_problem,L2 stack (gradient boosting) minus L2 mean of experts,difference,0.1449,0.0351,0.2656,,,,
+pck_problem,L2 stack (logistic) minus L2 early fusion (one gradient boosting on all dense views),difference,0.0271,-0.0572,0.1023,,,,
+pck_problem,L2 stack (gradient boosting) minus L2 early fusion (one gradient boosting on all dense views),difference,0.0358,-0.0282,0.0984,,,,
+pck_problem,contribution of tokens (stack minus stack without it),difference,-0.0015,-0.0134,0.0089,,,,
+pck_problem,contribution of structure (stack minus stack without it),difference,-0.0064,-0.0397,0.0256,,,,
+pck_problem,contribution of execution (stack minus stack without it),difference,0.1216,0.0509,0.2032,,,,
+pck_problem,contribution of process (stack minus stack without it),difference,0.0376,-0.0142,0.0879,,,,
+pck_problem,contribution of code_emb (stack minus stack without it),difference,-0.018,-0.0349,-0.0028,,,,
+pck_problem,contribution of code_emb+statement (stack minus stack without it),difference,-0.007,-0.0272,0.0135,,,,
+pck_problem,contribution of ai_log (stack minus stack without it),difference,0.0058,-0.0105,0.0248,,,,

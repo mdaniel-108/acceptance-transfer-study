@@ -1,0 +1,209 @@
+{
+  "pilot_problems": 300,
+  "per_problem": 100,
+  "n": 30000,
+  "users": 4595,
+  "accepted_share": 0.507,
+  "cv": "Protocol: 5 outer folds, 3 inner folds, same grids; one repeat; problem-cluster bootstrap 500 reps (pilot only)",
+  "results": [
+    {
+      "setting": "random",
+      "model": "problem_rate",
+      "roc_auc": 0.697,
+      "ci_problem_boot": [
+        0.68,
+        0.713
+      ],
+      "within_problem_auc": 0.393,
+      "params": [
+        "null"
+      ],
+      "seconds": 6
+    },
+    {
+      "setting": "random",
+      "model": "participant_rate",
+      "roc_auc": 0.649,
+      "ci_problem_boot": [
+        0.638,
+        0.661
+      ],
+      "within_problem_auc": 0.623,
+      "params": [
+        "null"
+      ],
+      "seconds": 6
+    },
+    {
+      "setting": "random",
+      "model": "token_lr",
+      "roc_auc": 0.712,
+      "ci_problem_boot": [
+        0.701,
+        0.724
+      ],
+      "within_problem_auc": 0.64,
+      "params": [
+        "{\"C\": 0.1}"
+      ],
+      "seconds": 758
+    },
+    {
+      "setting": "random",
+      "model": "struct_gb",
+      "roc_auc": 0.645,
+      "ci_problem_boot": [
+        0.63,
+        0.659
+      ],
+      "within_problem_auc": 0.582,
+      "params": [
+        "{\"max_depth\": 3, \"max_iter\": 300}"
+      ],
+      "seconds": 19
+    },
+    {
+      "setting": "participant",
+      "model": "problem_rate",
+      "roc_auc": 0.688,
+      "ci_problem_boot": [
+        0.67,
+        0.705
+      ],
+      "within_problem_auc": 0.374,
+      "params": [
+        "null"
+      ],
+      "seconds": 7
+    },
+    {
+      "setting": "participant",
+      "model": "participant_rate",
+      "roc_auc": 0.5,
+      "ci_problem_boot": [
+        0.492,
+        0.509
+      ],
+      "within_problem_auc": 0.496,
+      "params": [
+        "null"
+      ],
+      "seconds": 4
+    },
+    {
+      "setting": "participant",
+      "model": "token_lr",
+      "roc_auc": 0.646,
+      "ci_problem_boot": [
+        0.634,
+        0.659
+      ],
+      "within_problem_auc": 0.581,
+      "params": [
+        "{\"C\": 0.1}"
+      ],
+      "seconds": 754
+    },
+    {
+      "setting": "participant",
+      "model": "struct_gb",
+      "roc_auc": 0.634,
+      "ci_problem_boot": [
+        0.618,
+        0.65
+      ],
+      "within_problem_auc": 0.565,
+      "params": [
+        "{\"max_depth\": 3, \"max_iter\": 100}",
+        "{\"max_depth\": 3, \"max_iter\": 300}"
+      ],
+      "seconds": 20
+    },
+    {
+      "setting": "problem",
+      "model": "problem_rate",
+      "roc_auc": 0.495,
+      "ci_problem_boot": [
+        0.473,
+        0.518
+      ],
+      "within_problem_auc": 0.5,
+      "params": [
+        "null"
+      ],
+      "seconds": 3
+    },
+    {
+      "setting": "problem",
+      "model": "participant_rate",
+      "roc_auc": 0.614,
+      "ci_problem_boot": [
+        0.603,
+        0.623
+      ],
+      "within_problem_auc": 0.593,
+      "params": [
+        "null"
+      ],
+      "seconds": 6
+    },
+    {
+      "setting": "problem",
+      "model": "token_lr",
+      "roc_auc": 0.604,
+      "ci_problem_boot": [
+        0.593,
+        0.617
+      ],
+      "within_problem_auc": 0.589,
+      "params": [
+        "{\"C\": 0.1}"
+      ],
+      "seconds": 756
+    },
+    {
+      "setting": "problem",
+      "model": "struct_gb",
+      "roc_auc": 0.623,
+      "ci_problem_boot": [
+        0.608,
+        0.639
+      ],
+      "within_problem_auc": 0.569,
+      "params": [
+        "{\"max_depth\": 2, \"max_iter\": 300}"
+      ],
+      "seconds": 19
+    },
+    {
+      "setting": "aoj_to_pck",
+      "model": "token_lr",
+      "train_n": 143300,
+      "train_problems": 1433,
+      "test_n": 1047,
+      "roc_auc": 0.515,
+      "ci_problem_boot": [
+        0.449,
+        0.589
+      ],
+      "within_problem_auc": 0.574,
+      "mean_pred": 0.468,
+      "pck_ac_rate": 0.227
+    },
+    {
+      "setting": "aoj_to_pck",
+      "model": "struct_gb",
+      "train_n": 143300,
+      "train_problems": 1433,
+      "test_n": 1047,
+      "roc_auc": 0.531,
+      "ci_problem_boot": [
+        0.43,
+        0.614
+      ],
+      "within_problem_auc": 0.458,
+      "mean_pred": 0.505,
+      "pck_ac_rate": 0.227
+    }
+  ]
+}

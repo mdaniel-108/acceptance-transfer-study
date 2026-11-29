@@ -1,0 +1,10 @@
+{
+  "model": "Qwen/Qwen2.5-Coder-0.5B",
+  "max_tokens": 512,
+  "pooling": "mean of last hidden layer",
+  "aoj_codes": 360598,
+  "pck_codes": 1047,
+  "aoj_statements": 1433,
+  "pck_statements": 13,
+  "pck_statements_missing": []
+}

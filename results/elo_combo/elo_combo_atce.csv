@@ -1,0 +1,21 @@
+analysis,model,kind,n,roc_auc,lo,hi,within_problem_auc,cal_slope,share_replicates_above_0
+atce_participant,online Elo,level,138700,0.7412,0.7341,0.748,0.6293,0.9905,
+atce_participant,execution + process,level,138700,0.748,0.7391,0.7547,0.7183,1.022,
+atce_participant,execution + process + Elo,level,138700,0.8104,0.8019,0.8174,0.7321,1.0265,
+atce_participant,early fusion,level,138700,0.8051,0.7966,0.8133,0.7301,1.2229,
+atce_participant,early fusion + Elo,level,138700,0.822,0.8139,0.8295,0.7409,1.1007,
+atce_participant,early fusion + Elo minus early fusion,difference,138700,0.0169,0.0146,0.0195,,,1.0
+atce_participant,execution + process + Elo minus execution + process,difference,138700,0.0624,0.0587,0.0671,,,1.0
+atce_participant,early fusion minus online Elo,difference,138700,0.0639,0.0571,0.07,,,1.0
+atce_participant,execution + process minus online Elo,difference,138700,0.0067,-0.0015,0.0134,,,0.94
+atce_participant,early fusion + Elo minus online Elo,difference,138700,0.0808,0.0753,0.0858,,,1.0
+atce_problem,online Elo,level,138700,0.6332,0.6263,0.6398,0.6214,0.8625,
+atce_problem,execution + process,level,138700,0.7472,0.7383,0.7539,0.7188,1.0117,
+atce_problem,execution + process + Elo,level,138700,0.7159,0.7081,0.7228,0.7343,1.1462,
+atce_problem,early fusion,level,138700,0.7822,0.773,0.7901,0.735,1.1195,
+atce_problem,early fusion + Elo,level,138700,0.7525,0.7434,0.7598,0.7468,1.2636,
+atce_problem,early fusion + Elo minus early fusion,difference,138700,-0.0297,-0.0336,-0.025,,,0.0
+atce_problem,execution + process + Elo minus execution + process,difference,138700,-0.0313,-0.0351,-0.0264,,,0.0
+atce_problem,early fusion minus online Elo,difference,138700,0.1489,0.1397,0.1584,,,1.0
+atce_problem,execution + process minus online Elo,difference,138700,0.1139,0.1049,0.1217,,,1.0
+atce_problem,early fusion + Elo minus online Elo,difference,138700,0.1192,0.1108,0.1271,,,1.0

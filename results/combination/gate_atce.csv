@@ -1,0 +1,13 @@
+analysis,view,mean_weight,p10,p90,spearman_accepted_share,spearman_mean_code_length
+atce_participant,tokens,0.0054,0.0032,0.008,0.3135,-0.5376
+atce_participant,structure,0.1439,0.0694,0.2308,-0.32,0.4796
+atce_participant,execution,0.3839,0.2482,0.5281,0.3385,-0.5412
+atce_participant,process,0.2464,0.1722,0.3166,-0.3375,0.5868
+atce_participant,code_emb,0.007,0.0063,0.0075,-0.1359,0.1151
+atce_participant,code_emb+statement,0.2134,0.183,0.2458,0.0596,-0.0932
+atce_problem,tokens,0.0054,0.0029,0.0083,0.2618,-0.4676
+atce_problem,structure,0.2078,0.1256,0.3,-0.3018,0.4642
+atce_problem,execution,0.368,0.2434,0.5002,0.3239,-0.5177
+atce_problem,process,0.2783,0.2138,0.34,-0.2954,0.5277
+atce_problem,code_emb,0.1201,0.0937,0.1466,0.0263,-0.1001
+atce_problem,code_emb+statement,0.0203,0.0095,0.0326,-0.0045,-0.0148

@@ -1,0 +1,21 @@
+{
+  "aoj_e": {
+    "n": 151542,
+    "problems": 1345,
+    "users": 9035,
+    "accepted_share": 0.5133
+  },
+  "atcoder_e": {
+    "n": 138700,
+    "problems": 1387,
+    "users": 25925,
+    "accepted_share": 0.5285
+  },
+  "pck": {
+    "n": 1047,
+    "problems": 13,
+    "users": 21,
+    "accepted_share": 0.2273
+  },
+  "history_feature_order": "attempt, log_dt_prob, log_dt_user, log_user_prev_n, user_prev_acc, prev_{none,WA,TLE,RE,CE,other}"
+}

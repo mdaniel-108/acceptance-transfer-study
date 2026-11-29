@@ -1,0 +1,29 @@
+{
+  "atcoder_e": {
+    "n": 138700,
+    "problems": 1387,
+    "compile_ok": 0.9538,
+    "compile_ok_accepted": 0.9866,
+    "all_pass": 0.7594,
+    "accepted_given_all_pass": 0.6066,
+    "accepted_given_not_all_pass": 0.2819
+  },
+  "aoj_e": {
+    "n": 151542,
+    "problems": 1345,
+    "compile_ok": 0.943,
+    "compile_ok_accepted": 0.9816,
+    "all_pass": 0.7124,
+    "accepted_given_all_pass": 0.6035,
+    "accepted_given_not_all_pass": 0.2899
+  },
+  "pck": {
+    "n": 1047,
+    "problems": 13,
+    "compile_ok": 0.9265,
+    "compile_ok_accepted": 1.0,
+    "all_pass": 0.3553,
+    "accepted_given_all_pass": 0.4328,
+    "accepted_given_not_all_pass": 0.1141
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "aoj": {
+    "n": 12482,
+    "users": 2265,
+    "problems": 50,
+    "model0": {
+      "sd": {
+        "user": 1.160997876196777,
+        "problem": 1.056716081517328
+      },
+      "share": {
+        "user": 0.2342,
+        "problem": 0.1941
+      },
+      "residual_share": 0.5717,
+      "fixed": {
+        "Intercept": 0.414
+      }
+    },
+    "model1": {
+      "sd": {
+        "user": 1.0135790926347674,
+        "problem": 0.8906904605612336
+      },
+      "share": {
+        "user": 0.201,
+        "problem": 0.1552
+      },
+      "residual_share": 0.6437,
+      "fixed": {
+        "Intercept": 0.0844,
+        "score": 0.4881
+      }
+    }
+  },
+  "pck": {
+    "n": 1047,
+    "users": 21,
+    "problems": 13,
+    "model0": {
+      "sd": {
+        "user": 0.616683114986614,
+        "problem": 0.8952356221693417
+      },
+      "share": {
+        "user": 0.085,
+        "problem": 0.1792
+      },
+      "residual_share": 0.7357,
+      "fixed": {
+        "Intercept": -0.9407
+      }
+    },
+    "model1": {
+      "sd": {
+        "user": 0.8312711594107791,
+        "problem": 0.4186648281605692
+      },
+      "share": {
+        "user": 0.1663,
+        "problem": 0.0422
+      },
+      "residual_share": 0.7916,
+      "fixed": {
+        "Intercept": -0.5135,
+        "score": 0.1711
+      }
+    }
+  }
+}

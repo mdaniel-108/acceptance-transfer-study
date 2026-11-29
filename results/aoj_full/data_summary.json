@@ -1,0 +1,15 @@
+{
+  "problems": 1433,
+  "submissions": 360598,
+  "users": 12233,
+  "trajectories": 159760,
+  "accepted_share": 0.51,
+  "users_ge5_problems": 3850,
+  "language": {
+    "C++": 288873,
+    "C": 39926,
+    "Java": 31799
+  },
+  "newly_extracted": 139528,
+  "problems_with_sample_io": 1345
+}

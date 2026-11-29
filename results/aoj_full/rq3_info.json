@@ -1,0 +1,9 @@
+{
+  "aoj_embedding_nonfinite_set_to_zero": {
+    "values": 68,
+    "rows": 68,
+    "statement_values": 176
+  },
+  "folds": "unseen problem, 5 folds, one repeat",
+  "epochs": 8
+}

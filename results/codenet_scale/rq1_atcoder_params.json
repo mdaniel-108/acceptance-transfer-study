@@ -1,0 +1,26 @@
+{
+ "random|token_sgd": {
+  "{\"alpha\": 0.0001}": 5
+ },
+ "random|struct_gb": {
+  "{\"max_depth\": 3, \"max_iter\": 300}": 5
+ },
+ "participant|token_sgd": {
+  "{\"alpha\": 0.0001}": 5
+ },
+ "participant|struct_gb": {
+  "{\"max_depth\": 3, \"max_iter\": 300}": 5
+ },
+ "problem|token_sgd": {
+  "{\"alpha\": 0.0001}": 5
+ },
+ "problem|struct_gb": {
+  "{\"max_depth\": 3, \"max_iter\": 300}": 5
+ },
+ "crossed|token_sgd": {
+  "{\"alpha\": 0.0001}": 5
+ },
+ "crossed|struct_gb": {
+  "{\"max_depth\": 3, \"max_iter\": 300}": 5
+ }
+}
