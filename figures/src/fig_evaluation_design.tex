@@ -1,0 +1,120 @@
+% Evaluation design. Compile: pdflatex fig_evaluation_design.tex
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{libertine}
+\usetikzlibrary{arrows.meta,calc,patterns,decorations.pathreplacing}
+\definecolor{train}{HTML}{DCE9F5}
+\definecolor{test}{HTML}{E8833A}
+\definecolor{contest}{HTML}{FBE3CF}
+\definecolor{edge}{HTML}{555555}
+\newcommand{\T}[1]{{\footnotesize\bfseries #1}}
+\begin{document}
+\begin{tikzpicture}[
+  font=\scriptsize,
+  arr/.style={-{Stealth[length=4pt]}, line width=0.6pt, draw=edge},
+  box/.style={draw=edge, rounded corners=2pt, align=center, inner sep=3pt, line width=0.5pt},
+  lo/.style={pattern=north east lines, pattern color=black!40},
+]
+\def\c{0.3}   % cell size
+\def\n{6}     % 6 participants x 6 problems
+% \grid{x}{y}{title}{code that sets \k: 0 training, 1 test, 2 left out}
+\newcommand{\grid}[4]{%
+  \begin{scope}[shift={(#1,#2)}]
+    \foreach \r in {1,...,\n}{\foreach \col in {1,...,\n}{%
+      #4%
+      \ifnum\k=0 \fill[train] ({(\col-1)*\c},{-\r*\c}) rectangle ++(\c,\c);\fi
+      \ifnum\k=1 \fill[test]  ({(\col-1)*\c},{-\r*\c}) rectangle ++(\c,\c);\fi
+      \ifnum\k=2 \fill[lo] ({(\col-1)*\c},{-\r*\c}) rectangle ++(\c,\c);\fi
+    }}
+    \draw[white, line width=0.8pt] (0,0) grid[step=\c] (\n*\c,-\n*\c);
+    \draw[edge, line width=0.5pt] (0,0) rectangle (\n*\c,-\n*\c);
+    \node[anchor=south, align=center] at (\n*\c/2,0.04) {\T{#3}};
+  \end{scope}}
+
+% ================= (a) cross-validation settings =================
+\node[anchor=west] at (-0.75,0.75) {\T{(a) Five-fold cross-validation (one test fold shown)}};
+\grid{0}{0}{Random}{%
+  \pgfmathtruncatemacro{\k}{((\r==1&&\col==5)||(\r==2&&\col==2)||(\r==3&&\col==6)||(\r==4&&\col==3)||(\r==5&&\col==1)||(\r==5&&\col==4)||(\r==6&&\col==6)) ? 1 : 0}}
+\grid{2.6}{0}{Unseen participant}{%
+  \pgfmathtruncatemacro{\k}{(\r==2 || \r==3) ? 1 : 0}}
+\grid{5.2}{0}{Unseen problem}{%
+  \pgfmathtruncatemacro{\k}{(\col==4 || \col==5) ? 1 : 0}}
+\grid{7.8}{0}{Crossed}{%
+  \pgfmathtruncatemacro{\a}{(\r==2 || \r==3) ? 1 : 0}%
+  \pgfmathtruncatemacro{\b}{(\col==4 || \col==5) ? 1 : 0}%
+  \pgfmathtruncatemacro{\k}{(\a==1 && \b==1) ? 1 : ((\a+\b)==1 ? 2 : 0)}}
+\node[rotate=90, anchor=south] at (-0.05,-\n*\c/2) {participants};
+\node[anchor=north] at (\n*\c/2,-\n*\c-0.02) {problems};
+
+% legend
+\begin{scope}[shift={(10.4,-0.2)}]
+  \fill[train] (0,0) rectangle (0.3,-0.3); \draw[edge,line width=0.3pt] (0,0) rectangle (0.3,-0.3);
+  \node[anchor=west] at (0.38,-0.15) {training};
+  \fill[test] (0,-0.5) rectangle (0.3,-0.8); \draw[edge,line width=0.3pt] (0,-0.5) rectangle (0.3,-0.8);
+  \node[anchor=west] at (0.38,-0.65) {test};
+  \fill[lo] (0,-1.0) rectangle (0.3,-1.3); \draw[edge,line width=0.3pt] (0,-1.0) rectangle (0.3,-1.3);
+  \node[anchor=west, align=left] at (0.38,-1.15) {left out};
+\end{scope}
+
+% ================= (b) temporal split =================
+\def\ty{-2.6}
+\node[anchor=west] at (-0.75,\ty) {\T{(b) Temporal split (Aizu Online Judge)}};
+\def\yw{0.42}
+\foreach \yr [count=\i from 0] in {2009,...,2020}{
+  \pgfmathtruncatemacro{\kk}{\yr<2018 ? 0 : (\yr==2018 ? 2 : 1)}
+  \ifnum\kk=0 \fill[train] (\i*\yw,\ty-0.85) rectangle ++(\yw,-0.32);\fi
+  \ifnum\kk=1 \fill[test]  (\i*\yw,\ty-0.85) rectangle ++(\yw,-0.32);\fi
+  \ifnum\kk=2 \fill[lo]    (\i*\yw,\ty-0.85) rectangle ++(\yw,-0.32);\fi
+  \draw[white, line width=0.8pt] (\i*\yw,\ty-0.85) rectangle ++(\yw,-0.32);
+}
+\draw[edge, line width=0.5pt] (0,\ty-0.85) rectangle (12*\yw,\ty-1.17);
+\foreach \yr/\i in {2009/0, 2017/8, 2019/10, 2020/11}
+  \node[anchor=north, font=\tiny] at (\i*\yw+\yw/2,\ty-1.19) {\yr};
+\draw[decorate, decoration={brace, amplitude=3pt}] (0,\ty-0.79) -- node[above=2pt] {training} (9*\yw,\ty-0.79);
+\draw[decorate, decoration={brace, amplitude=3pt}] (10*\yw,\ty-0.79) -- node[above=2pt] {test} (12*\yw,\ty-0.79);
+\node[anchor=north west, align=left, text width=6cm] at (-0.05,\ty-1.45)
+  {Test results also reported for unseen problems and users.};
+
+% ================= (c) across datasets =================
+\def\cx{6.4}
+\node[anchor=west] at (\cx-0.3,\ty) {\T{(c) Across datasets (no contest data used for training)}};
+\node[box, fill=train, minimum width=2.3cm] (aoj) at (\cx+1.15,\ty-0.7) {Aizu Online Judge};
+\node[box, fill=train, minimum width=2.3cm] (atc) at (\cx+1.15,\ty-1.7) {AtCoder};
+\draw[arr, {Stealth[length=4pt]}-{Stealth[length=4pt]}] (aoj.south) -- node[right, align=left] {transfer} (atc.north);
+\node[box, fill=contest, minimum width=2.4cm] (pck) at (\cx+4.85,\ty-1.2) {AI-assisted contest};
+\draw[arr] (aoj.east) -- (pck.north west);
+\draw[arr] (atc.east) -- (pck.south west);
+\node[anchor=south, align=center] at (pck.north) [yshift=0.1cm] {trained on one judge\\or on both};
+\node[anchor=north, align=center] at (pck.south) [yshift=-0.1cm] {no fitting, tuning\\or recalibration};
+
+% ================= (d) bootstrap =================
+\def\dy{-5.0}
+\node[anchor=west] at (-0.75,\dy) {\T{(d) One replicate of the paired two-way cluster bootstrap}};
+\def\bc{0.42}
+\begin{scope}[shift={(0.75,\dy-0.75)}]
+  % draw counts
+  \foreach \cu [count=\r] in {2,0,1,1} {
+    \node[anchor=east] at (-0.05,{-(\r-0.5)*\bc}) {$c_u{=}\cu$};
+  }
+  \foreach \cq [count=\col] in {1,2,0,1} {
+    \node[anchor=south] at ({(\col-0.5)*\bc},0.02) {$\cq$};
+  }
+  \node[anchor=south east] at (-0.05,0.02) {$c_q$};
+  \foreach \cu [count=\r] in {2,0,1,1} {
+    \foreach \cq [count=\col] in {1,2,0,1} {
+      \pgfmathtruncatemacro{\w}{\cu*\cq}
+      \ifnum\w=0 \fill[black!6] ({(\col-1)*\bc},{-\r*\bc}) rectangle ++(\bc,\bc);
+      \else \fill[train] ({(\col-1)*\bc},{-\r*\bc}) rectangle ++(\bc,\bc);\fi
+      \node at ({(\col-0.5)*\bc},{-(\r-0.5)*\bc}) {\w};
+    }
+  }
+  \draw[white, line width=0.8pt] (0,0) grid[step=\bc] (4*\bc,-4*\bc);
+  \draw[edge, line width=0.5pt] (0,0) rectangle (4*\bc,-4*\bc);
+\end{scope}
+\node[anchor=west, align=left, text width=9.0cm] at (3.0,\dy-1.6)
+  {Participants and problems are drawn with replacement, independently;\\
+   each submission is weighted by $w_i = c_u c_q$. Predictions stay fixed and\\
+   every model is scored on the same replicates, so differences are paired.\\
+   Replicates: 300 (Aizu Online Judge), 500 (AtCoder), 2,000 (contest).};
+\end{tikzpicture}
+\end{document}

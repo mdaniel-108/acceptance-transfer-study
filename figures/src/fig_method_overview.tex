@@ -1,0 +1,63 @@
+% Methodology overview. Compile: pdflatex fig_method_overview.tex
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{libertine}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{judge}{HTML}{DCE9F5}
+\definecolor{contest}{HTML}{FBE3CF}
+\definecolor{info}{HTML}{EEEEEE}
+\definecolor{edge}{HTML}{555555}
+\newcommand{\T}[1]{{\footnotesize\bfseries #1}}
+\begin{document}
+\begin{tikzpicture}[
+  font=\scriptsize,
+  box/.style={draw=edge, rounded corners=2pt, align=center, inner sep=2pt,
+              line width=0.5pt, anchor=north west,
+              execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+  band/.style={font=\footnotesize\bfseries, anchor=east, align=right},
+  arr/.style={-{Stealth[length=4pt]}, line width=0.6pt, draw=edge},
+]
+\def\W{12.6}
+% box(x, y, width, height, fill, name, text)
+\newcommand{\bx}[7]{\pgfmathsetlengthmacro{\tw}{#3cm-5pt}%
+  \node[box, fill=#5, text width=\tw, minimum height=#4cm,
+  minimum width=#3cm] (#6) at (#1,#2) {#7};}
+
+% ---------------- Data ----------------
+\def\y{0}\def\h{1.45}
+\bx{0}{\y}{4.0}{\h}{judge}{aoj}{\T{Aizu Online Judge}\\2009--2020\\1,433 problems\\1,359,391 submissions}
+\bx{4.3}{\y}{4.0}{\h}{judge}{atc}{\T{AtCoder}\\2016--2020\\1,412 problems\\414,272 sampled submissions}
+\bx{8.6}{\y}{4.0}{\h}{contest}{pck}{\T{AI-assisted contest}\\13 unseen problems\\21 participants, 1,047 submissions\\every AI request logged}
+\node[band] at (-0.15,\y-\h/2) {Data};
+
+% ---------------- Information types ----------------
+\def\y{-1.95}\def\h{1.2}
+\def\iw{1.9}
+\bx{0}{\y}{\iw}{\h}{info}{tok}{\T{Tokens}\\code n-grams}
+\bx{2.02}{\y}{\iw}{\h}{info}{str}{\T{Structure}\\22 code features}
+\bx{4.04}{\y}{\iw}{\h}{info}{exe}{\T{Execution}\\runs on the\\sample inputs}
+\bx{6.06}{\y}{\iw}{\h}{info}{emb}{\T{Embeddings}\\frozen code\\language model}
+\bx{8.08}{\y}{\iw}{\h}{info}{his}{\T{History}\\earlier\\submissions}
+\bx{10.1}{\y}{2.5}{\h}{contest}{rec}{\T{Contest records}\\AI log, staged access\\(contest only)}
+\node[band] at (-0.15,\y-\h/2) {Information};
+
+% ---------------- Models ----------------
+\def\y{-3.65}\def\h{1.3}
+\bx{0}{\y}{4.0}{\h}{white}{single}{\T{One information type}\\gradient boosting\\(logistic regression, forests\\and MLP for comparison)}
+\bx{4.3}{\y}{4.0}{\h}{white}{comb}{\T{Combinations}\\mean, early fusion, stacking,\\gated mixture,\\multi-view network}
+\bx{8.6}{\y}{4.0}{\h}{white}{base}{\T{Code-free references}\\participant and problem rates,\\online Elo,\\sample-run rules}
+\node[band] at (-0.15,\y-\h/2) {Models};
+
+% ---------------- Evaluation ----------------
+\def\y{-5.45}\def\h{1.5}
+\bx{0}{\y}{6.15}{\h}{judge}{within}{\T{Within each dataset} (RQ1, RQ2)\\random, unseen participant, unseen problem,\\crossed; temporal split on Aizu Online Judge}
+\bx{6.45}{\y}{6.15}{\h}{contest}{across}{\T{Across datasets} (RQ3)\\transfer between datasets;\\transferable predictor (execution, structure,\\history) trained on both judges and applied to\\the contest without fitting or recalibration}
+\node[band] at (-0.15,\y-\h/2) {Evaluation};
+\bx{0}{-7.15}{\W}{1.0}{white}{metrics}{\T{Metrics}\\ROC-AUC, within-problem ROC-AUC, calibration slope; 95\% paired two-way cluster bootstrap intervals;\\for the transferable predictor also triage, cold start, few-label adaptation and conformal sets}
+
+% ---------------- Arrows (centre line, between rows) ----------------
+\draw[arr] (\W/2,-1.45) -- (\W/2,-1.95);
+\draw[arr] (\W/2,-3.15) -- (\W/2,-3.65);
+\draw[arr] (\W/2,-4.95) -- (\W/2,-5.45);
+\end{tikzpicture}
+\end{document}

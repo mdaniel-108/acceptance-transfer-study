@@ -20,7 +20,7 @@ crossed and temporal hold-outs, against code-free baselines, and in transfer bet
 | [`code/`](code/) | The full analysis pipeline (see [Pipeline](#pipeline)); input locations in [`code/config.py`](code/config.py) |
 | [`data/`](data/) | Code-free feature tables: executed AOJ and AtCoder submissions, and the pseudonymised contest table |
 | [`results/`](results/) | Aggregate outputs of every analysis (CSV, JSON) |
-| [`figures/`](figures/) | Figures (PDF, with PNG copies for viewing), rebuilt from `results/` by `code/make_figures.py` |
+| [`figures/`](figures/) | Figures (PDF, with PNG copies for viewing): result figures rebuilt from `results/` by `code/make_figures.py`; the two design diagrams from TikZ sources in `figures/src/` |
 | [`reproduce/`](reproduce/) | A script that recomputes the transferable-predictor results from `data/` and checks them against `results/` |
 
 ## Research questions and main results
@@ -34,6 +34,16 @@ ROC-AUC with 95% two-way cluster bootstrap intervals; files are under `results/`
 | RQ3 | Do judge-trained predictors work on the contest? | Code-text models transfer at 0.52-0.62. A predictor trained once on both judges with execution, structure and history reaches 0.756 (AOJ to AtCoder), 0.788 (AtCoder to AOJ) and 0.791 (0.685-0.870) on the contest without fitting, tuning or recalibrating on it, calibration slope 1.13 (`transfer_predictor/`); it ranks above simply running the statement's samples (+0.14 and +0.16 on the judges, +0.08 on the contest, where the interval includes zero, `deploy_eval/`). Against online Elo on the same rows and folds, the combined models are 0.06-0.15 higher on the judges and 0.16-0.22 on the contest (`elo_combo/`). |
 
 ## Figures
+
+**Study overview.** Datasets, information types, models and evaluation.
+
+![Study overview](figures/fig_method_overview.png)
+
+**Evaluation design.** How each cross-validation setting divides participant-problem pairs into training, test and
+left-out cells; the temporal split; transfer between datasets; and the weights of one two-way cluster bootstrap
+replicate.
+
+![Evaluation design](figures/fig_evaluation_design.png)
 
 **Hold-outs.** Token model and online Elo under each hold-out, per dataset (AOJ also on the capped sample).
 
@@ -58,7 +68,7 @@ on each target without fitting to it.
 ![Reliability](figures/fig5_reliability.png)
 
 **History by attempt.** ROC-AUC of execution + structure with and without history, by the submission's position
-(participant's first submission, first, second, third or later attempt on a problem).
+(participant's first submission, first attempt on a further problem, second attempt, third or later attempt).
 
 ![History by attempt](figures/fig6_history_by_attempt.png)
 
@@ -76,7 +86,8 @@ The script trains the transferable predictor and its variants on `data/aoj_execu
 to six significant digits, so values can differ in the third decimal. Expected last line:
 `20 of 20 checks within 0.005 of results/transfer_predictor/transfer_predictor.csv`.
 
-The figures are rebuilt from `results/` with `python code/make_figures.py` (pandas, Matplotlib).
+The result figures are rebuilt from `results/` with `python code/make_figures.py` (pandas, Matplotlib); the two
+design diagrams with `pdflatex` on the files in `figures/src/` (TikZ, Libertine font).
 
 ## Pipeline
 
