@@ -35,7 +35,7 @@ ROC-AUC with 95% two-way cluster bootstrap intervals; files are under `results/`
 
 ## Figures
 
-**Hold-outs.** Token model and online Elo under each hold-out, per dataset.
+**Hold-outs.** Token model and online Elo under each hold-out, per dataset (AOJ also on the capped sample).
 
 ![Hold-outs](figures/fig1_holdouts.png)
 
@@ -56,6 +56,11 @@ on AtCoder).
 on each target without fitting to it.
 
 ![Reliability](figures/fig5_reliability.png)
+
+**History by attempt.** ROC-AUC of execution + structure with and without history, by the submission's position
+(participant's first submission, first, second, third or later attempt on a problem).
+
+![History by attempt](figures/fig6_history_by_attempt.png)
 
 ## Reproducing the results
 
