@@ -71,7 +71,7 @@ def fig_history():
     c = c[(c["kind"] == "difference") & c["model"].str.endswith("minus execution + structure")]
     positions = ["participant's first submission", "first attempt on a problem (not the first submission)",
                  "second attempt on a problem", "third or later attempt on a problem"]
-    labels = ["First\nsubmission", "First attempt\non a problem", "Second\nattempt", "Third or\nlater"]
+    labels = ["First\nsubmission", "First attempt on\na further problem", "Second\nattempt", "Third or\nlater"]
     fig, ax = plt.subplots(figsize=(5.2, 2.4))
     for (target, col, lab, dx) in (("aoj_e_to_atcoder_e", C1, "AtCoder (trained on AOJ)", -0.2),
                                    ("atcoder_e_to_aoj_e", C2, "AOJ (trained on AtCoder)", 0.0),
