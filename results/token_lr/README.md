@@ -1,20 +1,26 @@
 # Vocabulary token model on all three datasets
 
-Script: `code/token_lr.py` (`check`, then `pck atcoder aoj_all`). Aggregates only.
+Script: `code/token_lr.py` (`check`, then `pck atcoder aoj_all`). Aggregates only; matrices and predictions stay in the
+work folder (`config.WORK_CN`).
 
 The vocabulary token model is the token model of the contest-only protocol (`code/generalization_study.py`, class
 `TokenLR`): binary code-token unigrams and bigrams, the 20,000 n-grams most frequent in the training fold (each in at
 least two training submissions), L2-regularised logistic regression with C in {0.1, 1, 10} chosen by grouped inner
 3-fold cross-validation on log loss. It is fitted exactly by full-batch L-BFGS on the GPU (intercept not penalised).
-On the judges the document frequencies are counted over a pool of the 100,000 n-grams most frequent in a random
-sample of 200,000 submissions; each outer training fold takes its 20,000 most frequent pool n-grams, and the inner
-folds reuse that vocabulary. Folds are `aoj_full.folds` with the RQ1 seed, the folds of the saved hashed-token
+On the judges every n-gram that occurs in at least 100 submissions is indexed once, without labels (candidates from
+50,000-submission chunks at a per-chunk threshold of ceil(100 / chunks), then counted exactly: AtCoder 62,055
+n-grams, AOJ 84,231). Each outer training fold counts document frequencies over its own rows only and takes its
+20,000 most frequent n-grams; the inner folds reuse that vocabulary. The 20,000th n-gram of every fold occurs in at
+least 267 (AtCoder) and 477 (AOJ) training submissions, above the pool threshold of 100 (asserted per fold), so the
+selection equals counting the training fold alone. Revision 2026-11-30: an earlier run drew the pool from a random
+sample of all submissions, test rows included; the rerun with the training-only vocabulary gives the same ROC-AUCs to
+three decimals. Folds are `aoj_full.folds` with the RQ1 seed, the folds of the saved hashed-token
 predictions and of online Elo, with one shared two-way cluster bootstrap per dataset and setting (paired).
 
 | File | Contents |
 |---|---|
 | `token_lr.csv` | ROC-AUC, within-problem ROC-AUC, calibration slope of the vocabulary token model, the hashed token model and online Elo; paired differences |
-| `token_lr_params.json` | chosen C per fold (0.1 in every fold) and the smallest training document frequency in the vocabulary |
+| `token_lr_params.json` | chosen C per fold (0.1 in every fold), the smallest training document frequency in the vocabulary, and the pool size per judge |
 | `gpu_vs_liblinear.json` | contest check: L-BFGS against the liblinear fit, C = 1, same folds |
 
 ## Results (ROC-AUC, 95% interval)

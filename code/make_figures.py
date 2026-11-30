@@ -41,20 +41,51 @@ def fig_holdouts():
     fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.4), sharey=True)
     for ax, (ds, title) in zip(axes, (("aoj_all", "Aizu Online Judge"), ("atcoder", "AtCoder"), ("pck", "Contest"))):
         sts = [s for s in SETTINGS if ((b["dataset"] == ds) & (b["setting"] == s)).any()]
-        for k, (model, col, lab, dx) in enumerate((("token model", C1, "Code-text (token) model", -0.12),
-                                                    ("online Elo", C2, "Online Elo (no code)", 0.12))):
+        series = [("token model", C1, "Token model, all data", -0.18 if ds == "aoj_all" else -0.12),
+                  ("online Elo", C2, "Online Elo (no code)", 0.0 if ds == "aoj_all" else 0.12)]
+        for k, (model, col, lab, dx) in enumerate(series):
             r = b[(b["dataset"] == ds) & (b["model"] == model)].set_index("setting").loc[sts]
             x = [i + dx for i in range(len(sts))]
             ax.errorbar(x, r["roc_auc"], yerr=[r["roc_auc"] - r["lo"], r["hi"] - r["roc_auc"]], fmt="o", ms=4.5,
                         color=col, ecolor=col, elinewidth=1.2, capsize=0, label=lab)
+        if ds == "aoj_all":  # capped sample (300 submissions per problem): the sampling sensitivity
+            c = pd.read_csv(RES / "aoj_full" / "rq1_performance.csv")
+            c = c[c["model"] == "token_sgd"].set_index("setting").loc[sts]
+            x = [i + 0.18 for i in range(len(sts))]
+            ax.errorbar(x, c["roc_auc"], yerr=[c["roc_auc"] - c["roc_auc_lo"], c["roc_auc_hi"] - c["roc_auc"]],
+                        fmt="s", ms=4, color=C3, ecolor=C3, elinewidth=1.2, capsize=0,
+                        label="Token model, capped sample")
         ax.set_xticks(range(len(sts)), [SET_LABEL[s] for s in sts], fontsize=7)
         ax.set_title(title, fontsize=8.5, color=INK)
         ax.axhline(0.5, color=MUTED, linewidth=0.6, linestyle=":")
         grid(ax)
     axes[0].set_ylabel("ROC-AUC (95% interval)")
     axes[0].set_ylim(0.45, 0.95)
-    axes[0].legend(frameon=False, loc="upper right", fontsize=7)
+    fig.legend(*axes[0].get_legend_handles_labels(), frameon=False, fontsize=7, ncol=3, loc="lower center",
+               bbox_to_anchor=(0.5, -0.17))
     save(fig, "fig1_holdouts")
+
+
+def fig_history():
+    c = pd.read_csv(RES / "deploy_eval" / "cold_start.csv")
+    c = c[(c["kind"] == "difference") & c["model"].str.endswith("minus execution + structure")]
+    positions = ["participant's first submission", "first attempt on a problem (not the first submission)",
+                 "second attempt on a problem", "third or later attempt on a problem"]
+    labels = ["First\nsubmission", "First attempt\non a problem", "Second\nattempt", "Third or\nlater"]
+    fig, ax = plt.subplots(figsize=(5.2, 2.4))
+    for (target, col, lab, dx) in (("aoj_e_to_atcoder_e", C1, "AtCoder (trained on AOJ)", -0.2),
+                                   ("atcoder_e_to_aoj_e", C2, "AOJ (trained on AtCoder)", 0.0),
+                                   ("pooled_to_pck", C3, "Contest (trained on both)", 0.2)):
+        r = c[c["target"] == target].set_index("position").loc[positions]
+        x = [i + dx for i in range(len(positions))]
+        ax.errorbar(x, r["roc_auc"], yerr=[r["roc_auc"] - r["lo"], r["hi"] - r["roc_auc"]], fmt="o", ms=4.5,
+                    color=col, ecolor=col, elinewidth=1.2, label=lab)
+    ax.axhline(0, color=MUTED, linewidth=0.8)
+    ax.set_xticks(range(len(positions)), labels, fontsize=7)
+    ax.set_ylabel("Added ROC-AUC of history\n(paired, 95% interval)")
+    ax.legend(frameon=False, fontsize=7, loc="upper left")
+    grid(ax)
+    save(fig, "fig6_history_by_attempt")
 
 
 def l1(df, analysis, view, learner):
@@ -99,7 +130,7 @@ def fig_transfer():
     t = pd.read_csv(RES / "transfer_predictor" / "transfer_predictor.csv")
     t = t[t["kind"] == "level"]
     panels = (("aoj_e_to_atcoder_e", "", "AOJ to AtCoder"), ("atcoder_e_to_aoj_e", "", "AtCoder to AOJ"),
-              ("to_pck", "pooled: ", "Both judges to contest\n(no contest label)"))
+              ("to_pck", "pooled: ", "Both judges to contest\n(no contest fitting)"))
     feats = [("tokens", "Tokens"), ("history, gradient boosting", "History"),
              ("execution + structure, gradient boosting", "Execution + structure"),
              ("execution + structure + history, gradient boosting", "Execution + structure\n+ history")]
@@ -177,4 +208,5 @@ if __name__ == "__main__":
     fig_transfer()
     fig_contest_records()
     fig_reliability()
+    fig_history()
     print("figures written to", FIG)

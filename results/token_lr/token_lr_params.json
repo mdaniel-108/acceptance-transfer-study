@@ -157,6 +157,12 @@
    }
   ]
  },
+ "atcoder_pool": {
+  "chunks": 9,
+  "chunk_min_df": 12,
+  "pool_min_total_df": 100,
+  "pool_size": 62055
+ },
  "aoj_all": {
   "random": [
    {
@@ -246,5 +252,11 @@
     "min_training_df_in_vocabulary": 477
    }
   ]
+ },
+ "aoj_all_pool": {
+  "chunks": 28,
+  "chunk_min_df": 4,
+  "pool_min_total_df": 100,
+  "pool_size": 84231
  }
 }

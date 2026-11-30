@@ -10,9 +10,10 @@ chosen from {0.1, 1, 10} by grouped inner 3-fold cross-validation on log loss (g
 
 Fitting: the logistic loss  sum_i loss_i + ||w||^2 / (2C)  (intercept not penalised) is minimised by full-batch L-BFGS
 on the GPU (torch, sparse CSR). The check command compares it with the liblinear fit on the PCK folds.
-Vocabulary: PCK exactly per fold. For the judges, the document frequencies are counted once over a candidate pool (the
-100,000 most frequent n-grams in a random sample of 200,000 submissions); each outer fold then takes the 20,000 most
-frequent pool n-grams in its training rows. The inner folds reuse the outer-fold vocabulary.
+Vocabulary: from the training rows of each outer fold only. PCK: fitted per fold directly. Judges: every n-gram with
+total document frequency >= 100 is indexed once (no labels; see pool_matrix), and each outer fold takes the 20,000
+n-grams most frequent in its training rows; because every fold's cutoff is >= 100 (checked per fold), the selection is
+identical to counting the training rows alone. The inner folds reuse the outer-fold vocabulary.
 Folds: aoj_full.folds with the RQ1 seed, the same folds as the saved hashed-token predictions (cn_scale.py rq1) and the
 online Elo of baselines.py; one two-way cluster bootstrap per dataset and setting is shared, so differences are paired.
 Output: results/token_lr/ (aggregates only); matrices and predictions stay in the work folder (config.WORK_CN).
@@ -42,7 +43,8 @@ OUT = ROOT / "results" / "token_lr"
 W = C.W
 SEED = A.SEED
 CS = (0.1, 1.0, 10.0)
-VOCAB, MIN_DF, POOL, SAMPLE = 20000, 2, 100000, 200000
+VOCAB, MIN_DF, POOL_DF, CHUNK = 20000, 2, 100, 50000
+POOL_INFO = {}
 DEV = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 if DEV.type == "cuda":
     torch.cuda.set_per_process_memory_fraction(0.75)
@@ -58,17 +60,38 @@ def vec(**kw):
                            dtype=np.float32, **kw)
 
 
+def _chunk_candidates(chunk, min_df):
+    return set(vec(min_df=min_df).fit(chunk).vocabulary_)
+
+
+def _chunk_df(chunk, vocab):
+    return np.asarray(vec(vocabulary=vocab).transform(chunk).sum(axis=0)).ravel()
+
+
 def pool_matrix(name, codes):
-    """Binary matrix over the candidate pool (judges); cached."""
-    p = W / f"{name}_toklr.npz"
+    """Binary matrix over every n-gram with total document frequency >= POOL_DF (judges); cached.
+
+    Exact superset of every fold vocabulary: an n-gram among a training fold's 20,000 most frequent has training
+    document frequency >= that fold's cutoff, so total frequency >= the cutoff; every fold checks cutoff >= POOL_DF.
+    Candidates: an n-gram with total frequency >= POOL_DF has frequency >= ceil(POOL_DF / K) in at least one of the K
+    chunks, so the union of per-chunk candidates contains it; their total frequencies are then counted exactly."""
+    from joblib import Parallel, delayed
+    p = W / f"{name}_toklr_exact.npz"
     if p.exists():
         return sp.load_npz(p).tocsr()
-    rng = np.random.default_rng(SEED)
-    idx = rng.choice(len(codes), min(SAMPLE, len(codes)), replace=False)
-    v = vec(min_df=MIN_DF, max_features=POOL).fit([codes[i] for i in idx])
-    log(name, "pool", len(v.vocabulary_))
-    X = vec(vocabulary=v.vocabulary_).transform(codes).tocsr()
+    chunks = [codes[i:i + CHUNK] for i in range(0, len(codes), CHUNK)]
+    k_min = int(np.ceil(POOL_DF / len(chunks)))
+    cand = set().union(*Parallel(n_jobs=4)(delayed(_chunk_candidates)(c, k_min) for c in chunks))
+    vocab = {t: i for i, t in enumerate(sorted(cand))}
+    log(name, "candidates", len(vocab), "chunk min_df", k_min)
+    df = np.sum(Parallel(n_jobs=4)(delayed(_chunk_df)(c, vocab) for c in chunks), axis=0)
+    terms = sorted(vocab, key=vocab.get)
+    pool = {t: j for j, t in enumerate(t for t, f in zip(terms, df) if f >= POOL_DF)}
+    del vocab, cand
+    log(name, "pool (total df >= %d)" % POOL_DF, len(pool))
+    X = sp.vstack(Parallel(n_jobs=4)(delayed(lambda c: vec(vocabulary=pool).transform(c).tocsr())(c) for c in chunks)).tocsr()
     sp.save_npz(p, X)
+    POOL_INFO[name] = dict(chunks=len(chunks), chunk_min_df=k_min, pool_min_total_df=POOL_DF, pool_size=len(pool))
     log(name, "matrix", X.shape, X.nnz)
     return X
 
@@ -184,6 +207,7 @@ def run(name):
                 preds["hashed token model"][te] = A.fit_predict("token_sgd", d, Xh, Xs, tr, te, setting, SEED)[0]
             else:
                 p, c, cut = token_lr_fold(X, y, tr, te, ig)
+                assert cut >= POOL_DF, f"fold cutoff {cut} below pool threshold {POOL_DF}: vocabulary not exact"
             preds["Token LR"][te] = p
             preds["online Elo"][te] = B.elo(d, t, tr, te)
             chosen[setting].append(dict(C=c, min_training_df_in_vocabulary=cut))
@@ -251,6 +275,8 @@ if __name__ == "__main__":
         r, c = run(name)
         rows += r
         chosen[name] = c
+        if name in POOL_INFO:
+            chosen[f"{name}_pool"] = POOL_INFO[name]
         pd.DataFrame(rows).to_csv(f, index=False)
         cj.write_text(json.dumps(chosen, indent=1), encoding="utf-8")
     log("token_lr done")
