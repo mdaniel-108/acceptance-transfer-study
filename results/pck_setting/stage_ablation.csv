@@ -1,0 +1,32 @@
+setting,model,kind,n,roc_auc,lo,hi,share_replicates_above_0
+participant,process + AI-log,level,1047,0.7493,0.6779,0.8114,
+participant,+ request counts,level,1047,0.765,0.6981,0.8252,
+participant,+ request counts + unlocked stage,level,1047,0.765,0.6981,0.8252,
+participant,+ request counts + unlocked stage + selection,level,1047,0.7862,0.7186,0.8416,
+participant,+ request counts + unlocked stage + selection + provider (full stage group),level,1047,0.7938,0.7232,0.8495,
+participant,+ unlocked stage + selection + provider (no counts),level,1047,0.7971,0.7275,0.8519,
+participant,+ provider only,level,1047,0.7452,0.6735,0.8102,
+participant,+ request counts minus process + AI-log,difference,1047,0.0157,-0.012,0.05,0.8715
+participant,+ request counts + unlocked stage minus + request counts,difference,1047,0.0,0.0,0.0,0.0
+participant,+ request counts + unlocked stage + selection minus + request counts + unlocked stage,difference,1047,0.0212,-0.0104,0.0552,0.913
+participant,+ request counts + unlocked stage + selection + provider (full stage group) minus + request counts + unlocked stage + selection,difference,1047,0.0075,-0.0091,0.0251,0.834
+participant,+ request counts + unlocked stage + selection + provider (full stage group) minus process + AI-log,difference,1047,0.0445,0.0038,0.0944,0.9825
+participant,+ unlocked stage + selection + provider (no counts) minus process + AI-log,difference,1047,0.0478,0.0069,0.0978,0.987
+participant,+ provider only minus process + AI-log,difference,1047,-0.0041,-0.0161,0.0051,0.2295
+participant,+ request counts + unlocked stage + selection + provider (full stage group) minus + unlocked stage + selection + provider (no counts),difference,1047,-0.0033,-0.0187,0.0124,0.3425
+problem,process + AI-log,level,1047,0.7184,0.6386,0.7889,
+problem,+ request counts,level,1047,0.7402,0.6599,0.8142,
+problem,+ request counts + unlocked stage,level,1047,0.7402,0.6599,0.8142,
+problem,+ request counts + unlocked stage + selection,level,1047,0.7556,0.6766,0.828,
+problem,+ request counts + unlocked stage + selection + provider (full stage group),level,1047,0.7578,0.6787,0.8292,
+problem,+ unlocked stage + selection + provider (no counts),level,1047,0.7587,0.6793,0.8292,
+problem,+ provider only,level,1047,0.718,0.6382,0.7888,
+problem,+ request counts minus process + AI-log,difference,1047,0.0218,-0.006,0.0588,0.9485
+problem,+ request counts + unlocked stage minus + request counts,difference,1047,0.0,0.0,0.0,0.0
+problem,+ request counts + unlocked stage + selection minus + request counts + unlocked stage,difference,1047,0.0154,-0.0144,0.0476,0.836
+problem,+ request counts + unlocked stage + selection + provider (full stage group) minus + request counts + unlocked stage + selection,difference,1047,0.0022,-0.0114,0.0138,0.716
+problem,+ request counts + unlocked stage + selection + provider (full stage group) minus process + AI-log,difference,1047,0.0394,0.0068,0.0815,0.99
+problem,+ unlocked stage + selection + provider (no counts) minus process + AI-log,difference,1047,0.0404,0.0069,0.0809,0.9895
+problem,+ provider only minus process + AI-log,difference,1047,-0.0003,-0.0052,0.0044,0.4535
+problem,+ request counts + unlocked stage + selection + provider (full stage group) minus + unlocked stage + selection + provider (no counts),difference,1047,-0.0009,-0.0081,0.0062,0.4565
+all,correlation of log1p(attempts on the problem) and unlocked stage,descriptive,1047,0.9127,,,

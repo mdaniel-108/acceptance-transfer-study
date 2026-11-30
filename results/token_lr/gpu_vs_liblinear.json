@@ -1,0 +1,23 @@
+[
+ {
+  "setting": "random",
+  "gpu": 0.9019,
+  "liblinear": 0.8996,
+  "max_abs_prob_diff": 0.4129,
+  "corr": 0.9978
+ },
+ {
+  "setting": "participant",
+  "gpu": 0.8615,
+  "liblinear": 0.8587,
+  "max_abs_prob_diff": 0.4855,
+  "corr": 0.99473
+ },
+ {
+  "setting": "problem",
+  "gpu": 0.5828,
+  "liblinear": 0.5907,
+  "max_abs_prob_diff": 0.4396,
+  "corr": 0.9777
+ }
+]

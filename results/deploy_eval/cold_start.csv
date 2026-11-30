@@ -1,0 +1,85 @@
+target,position,n,accepted,model,kind,roc_auc,lo,hi
+pooled_to_pck,participant's first submission,21,15,transferable predictor (execution + structure + history),level,0.9778,0.9,1.0
+pooled_to_pck,participant's first submission,21,15,execution + structure,level,0.9778,0.9,1.0
+pooled_to_pck,participant's first submission,21,15,history,level,0.5,0.5,0.5
+pooled_to_pck,participant's first submission,21,15,tokens,level,0.9222,0.775,1.0
+pooled_to_pck,participant's first submission,21,15,transferable predictor (execution + structure + history) minus execution + structure,difference,0.0,0.0,0.0
+pooled_to_pck,participant's first submission,21,15,transferable predictor (execution + structure + history) minus history,difference,0.4778,0.4,0.5
+pooled_to_pck,participant's first submission,21,15,transferable predictor (execution + structure + history) minus tokens,difference,0.0556,-0.0222,0.2039
+pooled_to_pck,first attempt on a problem (not the first submission),230,58,transferable predictor (execution + structure + history),level,0.8228,0.6774,0.9112
+pooled_to_pck,first attempt on a problem (not the first submission),230,58,execution + structure,level,0.7351,0.5569,0.8682
+pooled_to_pck,first attempt on a problem (not the first submission),230,58,history,level,0.6694,0.5196,0.7857
+pooled_to_pck,first attempt on a problem (not the first submission),230,58,tokens,level,0.6244,0.4866,0.7674
+pooled_to_pck,first attempt on a problem (not the first submission),230,58,transferable predictor (execution + structure + history) minus execution + structure,difference,0.0877,0.0103,0.1844
+pooled_to_pck,first attempt on a problem (not the first submission),230,58,transferable predictor (execution + structure + history) minus history,difference,0.1534,0.0184,0.309
+pooled_to_pck,first attempt on a problem (not the first submission),230,58,transferable predictor (execution + structure + history) minus tokens,difference,0.1984,-0.0062,0.3718
+pooled_to_pck,second attempt on a problem,185,39,transferable predictor (execution + structure + history),level,0.9085,0.8075,0.9721
+pooled_to_pck,second attempt on a problem,185,39,execution + structure,level,0.8031,0.6214,0.9259
+pooled_to_pck,second attempt on a problem,185,39,history,level,0.7591,0.5621,0.8973
+pooled_to_pck,second attempt on a problem,185,39,tokens,level,0.553,0.3101,0.7638
+pooled_to_pck,second attempt on a problem,185,39,transferable predictor (execution + structure + history) minus execution + structure,difference,0.1054,0.0115,0.2417
+pooled_to_pck,second attempt on a problem,185,39,transferable predictor (execution + structure + history) minus history,difference,0.1494,0.0256,0.3042
+pooled_to_pck,second attempt on a problem,185,39,transferable predictor (execution + structure + history) minus tokens,difference,0.3555,0.175,0.5664
+pooled_to_pck,third or later attempt on a problem,611,126,transferable predictor (execution + structure + history),level,0.7503,0.6306,0.8513
+pooled_to_pck,third or later attempt on a problem,611,126,execution + structure,level,0.7295,0.5883,0.8466
+pooled_to_pck,third or later attempt on a problem,611,126,history,level,0.5876,0.4807,0.6813
+pooled_to_pck,third or later attempt on a problem,611,126,tokens,level,0.5183,0.3828,0.6348
+pooled_to_pck,third or later attempt on a problem,611,126,transferable predictor (execution + structure + history) minus execution + structure,difference,0.0208,-0.0375,0.0968
+pooled_to_pck,third or later attempt on a problem,611,126,transferable predictor (execution + structure + history) minus history,difference,0.1627,0.0686,0.2792
+pooled_to_pck,third or later attempt on a problem,611,126,transferable predictor (execution + structure + history) minus tokens,difference,0.232,0.0842,0.3718
+aoj_e_to_atcoder_e,participant's first submission,12328,7319,transferable predictor (execution + structure + history),level,0.775,0.7567,0.7934
+aoj_e_to_atcoder_e,participant's first submission,12328,7319,execution + structure,level,0.7849,0.7677,0.8019
+aoj_e_to_atcoder_e,participant's first submission,12328,7319,history,level,0.5,0.5,0.5
+aoj_e_to_atcoder_e,participant's first submission,12328,7319,tokens,level,0.5943,0.5747,0.6115
+aoj_e_to_atcoder_e,participant's first submission,12328,7319,transferable predictor (execution + structure + history) minus execution + structure,difference,-0.0098,-0.0142,-0.0056
+aoj_e_to_atcoder_e,participant's first submission,12328,7319,transferable predictor (execution + structure + history) minus history,difference,0.275,0.2567,0.2934
+aoj_e_to_atcoder_e,participant's first submission,12328,7319,transferable predictor (execution + structure + history) minus tokens,difference,0.1807,0.1561,0.2047
+aoj_e_to_atcoder_e,first attempt on a problem (not the first submission),55752,36022,transferable predictor (execution + structure + history),level,0.6954,0.6828,0.706
+aoj_e_to_atcoder_e,first attempt on a problem (not the first submission),55752,36022,execution + structure,level,0.7167,0.7024,0.7283
+aoj_e_to_atcoder_e,first attempt on a problem (not the first submission),55752,36022,history,level,0.5652,0.5556,0.5738
+aoj_e_to_atcoder_e,first attempt on a problem (not the first submission),55752,36022,tokens,level,0.5471,0.5369,0.5574
+aoj_e_to_atcoder_e,first attempt on a problem (not the first submission),55752,36022,transferable predictor (execution + structure + history) minus execution + structure,difference,-0.0213,-0.0281,-0.0151
+aoj_e_to_atcoder_e,first attempt on a problem (not the first submission),55752,36022,transferable predictor (execution + structure + history) minus history,difference,0.1303,0.1203,0.1395
+aoj_e_to_atcoder_e,first attempt on a problem (not the first submission),55752,36022,transferable predictor (execution + structure + history) minus tokens,difference,0.1483,0.1333,0.1623
+aoj_e_to_atcoder_e,second attempt on a problem,26160,12642,transferable predictor (execution + structure + history),level,0.7297,0.7164,0.7417
+aoj_e_to_atcoder_e,second attempt on a problem,26160,12642,execution + structure,level,0.6959,0.6822,0.7084
+aoj_e_to_atcoder_e,second attempt on a problem,26160,12642,history,level,0.6206,0.6084,0.632
+aoj_e_to_atcoder_e,second attempt on a problem,26160,12642,tokens,level,0.561,0.547,0.573
+aoj_e_to_atcoder_e,second attempt on a problem,26160,12642,transferable predictor (execution + structure + history) minus execution + structure,difference,0.0338,0.0258,0.0418
+aoj_e_to_atcoder_e,second attempt on a problem,26160,12642,transferable predictor (execution + structure + history) minus history,difference,0.1091,0.0973,0.1232
+aoj_e_to_atcoder_e,second attempt on a problem,26160,12642,transferable predictor (execution + structure + history) minus tokens,difference,0.1687,0.1526,0.1862
+aoj_e_to_atcoder_e,third or later attempt on a problem,44460,17315,transferable predictor (execution + structure + history),level,0.7401,0.7289,0.7526
+aoj_e_to_atcoder_e,third or later attempt on a problem,44460,17315,execution + structure,level,0.6821,0.6665,0.6988
+aoj_e_to_atcoder_e,third or later attempt on a problem,44460,17315,history,level,0.6684,0.6582,0.681
+aoj_e_to_atcoder_e,third or later attempt on a problem,44460,17315,tokens,level,0.5522,0.5366,0.5635
+aoj_e_to_atcoder_e,third or later attempt on a problem,44460,17315,transferable predictor (execution + structure + history) minus execution + structure,difference,0.058,0.0493,0.0677
+aoj_e_to_atcoder_e,third or later attempt on a problem,44460,17315,transferable predictor (execution + structure + history) minus history,difference,0.0718,0.0628,0.0806
+aoj_e_to_atcoder_e,third or later attempt on a problem,44460,17315,transferable predictor (execution + structure + history) minus tokens,difference,0.1879,0.171,0.2082
+atcoder_e_to_aoj_e,participant's first submission,4508,2989,transferable predictor (execution + structure + history),level,0.7983,0.7676,0.8261
+atcoder_e_to_aoj_e,participant's first submission,4508,2989,execution + structure,level,0.7968,0.7669,0.8248
+atcoder_e_to_aoj_e,participant's first submission,4508,2989,history,level,0.5,0.5,0.5
+atcoder_e_to_aoj_e,participant's first submission,4508,2989,tokens,level,0.6109,0.5814,0.6461
+atcoder_e_to_aoj_e,participant's first submission,4508,2989,transferable predictor (execution + structure + history) minus execution + structure,difference,0.0016,-0.0044,0.0079
+atcoder_e_to_aoj_e,participant's first submission,4508,2989,transferable predictor (execution + structure + history) minus history,difference,0.2983,0.2676,0.3261
+atcoder_e_to_aoj_e,participant's first submission,4508,2989,transferable predictor (execution + structure + history) minus tokens,difference,0.1874,0.1505,0.228
+atcoder_e_to_aoj_e,first attempt on a problem (not the first submission),63536,43023,transferable predictor (execution + structure + history),level,0.7335,0.719,0.7471
+atcoder_e_to_aoj_e,first attempt on a problem (not the first submission),63536,43023,execution + structure,level,0.7046,0.6915,0.7164
+atcoder_e_to_aoj_e,first attempt on a problem (not the first submission),63536,43023,history,level,0.694,0.6785,0.7085
+atcoder_e_to_aoj_e,first attempt on a problem (not the first submission),63536,43023,tokens,level,0.5981,0.5876,0.6097
+atcoder_e_to_aoj_e,first attempt on a problem (not the first submission),63536,43023,transferable predictor (execution + structure + history) minus execution + structure,difference,0.0289,0.0245,0.0337
+atcoder_e_to_aoj_e,first attempt on a problem (not the first submission),63536,43023,transferable predictor (execution + structure + history) minus history,difference,0.0395,0.0256,0.0523
+atcoder_e_to_aoj_e,first attempt on a problem (not the first submission),63536,43023,transferable predictor (execution + structure + history) minus tokens,difference,0.1354,0.1205,0.1475
+atcoder_e_to_aoj_e,second attempt on a problem,24769,11296,transferable predictor (execution + structure + history),level,0.736,0.7243,0.7479
+atcoder_e_to_aoj_e,second attempt on a problem,24769,11296,execution + structure,level,0.6794,0.6647,0.6934
+atcoder_e_to_aoj_e,second attempt on a problem,24769,11296,history,level,0.6491,0.636,0.6603
+atcoder_e_to_aoj_e,second attempt on a problem,24769,11296,tokens,level,0.5703,0.558,0.5834
+atcoder_e_to_aoj_e,second attempt on a problem,24769,11296,transferable predictor (execution + structure + history) minus execution + structure,difference,0.0567,0.049,0.0654
+atcoder_e_to_aoj_e,second attempt on a problem,24769,11296,transferable predictor (execution + structure + history) minus history,difference,0.0869,0.0738,0.1012
+atcoder_e_to_aoj_e,second attempt on a problem,24769,11296,transferable predictor (execution + structure + history) minus tokens,difference,0.1657,0.1489,0.1818
+atcoder_e_to_aoj_e,third or later attempt on a problem,58729,20482,transferable predictor (execution + structure + history),level,0.7534,0.7409,0.7652
+atcoder_e_to_aoj_e,third or later attempt on a problem,58729,20482,execution + structure,level,0.6803,0.6644,0.6951
+atcoder_e_to_aoj_e,third or later attempt on a problem,58729,20482,history,level,0.6963,0.6831,0.7079
+atcoder_e_to_aoj_e,third or later attempt on a problem,58729,20482,tokens,level,0.5633,0.5506,0.5763
+atcoder_e_to_aoj_e,third or later attempt on a problem,58729,20482,transferable predictor (execution + structure + history) minus execution + structure,difference,0.0731,0.0633,0.084
+atcoder_e_to_aoj_e,third or later attempt on a problem,58729,20482,transferable predictor (execution + structure + history) minus history,difference,0.0571,0.0473,0.0668
+atcoder_e_to_aoj_e,third or later attempt on a problem,58729,20482,transferable predictor (execution + structure + history) minus tokens,difference,0.1901,0.1734,0.2062

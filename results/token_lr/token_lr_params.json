@@ -1,0 +1,250 @@
+{
+ "pck": {
+  "random": [
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 2
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 2
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 2
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 2
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 2
+   }
+  ],
+  "participant": [
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 2
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 2
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 2
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 2
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 2
+   }
+  ],
+  "problem": [
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 2
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 2
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 2
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 2
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 2
+   }
+  ]
+ },
+ "atcoder": {
+  "random": [
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 338
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 337
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 337
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 337
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 338
+   }
+  ],
+  "participant": [
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 340
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 340
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 329
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 347
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 346
+   }
+  ],
+  "problem": [
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 332
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 336
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 338
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 341
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 342
+   }
+  ],
+  "crossed": [
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 275
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 268
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 284
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 271
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 267
+   }
+  ]
+ },
+ "aoj_all": {
+  "random": [
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 608
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 608
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 608
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 607
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 612
+   }
+  ],
+  "participant": [
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 617
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 616
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 609
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 614
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 612
+   }
+  ],
+  "problem": [
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 613
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 614
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 609
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 613
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 601
+   }
+  ],
+  "crossed": [
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 478
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 498
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 496
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 501
+   },
+   {
+    "C": 0.1,
+    "min_training_df_in_vocabulary": 477
+   }
+  ]
+ }
+}

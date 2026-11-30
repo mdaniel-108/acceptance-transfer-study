@@ -152,9 +152,29 @@ def fig_contest_records():
     save(fig, "fig4_contest_records")
 
 
+def fig_reliability():
+    r = pd.read_csv(RES / "deploy_eval" / "reliability.csv")
+    panels = (("aoj_e_to_atcoder_e", "AOJ to AtCoder"), ("atcoder_e_to_aoj_e", "AtCoder to AOJ"),
+              ("pooled_to_pck", "Both judges to contest"))
+    fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.5), sharex=True, sharey=True)
+    for ax, (target, title) in zip(axes, panels):
+        d = r[r["target"] == target]
+        ax.plot([0, 1], [0, 1], color=MUTED, linewidth=0.8, linestyle=":")
+        ax.plot(d["mean_prediction"], d["accepted_share"], "-o", color=C1, ms=4.5, linewidth=1.6)
+        ax.set_title(title, fontsize=8.5, color=INK)
+        ax.set_xlim(0, 1)
+        ax.set_ylim(0, 1)
+        ax.set_aspect("equal")
+        grid(ax, "both")
+    axes[0].set_ylabel("Observed accepted share")
+    axes[1].set_xlabel("Mean predicted probability (ten equal-count bins)")
+    save(fig, "fig5_reliability")
+
+
 if __name__ == "__main__":
     fig_holdouts()
     fig_information()
     fig_transfer()
     fig_contest_records()
+    fig_reliability()
     print("figures written to", FIG)

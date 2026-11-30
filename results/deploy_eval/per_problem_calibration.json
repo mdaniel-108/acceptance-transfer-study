@@ -1,0 +1,26 @@
+[
+ {
+  "target": "pooled_to_pck",
+  "problems": 13,
+  "mean_abs_error_of_problem_means": 0.0912,
+  "weighted_mean_abs_error": 0.0963,
+  "correlation_of_problem_means": 0.9129,
+  "share_problems_overpredicted": 0.6923
+ },
+ {
+  "target": "aoj_e_to_atcoder_e",
+  "problems": 1387,
+  "mean_abs_error_of_problem_means": 0.1065,
+  "weighted_mean_abs_error": 0.1065,
+  "correlation_of_problem_means": 0.7577,
+  "share_problems_overpredicted": 0.5465
+ },
+ {
+  "target": "atcoder_e_to_aoj_e",
+  "problems": 1345,
+  "mean_abs_error_of_problem_means": 0.1106,
+  "weighted_mean_abs_error": 0.1104,
+  "correlation_of_problem_means": 0.7181,
+  "share_problems_overpredicted": 0.3822
+ }
+]

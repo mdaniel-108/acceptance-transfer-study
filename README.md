@@ -29,9 +29,9 @@ ROC-AUC with 95% two-way cluster bootstrap intervals; files are under `results/`
 
 | | Question | Result |
 |---|---|---|
-| RQ1 | How much accuracy survives for unseen participants, unseen problems, both, and a later period? | The largest loss comes with new problems on all three datasets: token model AOJ 0.763 (random) to 0.719 (unseen participant) and 0.664 (unseen problem); AtCoder 0.721 to 0.667 and 0.648; contest 0.835 to 0.806 and 0.587 (`codenet_scale/rq1_*.csv`, `codenet_scale/baselines.csv`). A sample capped at 300 submissions per problem makes new participants look almost as costly as new problems (AOJ 0.663 vs 0.655, `aoj_full/rq1_performance.csv`). An online Elo rating that reads no code reaches 0.736 for unseen AOJ problems (`codenet_scale/baselines.csv`). |
+| RQ1 | How much accuracy survives for unseen participants, unseen problems, both, and a later period? | The largest loss comes with new problems on all three datasets: token model AOJ 0.763 (random) to 0.719 (unseen participant) and 0.664 (unseen problem); AtCoder 0.721 to 0.667 and 0.648; contest 0.835 to 0.806 and 0.587 (`codenet_scale/rq1_*.csv`, `codenet_scale/baselines.csv`). A sample capped at 300 submissions per problem makes new participants look almost as costly as new problems (AOJ 0.663 vs 0.655, `aoj_full/rq1_performance.csv`). An online Elo rating that reads no code reaches 0.736 for unseen AOJ problems (`codenet_scale/baselines.csv`). A vocabulary token model fitted exactly is within 0.015 of the hashed token model on the judges and shows the same loss for new problems on all three datasets (`token_lr/`). |
 | RQ2 | Which information carries over? | Behaviour on the statement's sample inputs with code structure: 0.725 (AOJ) and 0.737 (AtCoder) for unseen problems (`aoj_full/rq3_execution.csv`, `codenet_scale/atcoder_execution.csv`). Combining all information reaches 0.81 (AOJ) and 0.78 (AtCoder) for unseen problems, carried by execution and submission history (`combination/`). In the contest, the record of staged AI access adds +0.045 and +0.039 over history and AI-log features (`pck_setting/`). |
-| RQ3 | Do judge-trained predictors work on the contest? | Code-text models transfer at 0.52-0.62. A predictor trained once on both judges with execution, structure and history reaches 0.756 (AOJ to AtCoder), 0.788 (AtCoder to AOJ) and 0.791 (0.685-0.870) on the contest without any contest label, calibration slope 1.13 (`transfer_predictor/`). Against online Elo on the same rows and folds, the combined models are 0.06-0.15 higher on the judges and 0.16-0.22 on the contest (`elo_combo/`). |
+| RQ3 | Do judge-trained predictors work on the contest? | Code-text models transfer at 0.52-0.62. A predictor trained once on both judges with execution, structure and history reaches 0.756 (AOJ to AtCoder), 0.788 (AtCoder to AOJ) and 0.791 (0.685-0.870) on the contest without fitting, tuning or recalibrating on it, calibration slope 1.13 (`transfer_predictor/`); it ranks above simply running the statement's samples (+0.14 and +0.16 on the judges, +0.08 on the contest, `deploy_eval/`). Against online Elo on the same rows and folds, the combined models are 0.06-0.15 higher on the judges and 0.16-0.22 on the contest (`elo_combo/`). |
 
 ## Figures
 
@@ -51,6 +51,11 @@ on AtCoder).
 **Contest records.** Added ROC-AUC of each group of contest records over history and AI-log features (paired).
 
 ![Contest records](figures/fig4_contest_records.png)
+
+**Reliability.** Observed accepted share against the transferable predictor's mean prediction (ten equal-count bins),
+on each target without fitting to it.
+
+![Reliability](figures/fig5_reliability.png)
 
 ## Reproducing the results
 
@@ -90,7 +95,10 @@ scripts.
 | 12. Contest records | `pck_setting.py` | `pck_setting/` |
 | 13. Transferable predictor | `transfer_predictor.py` | `transfer_predictor/` |
 | 14. Paired comparison with online Elo | `elo_combo.py aoje / atce / pck / transfer` | `elo_combo/` |
-| 15. Contest-only protocol (five repeats, within-problem metric, sensitivity analyses) | `generalization_study.py`, `generalization_followup.py` | `contest_generalization/` |
+| 15. Vocabulary token model (GPU) | `token_lr.py check`, `token_lr.py pck atcoder aoj_all` | `token_lr/` |
+| 16. Sample-run rules, cold start, calibration, triage | `deploy_eval.py` | `deploy_eval/` |
+| 17. Staged-access ablation | `stage_ablation.py` | `pck_setting/stage_ablation.csv` |
+| 18. Contest-only protocol (five repeats, within-problem metric, sensitivity analyses) | `generalization_study.py`, `generalization_followup.py` | `contest_generalization/` |
 | Figures | `make_figures.py` | `figures/` |
 | Release tables | `export_features.py` | `data/` |
 
