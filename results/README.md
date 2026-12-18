@@ -15,4 +15,5 @@ replicates, so rows named "A minus B" are paired differences.
 | `elo_combo/` | `code/elo_combo.py` | Paired comparison of the combined models with online Elo |
 | `token_lr/` | `code/token_lr.py` | Vocabulary token model (training-fold vocabulary, exact fit) on all three datasets, paired with the hashed token model and online Elo |
 | `deploy_eval/` | `code/deploy_eval.py` | Transferable predictor against sample-run rules; cold start by submission position; calibration (intercept, slope, Brier, log loss, reliability); triage recall and precision |
+| `pck25_transfer/` | `code/pck25_transfer.py` | The same frozen predictor applied to the PCK 2025 session (517 submissions); the PCK 2026 rows repeat `deploy_eval/` as a check; compile and sample-pass rates per language on all four datasets |
 | `contest_generalization/` | `code/generalization_study.py`, `generalization_followup.py` | Contest-only protocol: five repeated cross-validations, within-problem metric, crossed hold-out, problem indicators, compile errors excluded, per-problem results |

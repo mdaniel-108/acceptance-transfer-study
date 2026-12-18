@@ -1,0 +1,30 @@
+{
+ "n": 517,
+ "participants": 15,
+ "problems": 13,
+ "accepted": 158,
+ "accepted_share": 0.3056,
+ "languages": {
+  "C++": 233,
+  "C": 172,
+  "Java": 112
+ },
+ "compile_ok": 503,
+ "all_samples_passed": 388,
+ "accepted_and_all_passed": 158,
+ "sample_cases_per_problem": {
+  "770": 2,
+  "771": 2,
+  "772": 3,
+  "773": 3,
+  "774": 3,
+  "775": 1,
+  "776": 2,
+  "777": 1,
+  "778": 1,
+  "779": 1,
+  "780": 3,
+  "781": 1,
+  "782": 1
+ }
+}

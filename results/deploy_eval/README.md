@@ -15,22 +15,24 @@ metrics (contest 2,000, judges 300), so differences are paired.
 
 ## Main results
 
-| | AOJ to AtCoder | AtCoder to AOJ | Both judges to contest |
-|---|---|---|---|
-| Predictor (execution + structure + history) | 0.756 | 0.788 | 0.791 |
-| Rule: all samples passed | 0.619 | 0.629 | 0.708 |
-| Rule: share of samples passed | 0.619 | 0.629 | 0.687 |
-| Predictor minus all-samples rule | +0.137 (+0.131, +0.144) | +0.160 (+0.151, +0.169) | +0.083 (-0.014, +0.168) |
-| Predictor minus share rule | +0.137 | +0.160 | +0.104 (+0.008, +0.187) |
-| Recall at 20%: predictor / rule / tokens / Elo | 0.344 / 0.305 / 0.249 / 0.256 | 0.351 / 0.292 / 0.252 / 0.286 | 0.248 / 0.229 / 0.211 / 0.228 |
-| Highest possible recall at 20% | 0.424 | 0.411 | 0.259 |
-| Calibration intercept / slope | -0.12 / 0.79 | +0.21 / 1.18 | -0.41 (-0.74, -0.03) / 1.13 |
-| Brier / log loss | 0.201 / 0.591 | 0.190 / 0.561 | 0.140 / 0.442 |
-| Mean prediction / accepted share | 0.551 / 0.529 | 0.472 / 0.513 | 0.291 / 0.227 |
+| | AOJ to AtCoder | AtCoder to AOJ | Both judges to contest | Both judges to PCK 2025 |
+|---|---|---|---|---|
+| Predictor (execution + structure + history) | 0.761 | 0.794 | 0.836 | 0.900 |
+| Rule: all samples passed | 0.625 | 0.636 | 0.785 | 0.680 |
+| Rule: share of samples passed | 0.625 | 0.636 | 0.780 | 0.680 |
+| Predictor minus all-samples rule | +0.135 (+0.129, +0.141) | +0.158 (+0.150, +0.166) | +0.051 (-0.034, +0.126) | +0.221 (+0.059, +0.310) |
+| Predictor minus share rule | +0.135 | +0.158 | +0.056 (-0.025, +0.127) | +0.221 (+0.059, +0.310) |
+| Within-problem ROC-AUC: predictor / all-samples rule | 0.713 / 0.642 | 0.766 / 0.648 | 0.736 / 0.756 | 0.651 / 0.731 |
+| Recall at 20%: predictor / rule / tokens / Elo | 0.347 / 0.332 / 0.249 / 0.256 | 0.355 / 0.324 / 0.252 / 0.285 | 0.255 / 0.252 / 0.211 / 0.228 | 0.282 / 0.288 / 0.256 / 0.266 |
+| Highest possible recall at 20% | 0.424 | 0.411 | 0.259 | 0.288 |
+| Calibration intercept / slope | -0.12 / 0.77 | +0.18 / 1.19 | -0.36 (-0.70, +0.07) / 1.29 | -0.62 (-1.33, +0.35) / 1.67 |
+| Brier / log loss | 0.199 / 0.589 | 0.187 / 0.553 | 0.128 / 0.407 | 0.128 / 0.417 |
+| Mean prediction / accepted share | 0.549 / 0.528 | 0.479 / 0.513 | 0.280 / 0.227 | 0.409 / 0.306 |
 
-On the judges the samples have a single case for most problems, so the two rules coincide. On the contest, execution
-alone reaches the highest possible recall at 20% (0.259, precision 1.000).
+The PCK 2025 column is in `results/pck25_transfer/` (the same fitted model; bootstrap 2,000 replicates). On the judges
+the samples have a single case for most problems, so the two rules coincide. On the contest, execution alone reaches
+the highest possible recall at 20% (0.259, precision 1.000).
 
-Cold start: for the participant's first submission the predictor equals execution + structure (AtCoder -0.010,
-AOJ +0.002); history adds from the second attempt on (third or later: +0.058 and +0.073 on the judges). Contest first
+Cold start: for the participant's first submission the predictor equals execution + structure (AtCoder -0.006,
+AOJ +0.001); history adds from the second attempt on (third or later: +0.057 and +0.068 on the judges). Contest first
 submissions: 21 (too few to read).

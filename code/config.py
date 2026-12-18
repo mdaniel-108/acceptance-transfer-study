@@ -27,6 +27,9 @@ PCK_RECORDS = os.environ.get("ACCEPT_PCK_RECORDS", os.path.join(_ROOT, "pck2026"
 PCK_STATEMENTS = os.environ.get("ACCEPT_PCK_STATEMENTS", os.path.join(_ROOT, "pck2026", "statements"))
 PCK_SAMPLE_TESTS = os.environ.get("ACCEPT_PCK_SAMPLE_TESTS", os.path.join(_ROOT, "pck2026", "sample_tests.json"))
 
+# PCK 2025 session (private): the package with codes.csv (submissions with code and verdicts)
+PCK25_PACKAGE = os.environ.get("ACCEPT_PCK25_PACKAGE", os.path.join(_ROOT, "pck2025", "package.zip"))
+
 # frozen code model (Hugging Face cache, offline)
 HF_HOME = os.environ.get("ACCEPT_HF_HOME", os.path.join(_ROOT, "hf"))
 QWEN_DIR = os.environ.get("ACCEPT_QWEN_DIR", os.path.join(HF_HOME, "hub", "models--Qwen--Qwen2.5-Coder-0.5B", "snapshots", "main"))

@@ -1,0 +1,57 @@
+target,position,n,accepted,model,kind,roc_auc,lo,hi
+pooled_to_pck25,participant's first submission,15,15,transferable predictor (execution + structure + history),level,,,
+pooled_to_pck25,participant's first submission,15,15,execution + structure,level,,,
+pooled_to_pck25,participant's first submission,15,15,history,level,,,
+pooled_to_pck25,participant's first submission,15,15,tokens,level,,,
+pooled_to_pck25,participant's first submission,15,15,transferable predictor (execution + structure + history) minus execution + structure,difference,,,
+pooled_to_pck25,participant's first submission,15,15,transferable predictor (execution + structure + history) minus history,difference,,,
+pooled_to_pck25,participant's first submission,15,15,transferable predictor (execution + structure + history) minus tokens,difference,,,
+pooled_to_pck25,first attempt on a problem (not the first submission),169,96,transferable predictor (execution + structure + history),level,0.8439,0.6979,0.9496
+pooled_to_pck25,first attempt on a problem (not the first submission),169,96,execution + structure,level,0.7905,0.6282,0.9203
+pooled_to_pck25,first attempt on a problem (not the first submission),169,96,history,level,0.6485,0.4622,0.8161
+pooled_to_pck25,first attempt on a problem (not the first submission),169,96,tokens,level,0.5507,0.386,0.7041
+pooled_to_pck25,first attempt on a problem (not the first submission),169,96,transferable predictor (execution + structure + history) minus execution + structure,difference,0.0534,-0.0759,0.1741
+pooled_to_pck25,first attempt on a problem (not the first submission),169,96,transferable predictor (execution + structure + history) minus history,difference,0.1954,0.0767,0.3471
+pooled_to_pck25,first attempt on a problem (not the first submission),169,96,transferable predictor (execution + structure + history) minus tokens,difference,0.2932,0.0915,0.477
+pooled_to_pck25,second attempt on a problem,73,22,transferable predictor (execution + structure + history),level,0.8574,0.6875,0.9748
+pooled_to_pck25,second attempt on a problem,73,22,execution + structure,level,0.8244,0.6254,0.9736
+pooled_to_pck25,second attempt on a problem,73,22,history,level,0.6578,0.3603,0.8977
+pooled_to_pck25,second attempt on a problem,73,22,tokens,level,0.6961,0.4757,0.8783
+pooled_to_pck25,second attempt on a problem,73,22,transferable predictor (execution + structure + history) minus execution + structure,difference,0.033,-0.1316,0.1717
+pooled_to_pck25,second attempt on a problem,73,22,transferable predictor (execution + structure + history) minus history,difference,0.1996,-0.0131,0.5
+pooled_to_pck25,second attempt on a problem,73,22,transferable predictor (execution + structure + history) minus tokens,difference,0.1613,-0.0613,0.4147
+pooled_to_pck25,third or later attempt on a problem,260,25,transferable predictor (execution + structure + history),level,0.7093,0.5205,0.8971
+pooled_to_pck25,third or later attempt on a problem,260,25,execution + structure,level,0.5363,0.3358,0.8095
+pooled_to_pck25,third or later attempt on a problem,260,25,history,level,0.6895,0.4278,0.874
+pooled_to_pck25,third or later attempt on a problem,260,25,tokens,level,0.5786,0.3958,0.8424
+pooled_to_pck25,third or later attempt on a problem,260,25,transferable predictor (execution + structure + history) minus execution + structure,difference,0.1729,-0.0596,0.3495
+pooled_to_pck25,third or later attempt on a problem,260,25,transferable predictor (execution + structure + history) minus history,difference,0.0197,-0.0744,0.209
+pooled_to_pck25,third or later attempt on a problem,260,25,transferable predictor (execution + structure + history) minus tokens,difference,0.1306,-0.1382,0.379
+pooled_to_pck,participant's first submission,21,15,transferable predictor (execution + structure + history),level,1.0,1.0,1.0
+pooled_to_pck,participant's first submission,21,15,execution + structure,level,1.0,1.0,1.0
+pooled_to_pck,participant's first submission,21,15,history,level,0.5,0.5,0.5
+pooled_to_pck,participant's first submission,21,15,tokens,level,0.9222,0.775,1.0
+pooled_to_pck,participant's first submission,21,15,transferable predictor (execution + structure + history) minus execution + structure,difference,0.0,0.0,0.0
+pooled_to_pck,participant's first submission,21,15,transferable predictor (execution + structure + history) minus history,difference,0.5,0.5,0.5
+pooled_to_pck,participant's first submission,21,15,transferable predictor (execution + structure + history) minus tokens,difference,0.0778,0.0,0.225
+pooled_to_pck,first attempt on a problem (not the first submission),230,58,transferable predictor (execution + structure + history),level,0.8599,0.7117,0.9424
+pooled_to_pck,first attempt on a problem (not the first submission),230,58,execution + structure,level,0.8052,0.6103,0.9302
+pooled_to_pck,first attempt on a problem (not the first submission),230,58,history,level,0.6694,0.5196,0.7857
+pooled_to_pck,first attempt on a problem (not the first submission),230,58,tokens,level,0.6244,0.4866,0.7674
+pooled_to_pck,first attempt on a problem (not the first submission),230,58,transferable predictor (execution + structure + history) minus execution + structure,difference,0.0546,-0.0159,0.1438
+pooled_to_pck,first attempt on a problem (not the first submission),230,58,transferable predictor (execution + structure + history) minus history,difference,0.1905,0.0389,0.3611
+pooled_to_pck,first attempt on a problem (not the first submission),230,58,transferable predictor (execution + structure + history) minus tokens,difference,0.2355,0.0229,0.4115
+pooled_to_pck,second attempt on a problem,185,39,transferable predictor (execution + structure + history),level,0.924,0.8315,0.98
+pooled_to_pck,second attempt on a problem,185,39,execution + structure,level,0.8449,0.677,0.9535
+pooled_to_pck,second attempt on a problem,185,39,history,level,0.7591,0.5621,0.8973
+pooled_to_pck,second attempt on a problem,185,39,tokens,level,0.553,0.3101,0.7638
+pooled_to_pck,second attempt on a problem,185,39,transferable predictor (execution + structure + history) minus execution + structure,difference,0.079,-0.0031,0.1963
+pooled_to_pck,second attempt on a problem,185,39,transferable predictor (execution + structure + history) minus history,difference,0.1648,0.0449,0.3258
+pooled_to_pck,second attempt on a problem,185,39,transferable predictor (execution + structure + history) minus tokens,difference,0.3709,0.179,0.5934
+pooled_to_pck,third or later attempt on a problem,611,126,transferable predictor (execution + structure + history),level,0.7857,0.6662,0.8851
+pooled_to_pck,third or later attempt on a problem,611,126,execution + structure,level,0.7621,0.6217,0.8735
+pooled_to_pck,third or later attempt on a problem,611,126,history,level,0.5876,0.4807,0.6813
+pooled_to_pck,third or later attempt on a problem,611,126,tokens,level,0.5183,0.3828,0.6348
+pooled_to_pck,third or later attempt on a problem,611,126,transferable predictor (execution + structure + history) minus execution + structure,difference,0.0236,-0.0353,0.1001
+pooled_to_pck,third or later attempt on a problem,611,126,transferable predictor (execution + structure + history) minus history,difference,0.1981,0.1023,0.3169
+pooled_to_pck,third or later attempt on a problem,611,126,transferable predictor (execution + structure + history) minus tokens,difference,0.2675,0.1306,0.4004

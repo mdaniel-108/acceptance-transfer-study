@@ -7,7 +7,8 @@
   python code/aoj_exec.py evaluate    # execution features alone and with structure
 
 Sandbox: WSL Ubuntu 22.04 (gcc/g++ 11, OpenJDK), every compile and run inside `unshare -rn` (no network), run time
-limit 2 s (Java 4 s), address-space limit 1 GB, output capped at 1 MB, working directory a fresh temporary
+limit 2 s (Java 4 s), address-space limit 1 GB (Java 8 GB with a 512 MB heap: under a 4 GB limit the JVM
+cannot create its 256 MB-stack thread, so no Java program runs), output capped at 1 MB, working directory a fresh temporary
 folder per submission. Only statement sample inputs are used:
 CodeNet derived/input_output for AOJ, the statement sample cases for PCK. Hidden or generated
 tests are not used, so the features cannot reproduce the verdict. Inputs, outputs and code stay in config.WORK.
@@ -96,7 +97,7 @@ def run_one(item):
         res["compile_ok"] = 1
         ratios = []
         for inp, exp in item["cases"]:
-            lim = "ulimit -v 4000000; " if lang == "Java" else "ulimit -v 1048576; "
+            lim = "ulimit -v 8000000; " if lang == "Java" else "ulimit -v 1048576; "  # Java: see docstring
             t0 = time.time()
             try:
                 r = subprocess.run(["unshare", "-rn", "bash", "-c", lim + "exec " + " ".join(exe)],

@@ -129,18 +129,28 @@ def fig_information():
 def fig_transfer():
     t = pd.read_csv(RES / "transfer_predictor" / "transfer_predictor.csv")
     t = t[t["kind"] == "level"]
+    e = pd.read_csv(RES / "pck25_transfer" / "deploy_metrics.csv")
+    e = e[(e["kind"] == "level") & (e["metric"] == "roc_auc")]
     panels = (("aoj_e_to_atcoder_e", "", "AOJ to AtCoder"), ("atcoder_e_to_aoj_e", "", "AtCoder to AOJ"),
-              ("to_pck", "pooled: ", "Both judges to contest\n(no contest fitting)"))
+              ("to_pck", "pooled: ", "Both judges to contest\n(no contest fitting)"),
+              ("pck25", "", "Both judges to earlier\nsession (no fitting)"))
     feats = [("tokens", "Tokens"), ("history, gradient boosting", "History"),
              ("execution + structure, gradient boosting", "Execution + structure"),
              ("execution + structure + history, gradient boosting", "Execution + structure\n+ history")]
-    fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.3), sharex=True, sharey=True)
+    e_name = {"tokens": "tokens", "history, gradient boosting": "history",
+              "execution + structure, gradient boosting": "execution + structure",
+              "execution + structure + history, gradient boosting": "transferable predictor (execution + structure + history)"}
+    fig, axes = plt.subplots(1, 4, figsize=(7.4, 2.3), sharex=True, sharey=True)
     for ax, (target, prefix, title) in zip(axes, panels):
         vals, names = [], []
         for f, lab in feats:
-            m = (prefix + f) if not (target == "to_pck" and f == "tokens") else "atcoder_e: tokens"
-            r = t[(t["target"] == target) & (t["model"] == m)].iloc[0]
-            vals.append((r["roc_auc"], r["lo"], r["hi"]))
+            if target == "pck25":
+                r = e[e["model"] == e_name[f]].iloc[0]
+                vals.append((r["value"], r["lo"], r["hi"]))
+            else:
+                m = (prefix + f) if not (target == "to_pck" and f == "tokens") else "atcoder_e: tokens"
+                r = t[(t["target"] == target) & (t["model"] == m)].iloc[0]
+                vals.append((r["roc_auc"], r["lo"], r["hi"]))
             names.append(lab)
         names, vals = names[::-1], vals[::-1]
         y = range(len(names))
@@ -153,10 +163,10 @@ def fig_transfer():
         if ax is not axes[0]:
             ax.tick_params(labelleft=False)
         ax.axvline(0.5, color=MUTED, linewidth=0.6, linestyle=":")
-        ax.set_title(title, fontsize=8, color=INK)
+        ax.set_title(title, fontsize=7.5, color=INK)
         ax.set_xlim(0.38, 1.0)
         grid(ax, "x")
-    axes[1].set_xlabel("ROC-AUC on the target (95% interval)")
+    fig.supxlabel("ROC-AUC on the target (95% interval)", fontsize=8, y=-0.04)
     save(fig, "fig3_transfer")
 
 
@@ -184,21 +194,22 @@ def fig_contest_records():
 
 
 def fig_reliability():
-    r = pd.read_csv(RES / "deploy_eval" / "reliability.csv")
+    r = pd.concat([pd.read_csv(RES / "deploy_eval" / "reliability.csv"),
+                   pd.read_csv(RES / "pck25_transfer" / "reliability.csv")]).drop_duplicates(["target", "bin"])
     panels = (("aoj_e_to_atcoder_e", "AOJ to AtCoder"), ("atcoder_e_to_aoj_e", "AtCoder to AOJ"),
-              ("pooled_to_pck", "Both judges to contest"))
-    fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.5), sharex=True, sharey=True)
+              ("pooled_to_pck", "Both judges to contest"), ("pooled_to_pck25", "Both judges to\nearlier session"))
+    fig, axes = plt.subplots(1, 4, figsize=(7.4, 2.2), sharex=True, sharey=True)
     for ax, (target, title) in zip(axes, panels):
         d = r[r["target"] == target]
         ax.plot([0, 1], [0, 1], color=MUTED, linewidth=0.8, linestyle=":")
-        ax.plot(d["mean_prediction"], d["accepted_share"], "-o", color=C1, ms=4.5, linewidth=1.6)
-        ax.set_title(title, fontsize=8.5, color=INK)
+        ax.plot(d["mean_prediction"], d["accepted_share"], "-o", color=C1, ms=4, linewidth=1.6)
+        ax.set_title(title, fontsize=8, color=INK)
         ax.set_xlim(0, 1)
         ax.set_ylim(0, 1)
         ax.set_aspect("equal")
         grid(ax, "both")
     axes[0].set_ylabel("Observed accepted share")
-    axes[1].set_xlabel("Mean predicted probability (ten equal-count bins)")
+    fig.supxlabel("Mean predicted probability (ten equal-count bins)", fontsize=8, y=0.02)
     save(fig, "fig5_reliability")
 
 
