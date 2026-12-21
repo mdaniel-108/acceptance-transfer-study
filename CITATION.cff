@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it using these metadata."
+type: software
+title: "Submission acceptance prediction across two online judges and an AI-assisted contest"
+abstract: "Code, code-free feature tables, aggregate results and figures."
+authors:
+  - family-names: Muepu
+    given-names: "Daniel M."
+    orcid: "https://orcid.org/0009-0000-0867-3697"
+    affiliation: "University of Aizu"
+date-released: 2026-12-21
+repository-code: "https://github.com/mdaniel-108/acceptance-transfer-study"
