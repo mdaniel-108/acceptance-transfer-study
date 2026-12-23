@@ -224,6 +224,12 @@ def score():
     pr = json.load(open(f"{WIN}/predictor.json"))
     for k in ("esh", "es", "h"):
         items[k] = items["id"].map(lambda i: pr.get(i, {}).get(k))
+    # amendment 6 (2026-12-23, 19:15): an AI answer's history is taken at the answer's own time stamp
+    # (t65_histtime.py); execution + structure has no history and is unchanged
+    at = json.load(open(f"{WIN}/../review/predictor_answertime.json"))
+    ai = items["id"].isin(list(at))
+    for k in ("esh", "h"):
+        items.loc[ai, k] = items.loc[ai, "id"].map(lambda i: at[i][k])
     cols = {"history predictor": "esh", "execution + structure": "es", "history only": "h"}
     for pv, col in (("openai", "gpt"), ("anthropic", "sonnet"), ("anthropic_flag", "opus")):
         f = Path(f"{C.TR_WORK}/llm/pred_{pv}_contest.jsonl")

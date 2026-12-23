@@ -30,17 +30,17 @@ PCK 2025 submissions,opus,30,0.4478,1.0
 PCK 2025 submissions,opus,50,0.7304,0.9882
 PCK 2025 submissions,opus,100,0.9739,0.9739
 "PCK 2026 AI answers, AOJ label",gpt,10,0.1042,0.9259
-"PCK 2026 AI answers, AOJ label",gpt,20,0.2208,0.9464
-"PCK 2026 AI answers, AOJ label",gpt,30,0.3,0.9
+"PCK 2026 AI answers, AOJ label",gpt,20,0.2167,0.9455
+"PCK 2026 AI answers, AOJ label",gpt,30,0.2958,0.8987
 "PCK 2026 AI answers, AOJ label",gpt,50,0.5167,0.9254
 "PCK 2026 AI answers, AOJ label",gpt,100,0.9917,0.9444
-"PCK 2026 AI answers, AOJ label",sonnet,10,0.0833,1.0
-"PCK 2026 AI answers, AOJ label",sonnet,20,0.1917,0.9787
-"PCK 2026 AI answers, AOJ label",sonnet,30,0.2667,0.9697
-"PCK 2026 AI answers, AOJ label",sonnet,50,0.4625,0.9823
+"PCK 2026 AI answers, AOJ label",sonnet,10,0.0875,1.0
+"PCK 2026 AI answers, AOJ label",sonnet,20,0.1875,0.9783
+"PCK 2026 AI answers, AOJ label",sonnet,30,0.2625,0.9692
+"PCK 2026 AI answers, AOJ label",sonnet,50,0.4583,0.9821
 "PCK 2026 AI answers, AOJ label",sonnet,100,0.9208,0.991
 "PCK 2026 AI answers, AOJ label",opus,10,0.0958,1.0
-"PCK 2026 AI answers, AOJ label",opus,20,0.2083,0.9804
-"PCK 2026 AI answers, AOJ label",opus,30,0.2833,0.9577
+"PCK 2026 AI answers, AOJ label",opus,20,0.2042,0.98
+"PCK 2026 AI answers, AOJ label",opus,30,0.2792,0.9571
 "PCK 2026 AI answers, AOJ label",opus,50,0.4875,0.975
 "PCK 2026 AI answers, AOJ label",opus,100,0.9667,0.9872
