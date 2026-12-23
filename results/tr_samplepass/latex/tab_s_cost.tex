@@ -1,0 +1,18 @@
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llrrrrrrr}
+\caption{\SCAP}\label{\SLAB}\\
+\toprule
+Reviewer & Judge & Programs & \makecell{Input\\tokens} & \makecell{Output\\tokens} & USD & \makecell{USD per\\program} & \makecell{Caught\\failures} & \makecell{USD per\\caught failure} \\
+\midrule
+\endfirsthead
+\toprule
+Reviewer & Judge & Programs & \makecell{Input\\tokens} & \makecell{Output\\tokens} & USD & \makecell{USD per\\program} & \makecell{Caught\\failures} & \makecell{USD per\\caught failure} \\
+\midrule
+\endhead
+gpt-6.2-sol & AOJ & 2,000 & 2,992,693 & 412,870 & 5.06 & 0.0025 & 912 & 0.0055 \\
+gpt-6.2-sol & AtCoder & 2,000 & 2,446,882 & 494,243 & 4.92 & 0.0025 & 954 & 0.0052 \\
+claude-sonnet-5-6 & AOJ & 2,000 & 4,527,667 & 1,760,809 & 13.33 & 0.0067 & 782 & 0.0170 \\
+claude-sonnet-5-6 & AtCoder & 2,000 & 3,930,979 & 1,886,996 & 13.37 & 0.0067 & 884 & 0.0151 \\
+\bottomrule
+\end{longtable}

@@ -1,0 +1,28 @@
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llr}
+\caption{\SCAP}\label{\SLAB}\\
+\toprule
+Judge & Measure & Value (95\% CI) \\
+\midrule
+\endfirsthead
+\toprule
+Judge & Measure & Value (95\% CI) \\
+\midrule
+\endhead
+AOJ & spearman gpt vs claude & 0.867 \\
+AOJ & agreement at 0.5 & 0.846 \\
+AOJ & cohen kappa at 0.5 & 0.698 \\
+AOJ & disagreements & 308 \\
+AOJ & gpt right when they disagree & 0.474 \\
+AOJ & within-problem AUC difference ens - claude & +0.006 ($-$0.003, +0.018) \\
+AOJ & within-problem AUC difference ens - gpt & +0.037 (+0.019, +0.057) \\
+AtCoder & spearman gpt vs claude & 0.879 \\
+AtCoder & agreement at 0.5 & 0.932 \\
+AtCoder & cohen kappa at 0.5 & 0.865 \\
+AtCoder & disagreements & 135 \\
+AtCoder & gpt right when they disagree & 0.556 \\
+AtCoder & within-problem AUC difference ens - claude & +0.006 ($-$0.000, +0.015) \\
+AtCoder & within-problem AUC difference ens - gpt & +0.029 (+0.016, +0.045) \\
+\bottomrule
+\end{longtable}

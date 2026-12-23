@@ -1,0 +1,273 @@
+site,dimension,level,model,programs,problems,within_problem_auc,lo,hi
+aoj,language,C,history predictor,140,26,0.7474,0.5339,0.9012
+aoj,language,C,execution + structure,140,26,0.568,0.335,0.7832
+aoj,language,C,history only,140,26,0.7119,0.4914,0.864
+aoj,language,C,"fine-tuned, code only",140,26,0.6448,0.3992,0.8199
+aoj,language,C,"fine-tuned, statement + code",140,26,0.6273,0.4013,0.8021
+aoj,language,C,gpt-6.2-sol,140,26,0.9452,0.8339,1.0
+aoj,language,C,claude-sonnet-5-6,140,26,0.9655,0.8775,1.0
+aoj,language,C,gpt + claude average,140,26,0.9714,0.8794,1.0
+aoj,language,C++,history predictor,1627,100,0.6983,0.6374,0.7515
+aoj,language,C++,execution + structure,1627,100,0.5352,0.4722,0.5948
+aoj,language,C++,history only,1627,100,0.6999,0.644,0.7517
+aoj,language,C++,"fine-tuned, code only",1627,100,0.6221,0.5636,0.6836
+aoj,language,C++,"fine-tuned, statement + code",1627,100,0.6381,0.5733,0.6872
+aoj,language,C++,gpt-6.2-sol,1627,100,0.9156,0.887,0.9388
+aoj,language,C++,claude-sonnet-5-6,1627,100,0.9494,0.9207,0.9693
+aoj,language,C++,gpt + claude average,1627,100,0.9548,0.9275,0.9733
+aoj,language,Java,history predictor,93,23,0.6292,0.3377,0.8854
+aoj,language,Java,execution + structure,93,23,0.5857,0.3011,0.9004
+aoj,language,Java,history only,93,23,0.611,0.2894,0.8593
+aoj,language,Java,"fine-tuned, code only",93,23,0.6109,0.3066,0.8244
+aoj,language,Java,"fine-tuned, statement + code",93,23,0.5815,0.2955,0.8374
+aoj,language,Java,gpt-6.2-sol,93,23,0.9364,0.7606,1.0
+aoj,language,Java,claude-sonnet-5-6,93,23,0.889,0.6907,1.0
+aoj,language,Java,gpt + claude average,93,23,0.9322,0.7431,1.0
+aoj,problem acceptance tercile,easy,history predictor,660,33,0.6989,0.6108,0.7728
+aoj,problem acceptance tercile,easy,execution + structure,660,33,0.5415,0.4579,0.6222
+aoj,problem acceptance tercile,easy,history only,660,33,0.6742,0.5757,0.7471
+aoj,problem acceptance tercile,easy,"fine-tuned, code only",660,33,0.6185,0.5207,0.7019
+aoj,problem acceptance tercile,easy,"fine-tuned, statement + code",660,33,0.6132,0.5123,0.7019
+aoj,problem acceptance tercile,easy,gpt-6.2-sol,660,33,0.9005,0.8514,0.9429
+aoj,problem acceptance tercile,easy,claude-sonnet-5-6,660,33,0.9355,0.8959,0.9695
+aoj,problem acceptance tercile,easy,gpt + claude average,660,33,0.9364,0.89,0.9714
+aoj,problem acceptance tercile,hard,history predictor,680,34,0.7018,0.6202,0.7778
+aoj,problem acceptance tercile,hard,execution + structure,680,34,0.5543,0.4713,0.6415
+aoj,problem acceptance tercile,hard,history only,680,34,0.701,0.6212,0.7792
+aoj,problem acceptance tercile,hard,"fine-tuned, code only",680,34,0.6082,0.5146,0.6954
+aoj,problem acceptance tercile,hard,"fine-tuned, statement + code",680,34,0.6568,0.5695,0.7376
+aoj,problem acceptance tercile,hard,gpt-6.2-sol,680,34,0.909,0.8618,0.9475
+aoj,problem acceptance tercile,hard,claude-sonnet-5-6,680,34,0.9444,0.8931,0.978
+aoj,problem acceptance tercile,hard,gpt + claude average,680,34,0.9562,0.9117,0.9839
+aoj,problem acceptance tercile,middle,history predictor,660,33,0.713,0.6292,0.7893
+aoj,problem acceptance tercile,middle,execution + structure,660,33,0.5498,0.4454,0.6203
+aoj,problem acceptance tercile,middle,history only,660,33,0.7161,0.6381,0.7893
+aoj,problem acceptance tercile,middle,"fine-tuned, code only",660,33,0.6424,0.564,0.719
+aoj,problem acceptance tercile,middle,"fine-tuned, statement + code",660,33,0.6441,0.5674,0.726
+aoj,problem acceptance tercile,middle,gpt-6.2-sol,660,33,0.9388,0.9014,0.9688
+aoj,problem acceptance tercile,middle,claude-sonnet-5-6,660,33,0.9598,0.9223,0.9845
+aoj,problem acceptance tercile,middle,gpt + claude average,660,33,0.9659,0.9366,0.9869
+aoj,program length tercile,long,history predictor,636,66,0.7016,0.6015,0.7864
+aoj,program length tercile,long,execution + structure,636,66,0.5426,0.4428,0.6247
+aoj,program length tercile,long,history only,636,66,0.7009,0.6073,0.7801
+aoj,program length tercile,long,"fine-tuned, code only",636,66,0.6174,0.5021,0.7032
+aoj,program length tercile,long,"fine-tuned, statement + code",636,66,0.5917,0.4743,0.6863
+aoj,program length tercile,long,gpt-6.2-sol,636,66,0.9105,0.8571,0.949
+aoj,program length tercile,long,claude-sonnet-5-6,636,66,0.9382,0.8802,0.9699
+aoj,program length tercile,long,gpt + claude average,636,66,0.9389,0.8774,0.9712
+aoj,program length tercile,middle,history predictor,639,80,0.7358,0.6396,0.8155
+aoj,program length tercile,middle,execution + structure,639,80,0.5713,0.4758,0.6496
+aoj,program length tercile,middle,history only,639,80,0.7189,0.6313,0.7963
+aoj,program length tercile,middle,"fine-tuned, code only",639,80,0.6612,0.5533,0.7518
+aoj,program length tercile,middle,"fine-tuned, statement + code",639,80,0.707,0.5991,0.7875
+aoj,program length tercile,middle,gpt-6.2-sol,639,80,0.9253,0.8705,0.959
+aoj,program length tercile,middle,claude-sonnet-5-6,639,80,0.9536,0.9052,0.9834
+aoj,program length tercile,middle,gpt + claude average,639,80,0.9648,0.9196,0.9874
+aoj,program length tercile,short,history predictor,645,53,0.6536,0.5566,0.7327
+aoj,program length tercile,short,execution + structure,645,53,0.5236,0.4297,0.6074
+aoj,program length tercile,short,history only,645,53,0.6478,0.5512,0.723
+aoj,program length tercile,short,"fine-tuned, code only",645,53,0.5706,0.4687,0.6627
+aoj,program length tercile,short,"fine-tuned, statement + code",645,53,0.6227,0.5297,0.7166
+aoj,program length tercile,short,gpt-6.2-sol,645,53,0.9295,0.8726,0.9662
+aoj,program length tercile,short,claude-sonnet-5-6,645,53,0.9548,0.9125,0.9848
+aoj,program length tercile,short,gpt + claude average,645,53,0.9611,0.9174,0.9883
+aoj,earlier submissions of the submitter,1-9,history predictor,42,10,0.8542,0.3365,1.0
+aoj,earlier submissions of the submitter,1-9,execution + structure,42,10,0.6567,0.2055,1.0
+aoj,earlier submissions of the submitter,1-9,history only,42,10,0.7083,0.3132,1.0
+aoj,earlier submissions of the submitter,1-9,"fine-tuned, code only",42,10,0.7421,0.2107,1.0
+aoj,earlier submissions of the submitter,1-9,"fine-tuned, statement + code",42,10,0.7817,0.2922,1.0
+aoj,earlier submissions of the submitter,1-9,gpt-6.2-sol,42,10,0.8571,0.3823,1.0
+aoj,earlier submissions of the submitter,1-9,claude-sonnet-5-6,42,10,1.0,1.0,1.0
+aoj,earlier submissions of the submitter,1-9,gpt + claude average,42,10,0.9524,0.568,1.0
+aoj,earlier submissions of the submitter,10-99,history predictor,260,47,0.8019,0.6443,0.9105
+aoj,earlier submissions of the submitter,10-99,execution + structure,260,47,0.5756,0.3943,0.729
+aoj,earlier submissions of the submitter,10-99,history only,260,47,0.7942,0.6444,0.901
+aoj,earlier submissions of the submitter,10-99,"fine-tuned, code only",260,47,0.6494,0.4929,0.799
+aoj,earlier submissions of the submitter,10-99,"fine-tuned, statement + code",260,47,0.7181,0.5709,0.8472
+aoj,earlier submissions of the submitter,10-99,gpt-6.2-sol,260,47,0.914,0.8021,0.9831
+aoj,earlier submissions of the submitter,10-99,claude-sonnet-5-6,260,47,0.9672,0.9014,1.0
+aoj,earlier submissions of the submitter,10-99,gpt + claude average,260,47,0.9676,0.8941,1.0
+aoj,earlier submissions of the submitter,100+,history predictor,1606,99,0.6776,0.616,0.7217
+aoj,earlier submissions of the submitter,100+,execution + structure,1606,99,0.5353,0.4787,0.5866
+aoj,earlier submissions of the submitter,100+,history only,1606,99,0.6805,0.6196,0.7272
+aoj,earlier submissions of the submitter,100+,"fine-tuned, code only",1606,99,0.6062,0.5546,0.6614
+aoj,earlier submissions of the submitter,100+,"fine-tuned, statement + code",1606,99,0.6111,0.5568,0.6647
+aoj,earlier submissions of the submitter,100+,gpt-6.2-sol,1606,99,0.9129,0.8765,0.9397
+aoj,earlier submissions of the submitter,100+,claude-sonnet-5-6,1606,99,0.9418,0.9081,0.9642
+aoj,earlier submissions of the submitter,100+,gpt + claude average,1606,99,0.9493,0.9226,0.9693
+aoj,submission year,2012-2015,history predictor,707,74,0.6329,0.537,0.704
+aoj,submission year,2012-2015,execution + structure,707,74,0.5604,0.4738,0.6397
+aoj,submission year,2012-2015,history only,707,74,0.5951,0.4988,0.6701
+aoj,submission year,2012-2015,"fine-tuned, code only",707,74,0.5797,0.4921,0.6529
+aoj,submission year,2012-2015,"fine-tuned, statement + code",707,74,0.5945,0.5046,0.6624
+aoj,submission year,2012-2015,gpt-6.2-sol,707,74,0.925,0.8714,0.9604
+aoj,submission year,2012-2015,claude-sonnet-5-6,707,74,0.9402,0.8962,0.9719
+aoj,submission year,2012-2015,gpt + claude average,707,74,0.9478,0.9004,0.9801
+aoj,submission year,2016-2018,history predictor,923,94,0.7021,0.6196,0.7619
+aoj,submission year,2016-2018,execution + structure,923,94,0.5173,0.4417,0.5915
+aoj,submission year,2016-2018,history only,923,94,0.6971,0.6094,0.7508
+aoj,submission year,2016-2018,"fine-tuned, code only",923,94,0.575,0.4971,0.6474
+aoj,submission year,2016-2018,"fine-tuned, statement + code",923,94,0.5994,0.515,0.6715
+aoj,submission year,2016-2018,gpt-6.2-sol,923,94,0.8992,0.8575,0.9366
+aoj,submission year,2016-2018,claude-sonnet-5-6,923,94,0.9509,0.9178,0.9761
+aoj,submission year,2016-2018,gpt + claude average,923,94,0.9527,0.9198,0.9777
+aoj,submission year,2019+,history predictor,51,10,0.7652,0.3757,1.0
+aoj,submission year,2019+,execution + structure,51,10,0.5133,0.2011,0.8636
+aoj,submission year,2019+,history only,51,10,0.7652,0.3757,1.0
+aoj,submission year,2019+,"fine-tuned, code only",51,10,0.5611,0.1516,0.8853
+aoj,submission year,2019+,"fine-tuned, statement + code",51,10,0.6598,0.3307,0.9765
+aoj,submission year,2019+,gpt-6.2-sol,51,10,0.8992,0.704,1.0
+aoj,submission year,2019+,claude-sonnet-5-6,51,10,0.9085,0.6646,1.0
+aoj,submission year,2019+,gpt + claude average,51,10,0.9085,0.6646,1.0
+aoj,submission year,to 2011,history predictor,123,28,0.6896,0.4559,0.8797
+aoj,submission year,to 2011,execution + structure,123,28,0.5775,0.3769,0.7968
+aoj,submission year,to 2011,history only,123,28,0.6787,0.4445,0.8658
+aoj,submission year,to 2011,"fine-tuned, code only",123,28,0.5734,0.3428,0.7771
+aoj,submission year,to 2011,"fine-tuned, statement + code",123,28,0.5856,0.3602,0.767
+aoj,submission year,to 2011,gpt-6.2-sol,123,28,0.9021,0.7862,0.9874
+aoj,submission year,to 2011,claude-sonnet-5-6,123,28,0.9211,0.7719,1.0
+aoj,submission year,to 2011,gpt + claude average,123,28,0.9444,0.7969,1.0
+atcoder,language,C,history predictor,33,9,0.8384,0.5,1.0
+atcoder,language,C,execution + structure,33,9,0.5404,0.0958,1.0
+atcoder,language,C,history only,33,9,0.8636,0.4895,1.0
+atcoder,language,C,"fine-tuned, code only",33,9,0.4162,0.0,0.8692
+atcoder,language,C,"fine-tuned, statement + code",33,9,0.5354,0.0,0.927
+atcoder,language,C,gpt-6.2-sol,33,9,0.9773,0.8421,1.0
+atcoder,language,C,claude-sonnet-5-6,33,9,1.0,1.0,1.0
+atcoder,language,C,gpt + claude average,33,9,1.0,1.0,1.0
+atcoder,language,C++,history predictor,1842,100,0.6359,0.5798,0.6763
+atcoder,language,C++,execution + structure,1842,100,0.5433,0.4908,0.5866
+atcoder,language,C++,history only,1842,100,0.6258,0.5724,0.6677
+atcoder,language,C++,"fine-tuned, code only",1842,100,0.5593,0.5046,0.6056
+atcoder,language,C++,"fine-tuned, statement + code",1842,100,0.5951,0.5417,0.6403
+atcoder,language,C++,gpt-6.2-sol,1842,100,0.9562,0.9379,0.9697
+atcoder,language,C++,claude-sonnet-5-6,1842,100,0.9796,0.9643,0.9898
+atcoder,language,C++,gpt + claude average,1842,100,0.9854,0.9735,0.9936
+atcoder,language,Java,history predictor,46,20,0.8043,0.4737,1.0
+atcoder,language,Java,execution + structure,46,20,0.462,0.0446,0.8905
+atcoder,language,Java,history only,46,20,0.8478,0.5312,1.0
+atcoder,language,Java,"fine-tuned, code only",46,20,0.5652,0.104,1.0
+atcoder,language,Java,"fine-tuned, statement + code",46,20,0.6413,0.3037,1.0
+atcoder,language,Java,gpt-6.2-sol,46,20,0.9076,0.6878,1.0
+atcoder,language,Java,claude-sonnet-5-6,46,20,0.913,0.6166,1.0
+atcoder,language,Java,gpt + claude average,46,20,0.913,0.6166,1.0
+atcoder,problem acceptance tercile,easy,history predictor,660,33,0.6988,0.627,0.7625
+atcoder,problem acceptance tercile,easy,execution + structure,660,33,0.5564,0.4716,0.6333
+atcoder,problem acceptance tercile,easy,history only,660,33,0.6871,0.6056,0.7535
+atcoder,problem acceptance tercile,easy,"fine-tuned, code only",660,33,0.605,0.5197,0.6937
+atcoder,problem acceptance tercile,easy,"fine-tuned, statement + code",660,33,0.6352,0.5478,0.7134
+atcoder,problem acceptance tercile,easy,gpt-6.2-sol,660,33,0.9612,0.9266,0.9863
+atcoder,problem acceptance tercile,easy,claude-sonnet-5-6,660,33,0.9695,0.923,0.9929
+atcoder,problem acceptance tercile,easy,gpt + claude average,660,33,0.9789,0.9448,0.9972
+atcoder,problem acceptance tercile,hard,history predictor,680,34,0.61,0.5192,0.7122
+atcoder,problem acceptance tercile,hard,execution + structure,680,34,0.5424,0.4666,0.6184
+atcoder,problem acceptance tercile,hard,history only,680,34,0.5954,0.4991,0.6867
+atcoder,problem acceptance tercile,hard,"fine-tuned, code only",680,34,0.5268,0.4517,0.5999
+atcoder,problem acceptance tercile,hard,"fine-tuned, statement + code",680,34,0.6025,0.5301,0.6824
+atcoder,problem acceptance tercile,hard,gpt-6.2-sol,680,34,0.9378,0.8969,0.9706
+atcoder,problem acceptance tercile,hard,claude-sonnet-5-6,680,34,0.9834,0.959,0.9959
+atcoder,problem acceptance tercile,hard,gpt + claude average,680,34,0.986,0.9651,0.997
+atcoder,problem acceptance tercile,middle,history predictor,660,33,0.62,0.5246,0.7019
+atcoder,problem acceptance tercile,middle,execution + structure,660,33,0.5471,0.4643,0.633
+atcoder,problem acceptance tercile,middle,history only,660,33,0.6226,0.5261,0.6987
+atcoder,problem acceptance tercile,middle,"fine-tuned, code only",660,33,0.5665,0.4846,0.665
+atcoder,problem acceptance tercile,middle,"fine-tuned, statement + code",660,33,0.5753,0.4993,0.6598
+atcoder,problem acceptance tercile,middle,gpt-6.2-sol,660,33,0.9691,0.9406,0.9888
+atcoder,problem acceptance tercile,middle,claude-sonnet-5-6,660,33,0.9824,0.9579,0.9991
+atcoder,problem acceptance tercile,middle,gpt + claude average,660,33,0.9895,0.9741,0.9996
+atcoder,program length tercile,long,history predictor,618,73,0.7176,0.611,0.7882
+atcoder,program length tercile,long,execution + structure,618,73,0.5922,0.5076,0.694
+atcoder,program length tercile,long,history only,618,73,0.6981,0.5955,0.7654
+atcoder,program length tercile,long,"fine-tuned, code only",618,73,0.5993,0.4883,0.6932
+atcoder,program length tercile,long,"fine-tuned, statement + code",618,73,0.6137,0.5117,0.6876
+atcoder,program length tercile,long,gpt-6.2-sol,618,73,0.9504,0.9083,0.9786
+atcoder,program length tercile,long,claude-sonnet-5-6,618,73,0.9715,0.9332,0.9898
+atcoder,program length tercile,long,gpt + claude average,618,73,0.9814,0.9513,0.9965
+atcoder,program length tercile,middle,history predictor,634,82,0.6107,0.5067,0.6871
+atcoder,program length tercile,middle,execution + structure,634,82,0.5277,0.4345,0.6159
+atcoder,program length tercile,middle,history only,634,82,0.607,0.4966,0.6948
+atcoder,program length tercile,middle,"fine-tuned, code only",634,82,0.5847,0.4859,0.6676
+atcoder,program length tercile,middle,"fine-tuned, statement + code",634,82,0.6014,0.5079,0.6799
+atcoder,program length tercile,middle,gpt-6.2-sol,634,82,0.9535,0.9198,0.9824
+atcoder,program length tercile,middle,claude-sonnet-5-6,634,82,0.9766,0.9498,0.9931
+atcoder,program length tercile,middle,gpt + claude average,634,82,0.9886,0.9686,0.9987
+atcoder,program length tercile,short,history predictor,642,63,0.6072,0.5133,0.683
+atcoder,program length tercile,short,execution + structure,642,63,0.5414,0.4554,0.6206
+atcoder,program length tercile,short,history only,642,63,0.5988,0.5131,0.6824
+atcoder,program length tercile,short,"fine-tuned, code only",642,63,0.5486,0.4459,0.6292
+atcoder,program length tercile,short,"fine-tuned, statement + code",642,63,0.5886,0.501,0.6732
+atcoder,program length tercile,short,gpt-6.2-sol,642,63,0.9687,0.9394,0.9927
+atcoder,program length tercile,short,claude-sonnet-5-6,642,63,0.9837,0.9591,1.0
+atcoder,program length tercile,short,gpt + claude average,642,63,0.9834,0.9584,1.0
+atcoder,earlier submissions of the submitter,1-9,history predictor,58,18,0.5897,0.2163,0.8723
+atcoder,earlier submissions of the submitter,1-9,execution + structure,58,18,0.4756,0.1482,0.8106
+atcoder,earlier submissions of the submitter,1-9,history only,58,18,0.6195,0.3222,0.8511
+atcoder,earlier submissions of the submitter,1-9,"fine-tuned, code only",58,18,0.5345,0.1651,0.8762
+atcoder,earlier submissions of the submitter,1-9,"fine-tuned, statement + code",58,18,0.6954,0.2871,1.0
+atcoder,earlier submissions of the submitter,1-9,gpt-6.2-sol,58,18,0.9511,0.8006,1.0
+atcoder,earlier submissions of the submitter,1-9,claude-sonnet-5-6,58,18,0.977,0.8759,1.0
+atcoder,earlier submissions of the submitter,1-9,gpt + claude average,58,18,0.977,0.8759,1.0
+atcoder,earlier submissions of the submitter,10-99,history predictor,498,83,0.6303,0.5131,0.7301
+atcoder,earlier submissions of the submitter,10-99,execution + structure,498,83,0.5264,0.4274,0.6325
+atcoder,earlier submissions of the submitter,10-99,history only,498,83,0.6162,0.4874,0.706
+atcoder,earlier submissions of the submitter,10-99,"fine-tuned, code only",498,83,0.4953,0.379,0.5859
+atcoder,earlier submissions of the submitter,10-99,"fine-tuned, statement + code",498,83,0.5879,0.4655,0.6897
+atcoder,earlier submissions of the submitter,10-99,gpt-6.2-sol,498,83,0.9629,0.9227,0.9896
+atcoder,earlier submissions of the submitter,10-99,claude-sonnet-5-6,498,83,0.9712,0.9262,0.9972
+atcoder,earlier submissions of the submitter,10-99,gpt + claude average,498,83,0.9797,0.9402,1.0
+atcoder,earlier submissions of the submitter,100+,history predictor,1336,100,0.6372,0.5788,0.6877
+atcoder,earlier submissions of the submitter,100+,execution + structure,1336,100,0.5509,0.5019,0.6059
+atcoder,earlier submissions of the submitter,100+,history only,1336,100,0.6341,0.5767,0.6874
+atcoder,earlier submissions of the submitter,100+,"fine-tuned, code only",1336,100,0.5762,0.5062,0.6338
+atcoder,earlier submissions of the submitter,100+,"fine-tuned, statement + code",1336,100,0.5878,0.5311,0.6453
+atcoder,earlier submissions of the submitter,100+,gpt-6.2-sol,1336,100,0.9557,0.9334,0.9744
+atcoder,earlier submissions of the submitter,100+,claude-sonnet-5-6,1336,100,0.98,0.9618,0.9922
+atcoder,earlier submissions of the submitter,100+,gpt + claude average,1336,100,0.987,0.9727,0.9959
+atcoder,submission year,2016-2018,history predictor,631,57,0.6458,0.5598,0.715
+atcoder,submission year,2016-2018,execution + structure,631,57,0.5672,0.474,0.6402
+atcoder,submission year,2016-2018,history only,631,57,0.6019,0.516,0.676
+atcoder,submission year,2016-2018,"fine-tuned, code only",631,57,0.5842,0.4805,0.6602
+atcoder,submission year,2016-2018,"fine-tuned, statement + code",631,57,0.6024,0.5136,0.6801
+atcoder,submission year,2016-2018,gpt-6.2-sol,631,57,0.9562,0.9191,0.9837
+atcoder,submission year,2016-2018,claude-sonnet-5-6,631,57,0.9734,0.9369,0.9929
+atcoder,submission year,2016-2018,gpt + claude average,631,57,0.9794,0.9503,0.996
+atcoder,submission year,2019+,history predictor,1358,97,0.6357,0.571,0.6867
+atcoder,submission year,2019+,execution + structure,1358,97,0.5436,0.4872,0.5945
+atcoder,submission year,2019+,history only,1358,97,0.6412,0.5782,0.6898
+atcoder,submission year,2019+,"fine-tuned, code only",1358,97,0.5524,0.4951,0.6215
+atcoder,submission year,2019+,"fine-tuned, statement + code",1358,97,0.5941,0.5245,0.6616
+atcoder,submission year,2019+,gpt-6.2-sol,1358,97,0.956,0.9326,0.9742
+atcoder,submission year,2019+,claude-sonnet-5-6,1358,97,0.9799,0.9588,0.993
+atcoder,submission year,2019+,gpt + claude average,1358,97,0.9861,0.9701,0.9959
+atcoder,contest type,ABC,history predictor,900,45,0.628,0.5545,0.6936
+atcoder,contest type,ABC,execution + structure,900,45,0.5336,0.466,0.5902
+atcoder,contest type,ABC,history only,900,45,0.6296,0.5428,0.6999
+atcoder,contest type,ABC,"fine-tuned, code only",900,45,0.5609,0.4803,0.6276
+atcoder,contest type,ABC,"fine-tuned, statement + code",900,45,0.5874,0.5102,0.6585
+atcoder,contest type,ABC,gpt-6.2-sol,900,45,0.968,0.9489,0.9858
+atcoder,contest type,ABC,claude-sonnet-5-6,900,45,0.9877,0.9707,0.9983
+atcoder,contest type,ABC,gpt + claude average,900,45,0.9888,0.9728,0.9982
+atcoder,contest type,AGC,history predictor,460,23,0.6448,0.5381,0.7287
+atcoder,contest type,AGC,execution + structure,460,23,0.5522,0.4613,0.6476
+atcoder,contest type,AGC,history only,460,23,0.6528,0.557,0.7269
+atcoder,contest type,AGC,"fine-tuned, code only",460,23,0.5883,0.5015,0.6725
+atcoder,contest type,AGC,"fine-tuned, statement + code",460,23,0.6235,0.5257,0.7065
+atcoder,contest type,AGC,gpt-6.2-sol,460,23,0.9498,0.9082,0.9845
+atcoder,contest type,AGC,claude-sonnet-5-6,460,23,0.9689,0.9309,0.9929
+atcoder,contest type,AGC,gpt + claude average,460,23,0.9865,0.961,0.9988
+atcoder,contest type,ARC,history predictor,240,12,0.7092,0.586,0.8328
+atcoder,contest type,ARC,execution + structure,240,12,0.6533,0.5175,0.7672
+atcoder,contest type,ARC,history only,240,12,0.6546,0.5371,0.7758
+atcoder,contest type,ARC,"fine-tuned, code only",240,12,0.645,0.4936,0.768
+atcoder,contest type,ARC,"fine-tuned, statement + code",240,12,0.6708,0.5428,0.7731
+atcoder,contest type,ARC,gpt-6.2-sol,240,12,0.9458,0.8742,0.9864
+atcoder,contest type,ARC,claude-sonnet-5-6,240,12,0.9854,0.9496,1.0
+atcoder,contest type,ARC,gpt + claude average,240,12,0.9817,0.9319,1.0
+atcoder,contest type,other,history predictor,400,20,0.633,0.5259,0.7254
+atcoder,contest type,other,execution + structure,400,20,0.5152,0.3996,0.6262
+atcoder,contest type,other,history only,400,20,0.6133,0.5082,0.7042
+atcoder,contest type,other,"fine-tuned, code only",400,20,0.503,0.3907,0.6254
+atcoder,contest type,other,"fine-tuned, statement + code",400,20,0.5802,0.4685,0.6964
+atcoder,contest type,other,gpt-6.2-sol,400,20,0.9415,0.8881,0.984
+atcoder,contest type,other,claude-sonnet-5-6,400,20,0.9648,0.9145,0.9942
+atcoder,contest type,other,gpt + claude average,400,20,0.976,0.9378,0.9975

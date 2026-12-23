@@ -1,0 +1,41 @@
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llrrr}
+\caption{\SCAP}\label{\SLAB}\\
+\toprule
+Setting & Predictor & \makecell{All rejections\\within-problem AUC} & \makecell{Failures kept} & \makecell{Hidden-test rejections only\\within-problem AUC} \\
+\midrule
+\endfirsthead
+\toprule
+Setting & Predictor & \makecell{All rejections\\within-problem AUC} & \makecell{Failures kept} & \makecell{Hidden-test rejections only\\within-problem AUC} \\
+\midrule
+\endhead
+aoj & Trained predictor (E+S+H) & 0.710 (0.692, 0.714) & 44,872 & 0.716 (0.698, 0.720) \\
+aoj & Execution + structure (E+S) & 0.584 (0.570, 0.591) & 44,872 & 0.588 (0.574, 0.596) \\
+aoj & History (H) & 0.700 (0.683, 0.704) & 44,872 & 0.705 (0.687, 0.710) \\
+aoj & Fine-tuned, code & 0.637 (0.622, 0.645) & 44,872 & 0.641 (0.625, 0.649) \\
+aoj & Fine-tuned, statement + code & 0.649 (0.635, 0.659) & 44,872 & 0.653 (0.638, 0.661) \\
+aoj & Fine-tuned, statement + code minus E+S+H & $-$0.061 ($-$0.067, $-$0.048) & 44,872 & $-$0.062 ($-$0.070, $-$0.048) \\
+\addlinespace
+atcoder & Trained predictor (E+S+H) & 0.636 (0.623, 0.642) & 43,369 & 0.638 (0.625, 0.643) \\
+atcoder & Execution + structure (E+S) & 0.571 (0.560, 0.580) & 43,369 & 0.572 (0.561, 0.580) \\
+atcoder & History (H) & 0.616 (0.603, 0.620) & 43,369 & 0.617 (0.605, 0.623) \\
+atcoder & Fine-tuned, code & 0.601 (0.589, 0.610) & 43,369 & 0.601 (0.590, 0.610) \\
+atcoder & Fine-tuned, statement + code & 0.619 (0.609, 0.627) & 43,369 & 0.621 (0.610, 0.629) \\
+atcoder & Fine-tuned, statement + code minus E+S+H & $-$0.017 ($-$0.023, $-$0.005) & 43,369 & $-$0.017 ($-$0.024, $-$0.005) \\
+\addlinespace
+aoj to atcoder & Trained predictor (E+S+H) & 0.613 (0.599, 0.618) & 43,369 & 0.614 (0.601, 0.619) \\
+aoj to atcoder & Execution + structure (E+S) & 0.558 (0.549, 0.565) & 43,369 & 0.559 (0.548, 0.568) \\
+aoj to atcoder & History (H) & 0.602 (0.589, 0.609) & 43,369 & 0.604 (0.591, 0.609) \\
+aoj to atcoder & Fine-tuned, code & 0.552 (0.541, 0.559) & 43,369 & 0.553 (0.543, 0.561) \\
+aoj to atcoder & Fine-tuned, statement + code & 0.565 (0.554, 0.573) & 43,369 & 0.565 (0.555, 0.574) \\
+aoj to atcoder & Fine-tuned, statement + code minus E+S+H & $-$0.048 ($-$0.057, $-$0.033) & 43,369 & $-$0.049 ($-$0.058, $-$0.035) \\
+\addlinespace
+atcoder to aoj & Trained predictor (E+S+H) & 0.683 (0.667, 0.687) & 44,872 & 0.688 (0.671, 0.692) \\
+atcoder to aoj & Execution + structure (E+S) & 0.571 (0.558, 0.579) & 44,872 & 0.574 (0.561, 0.583) \\
+atcoder to aoj & History (H) & 0.691 (0.673, 0.695) & 44,872 & 0.696 (0.678, 0.701) \\
+atcoder to aoj & Fine-tuned, code & 0.586 (0.573, 0.594) & 44,872 & 0.589 (0.574, 0.597) \\
+atcoder to aoj & Fine-tuned, statement + code & 0.601 (0.587, 0.610) & 44,872 & 0.605 (0.590, 0.613) \\
+atcoder to aoj & Fine-tuned, statement + code minus E+S+H & $-$0.082 ($-$0.090, $-$0.067) & 44,872 & $-$0.083 ($-$0.092, $-$0.068) \\
+\bottomrule
+\end{longtable}

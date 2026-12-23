@@ -1,0 +1,19 @@
+setting,sample,model,n,within_problem_auc,within_lo,within_hi,distinct_values
+aoj,pilot,execution + structure + history,50,0.75,0.0,1.0,50.0
+aoj,pilot,execution + structure,50,0.75,0.0,1.0,50.0
+aoj,pilot,history,50,0.75,0.0,1.0,50.0
+aoj,pilot,gpt-6.2-sol,50,0.875,0.5,1.0,10.0
+aoj,pilot,claude-sonnet-5-6,50,0.75,0.0,1.0,21.0
+aoj,pilot,execution + structure minus execution + structure + history,50,0.0,-1.0,1.0,
+aoj,pilot,history minus execution + structure + history,50,0.0,0.0,0.0,
+aoj,pilot,gpt-6.2-sol minus execution + structure + history,50,0.125,-0.5,1.0,
+aoj,pilot,claude-sonnet-5-6 minus execution + structure + history,50,0.0,0.0,0.0,
+atcoder,pilot,execution + structure + history,50,0.8636,0.0,1.0,50.0
+atcoder,pilot,execution + structure,50,0.6364,0.0,1.0,50.0
+atcoder,pilot,history,50,0.8636,0.0,1.0,50.0
+atcoder,pilot,gpt-6.2-sol,50,1.0,1.0,1.0,5.0
+atcoder,pilot,claude-sonnet-5-6,50,1.0,1.0,1.0,15.0
+atcoder,pilot,execution + structure minus execution + structure + history,50,-0.2273,-1.0,1.0,
+atcoder,pilot,history minus execution + structure + history,50,0.0,0.0,0.0,
+atcoder,pilot,gpt-6.2-sol minus execution + structure + history,50,0.1364,0.0,1.0,
+atcoder,pilot,claude-sonnet-5-6 minus execution + structure + history,50,0.1364,0.0,1.0,

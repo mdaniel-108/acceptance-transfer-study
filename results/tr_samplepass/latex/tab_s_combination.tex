@@ -1,0 +1,22 @@
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llr}
+\caption{\SCAP}\label{\SLAB}\\
+\toprule
+Judge & Combination minus reviewer alone & Within-problem AUC (95\% CI) \\
+\midrule
+\endfirsthead
+\toprule
+Judge & Combination minus reviewer alone & Within-problem AUC (95\% CI) \\
+\midrule
+\endhead
+AOJ & gpt-6.2-sol + predictor (fitted on other problems, same judge) minus gpt-6.2-sol & +0.014 ($-$0.007, +0.034) \\
+AOJ & gpt-6.2-sol + predictor (fitted on the other judge) minus gpt-6.2-sol & +0.020 (+0.004, +0.035) \\
+AtCoder & gpt-6.2-sol + predictor (fitted on other problems, same judge) minus gpt-6.2-sol & +0.011 ($-$0.001, +0.023) \\
+AtCoder & gpt-6.2-sol + predictor (fitted on the other judge) minus gpt-6.2-sol & +0.009 ($-$0.004, +0.022) \\
+AOJ & claude-sonnet-5-6 + predictor (fitted on other problems, same judge) minus claude-sonnet-5-6 & +0.006 ($-$0.006, +0.017) \\
+AOJ & claude-sonnet-5-6 + predictor (fitted on the other judge) minus claude-sonnet-5-6 & +0.006 ($-$0.002, +0.015) \\
+AtCoder & claude-sonnet-5-6 + predictor (fitted on other problems, same judge) minus claude-sonnet-5-6 & +0.001 ($-$0.004, +0.007) \\
+AtCoder & claude-sonnet-5-6 + predictor (fitted on the other judge) minus claude-sonnet-5-6 & +0.002 ($-$0.005, +0.008) \\
+\bottomrule
+\end{longtable}

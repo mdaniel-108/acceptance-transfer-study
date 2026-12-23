@@ -1,0 +1,205 @@
+analysis,setting,model,value,lo,hi,weighted,budget_pct,failure_recall,failure_precision,random_budget_recall,bin,brier,observed_accept_rate,n,mean_predicted
+combination,aoj,gpt-6.2-sol + predictor (within site) minus gpt-6.2-sol,0.0144,-0.0067,0.0335,,,,,,,,,,
+combination,aoj,gpt-6.2-sol + predictor (other site) minus gpt-6.2-sol,0.02,0.0042,0.0352,,,,,,,,,,
+combination,atcoder,gpt-6.2-sol + predictor (within site) minus gpt-6.2-sol,0.0107,-0.0007,0.0228,,,,,,,,,,
+combination,atcoder,gpt-6.2-sol + predictor (other site) minus gpt-6.2-sol,0.0087,-0.0037,0.0218,,,,,,,,,,
+combination,aoj,claude-sonnet-5-6 + predictor (within site) minus claude-sonnet-5-6,0.0063,-0.0058,0.0171,,,,,,,,,,
+combination,aoj,claude-sonnet-5-6 + predictor (other site) minus claude-sonnet-5-6,0.0059,-0.002,0.0146,,,,,,,,,,
+combination,atcoder,claude-sonnet-5-6 + predictor (within site) minus claude-sonnet-5-6,0.0013,-0.0043,0.007,,,,,,,,,,
+combination,atcoder,claude-sonnet-5-6 + predictor (other site) minus claude-sonnet-5-6,0.0015,-0.005,0.0082,,,,,,,,,,
+cascade,aoj,gpt-6.2-sol,,,,True,5.0,0.0923,0.9177,0.0472,,,,,
+cascade,aoj,gpt-6.2-sol,,,,True,10.0,0.1661,0.9216,0.0932,,,,,
+cascade,aoj,gpt-6.2-sol,,,,True,20.0,0.3127,0.9003,0.1881,,,,,
+cascade,aoj,gpt-6.2-sol,,,,True,30.0,0.4359,0.8951,0.2822,,,,,
+cascade,aoj,gpt-6.2-sol,,,,True,50.0,0.649,0.8773,0.47,,,,,
+cascade,aoj,gpt-6.2-sol,,,,True,100.0,0.9386,0.7992,0.9386,,,,,
+cascade,aoj,claude-sonnet-5-6,,,,True,5.0,0.0777,0.9532,0.0416,,,,,
+cascade,aoj,claude-sonnet-5-6,,,,True,10.0,0.1415,0.9738,0.082,,,,,
+cascade,aoj,claude-sonnet-5-6,,,,True,20.0,0.2712,0.9744,0.1651,,,,,
+cascade,aoj,claude-sonnet-5-6,,,,True,30.0,0.3789,0.9668,0.2471,,,,,
+cascade,aoj,claude-sonnet-5-6,,,,True,50.0,0.5713,0.9678,0.4119,,,,,
+cascade,aoj,claude-sonnet-5-6,,,,True,100.0,0.8227,0.9287,0.8227,,,,,
+cascade,aoj,predictor alone,,,,True,5.0,0.0974,0.8153,,,,,,
+cascade,aoj,predictor alone,,,,True,10.0,0.1752,0.7599,,,,,,
+cascade,aoj,predictor alone,,,,True,20.0,0.3282,0.7143,,,,,,
+cascade,aoj,predictor alone,,,,True,30.0,0.4567,0.6785,,,,,,
+cascade,aoj,predictor alone,,,,True,50.0,0.6845,0.6058,,,,,,
+cascade,aoj,gpt-6.2-sol,,,,False,5.0,0.078,0.9286,0.0452,,,,,
+cascade,aoj,gpt-6.2-sol,,,,False,10.0,0.143,0.9226,0.0908,,,,,
+cascade,aoj,gpt-6.2-sol,,,,False,20.0,0.271,0.8914,0.1819,,,,,
+cascade,aoj,gpt-6.2-sol,,,,False,30.0,0.392,0.895,0.2721,,,,,
+cascade,aoj,gpt-6.2-sol,,,,False,50.0,0.602,0.8853,0.4554,,,,,
+cascade,aoj,gpt-6.2-sol,,,,False,100.0,0.912,0.8224,0.912,,,,,
+cascade,aoj,claude-sonnet-5-6,,,,False,5.0,0.064,0.9697,0.039,,,,,
+cascade,aoj,claude-sonnet-5-6,,,,False,10.0,0.117,0.9832,0.0779,,,,,
+cascade,aoj,claude-sonnet-5-6,,,,False,20.0,0.228,0.9785,0.1577,,,,,
+cascade,aoj,claude-sonnet-5-6,,,,False,30.0,0.33,0.9706,0.235,,,,,
+cascade,aoj,claude-sonnet-5-6,,,,False,50.0,0.513,0.9698,0.3899,,,,,
+cascade,aoj,claude-sonnet-5-6,,,,False,100.0,0.782,0.9388,0.782,,,,,
+cascade,aoj,predictor alone,,,,False,5.0,0.083,0.83,,,,,,
+cascade,aoj,predictor alone,,,,False,10.0,0.152,0.76,,,,,,
+cascade,aoj,predictor alone,,,,False,20.0,0.287,0.7175,,,,,,
+cascade,aoj,predictor alone,,,,False,30.0,0.417,0.695,,,,,,
+cascade,aoj,predictor alone,,,,False,50.0,0.647,0.647,,,,,,
+cascade,atcoder,gpt-6.2-sol,,,,True,5.0,0.0965,0.9773,0.0488,,,,,
+cascade,atcoder,gpt-6.2-sol,,,,True,10.0,0.1788,0.9642,0.0969,,,,,
+cascade,atcoder,gpt-6.2-sol,,,,True,20.0,0.3215,0.9645,0.1935,,,,,
+cascade,atcoder,gpt-6.2-sol,,,,True,30.0,0.4219,0.954,0.2893,,,,,
+cascade,atcoder,gpt-6.2-sol,,,,True,50.0,0.6352,0.9466,0.4834,,,,,
+cascade,atcoder,gpt-6.2-sol,,,,True,100.0,0.9684,0.9303,0.9684,,,,,
+cascade,atcoder,claude-sonnet-5-6,,,,True,5.0,0.0831,0.9907,0.044,,,,,
+cascade,atcoder,claude-sonnet-5-6,,,,True,10.0,0.1614,0.9793,0.0902,,,,,
+cascade,atcoder,claude-sonnet-5-6,,,,True,20.0,0.2892,0.9824,0.1801,,,,,
+cascade,atcoder,claude-sonnet-5-6,,,,True,30.0,0.3825,0.9811,0.2682,,,,,
+cascade,atcoder,claude-sonnet-5-6,,,,True,50.0,0.5785,0.9794,0.4486,,,,,
+cascade,atcoder,claude-sonnet-5-6,,,,True,100.0,0.8973,0.9778,0.8973,,,,,
+cascade,atcoder,predictor alone,,,,True,5.0,0.0965,0.8176,,,,,,
+cascade,atcoder,predictor alone,,,,True,10.0,0.1804,0.7942,,,,,,
+cascade,atcoder,predictor alone,,,,True,20.0,0.3252,0.737,,,,,,
+cascade,atcoder,predictor alone,,,,True,30.0,0.4349,0.678,,,,,,
+cascade,atcoder,predictor alone,,,,True,50.0,0.6527,0.6106,,,,,,
+cascade,atcoder,gpt-6.2-sol,,,,False,5.0,0.075,0.9615,0.0479,,,,,
+cascade,atcoder,gpt-6.2-sol,,,,False,10.0,0.147,0.9484,0.0948,,,,,
+cascade,atcoder,gpt-6.2-sol,,,,False,20.0,0.272,0.951,0.1897,,,,,
+cascade,atcoder,gpt-6.2-sol,,,,False,30.0,0.373,0.9395,0.2866,,,,,
+cascade,atcoder,gpt-6.2-sol,,,,False,50.0,0.578,0.9383,0.4768,,,,,
+cascade,atcoder,gpt-6.2-sol,,,,False,100.0,0.954,0.9244,0.954,,,,,
+cascade,atcoder,claude-sonnet-5-6,,,,False,5.0,0.063,0.9844,0.044,,,,,
+cascade,atcoder,claude-sonnet-5-6,,,,False,10.0,0.131,0.9704,0.0885,,,,,
+cascade,atcoder,claude-sonnet-5-6,,,,False,20.0,0.243,0.9759,0.1766,,,,,
+cascade,atcoder,claude-sonnet-5-6,,,,False,30.0,0.336,0.9739,0.2641,,,,,
+cascade,atcoder,claude-sonnet-5-6,,,,False,50.0,0.526,0.9741,0.4422,,,,,
+cascade,atcoder,claude-sonnet-5-6,,,,False,100.0,0.884,0.9746,0.884,,,,,
+cascade,atcoder,predictor alone,,,,False,5.0,0.075,0.75,,,,,,
+cascade,atcoder,predictor alone,,,,False,10.0,0.149,0.745,,,,,,
+cascade,atcoder,predictor alone,,,,False,20.0,0.277,0.6925,,,,,,
+cascade,atcoder,predictor alone,,,,False,30.0,0.387,0.645,,,,,,
+cascade,atcoder,predictor alone,,,,False,50.0,0.598,0.598,,,,,,
+calibration,aoj,predictor,,,,True,,,,,all,0.2007,0.577,,
+calibration,aoj,predictor,,,,True,,,,,0.0-0.1,,0.0,5.0,0.0631
+calibration,aoj,predictor,,,,True,,,,,0.1-0.2,,0.1038,54.0,0.1619
+calibration,aoj,predictor,,,,True,,,,,0.2-0.3,,0.277,153.0,0.2597
+calibration,aoj,predictor,,,,True,,,,,0.3-0.4,,0.3766,274.0,0.3466
+calibration,aoj,predictor,,,,True,,,,,0.4-0.5,,0.4491,251.0,0.4505
+calibration,aoj,predictor,,,,True,,,,,0.5-0.6,,0.5,311.0,0.5498
+calibration,aoj,predictor,,,,True,,,,,0.6-0.7,,0.6235,311.0,0.6493
+calibration,aoj,predictor,,,,True,,,,,0.7-0.8,,0.754,305.0,0.7525
+calibration,aoj,predictor,,,,True,,,,,0.8-0.9,,0.8164,218.0,0.8442
+calibration,aoj,predictor,,,,True,,,,,0.9-1.0,,0.9454,118.0,0.9559
+calibration,aoj,gpt-6.2-sol,,,,True,,,,,all,0.1132,0.577,,
+calibration,aoj,gpt-6.2-sol,,,,True,,,,,0.0-0.1,,0.155,1018.0,0.0033
+calibration,aoj,gpt-6.2-sol,,,,True,,,,,0.1-0.2,,0.5933,42.0,0.127
+calibration,aoj,gpt-6.2-sol,,,,True,,,,,0.2-0.3,,0.8073,29.0,0.2293
+calibration,aoj,gpt-6.2-sol,,,,True,,,,,0.3-0.4,,0.6298,16.0,0.3258
+calibration,aoj,gpt-6.2-sol,,,,True,,,,,0.4-0.5,,0.8177,4.0,0.4392
+calibration,aoj,gpt-6.2-sol,,,,True,,,,,0.5-0.6,,0.1441,3.0,0.55
+calibration,aoj,gpt-6.2-sol,,,,True,,,,,0.6-0.7,,0.9508,13.0,0.6339
+calibration,aoj,gpt-6.2-sol,,,,True,,,,,0.7-0.8,,0.985,14.0,0.7349
+calibration,aoj,gpt-6.2-sol,,,,True,,,,,0.8-0.9,,0.9378,35.0,0.8481
+calibration,aoj,gpt-6.2-sol,,,,True,,,,,0.9-1.0,,0.9503,826.0,0.9886
+calibration,aoj,claude-sonnet-5-6,,,,True,,,,,all,0.078,0.577,,
+calibration,aoj,claude-sonnet-5-6,,,,True,,,,,0.0-0.1,,0.0171,557.0,0.0339
+calibration,aoj,claude-sonnet-5-6,,,,True,,,,,0.1-0.2,,0.0936,104.0,0.1359
+calibration,aoj,claude-sonnet-5-6,,,,True,,,,,0.2-0.3,,0.2298,73.0,0.2394
+calibration,aoj,claude-sonnet-5-6,,,,True,,,,,0.3-0.4,,0.2005,57.0,0.3398
+calibration,aoj,claude-sonnet-5-6,,,,True,,,,,0.4-0.5,,0.2681,42.0,0.4375
+calibration,aoj,claude-sonnet-5-6,,,,True,,,,,0.5-0.6,,0.3474,27.0,0.5376
+calibration,aoj,claude-sonnet-5-6,,,,True,,,,,0.6-0.7,,0.384,49.0,0.6479
+calibration,aoj,claude-sonnet-5-6,,,,True,,,,,0.7-0.8,,0.456,50.0,0.7491
+calibration,aoj,claude-sonnet-5-6,,,,True,,,,,0.8-0.9,,0.7001,112.0,0.8493
+calibration,aoj,claude-sonnet-5-6,,,,True,,,,,0.9-1.0,,0.9413,929.0,0.9697
+calibration,aoj,predictor,,,,False,,,,,all,0.2264,0.5,,
+calibration,aoj,predictor,,,,False,,,,,0.0-0.1,,0.0,5.0,0.0632
+calibration,aoj,predictor,,,,False,,,,,0.1-0.2,,0.0741,54.0,0.1634
+calibration,aoj,predictor,,,,False,,,,,0.2-0.3,,0.2876,153.0,0.2589
+calibration,aoj,predictor,,,,False,,,,,0.3-0.4,,0.3577,274.0,0.3471
+calibration,aoj,predictor,,,,False,,,,,0.4-0.5,,0.3665,251.0,0.4498
+calibration,aoj,predictor,,,,False,,,,,0.5-0.6,,0.4437,311.0,0.5501
+calibration,aoj,predictor,,,,False,,,,,0.6-0.7,,0.537,311.0,0.6498
+calibration,aoj,predictor,,,,False,,,,,0.7-0.8,,0.6525,305.0,0.7512
+calibration,aoj,predictor,,,,False,,,,,0.8-0.9,,0.7018,218.0,0.8446
+calibration,aoj,predictor,,,,False,,,,,0.9-1.0,,0.8898,118.0,0.9533
+calibration,aoj,gpt-6.2-sol,,,,False,,,,,all,0.1293,0.5,,
+calibration,aoj,gpt-6.2-sol,,,,False,,,,,0.0-0.1,,0.1385,1018.0,0.0034
+calibration,aoj,gpt-6.2-sol,,,,False,,,,,0.1-0.2,,0.5238,42.0,0.1276
+calibration,aoj,gpt-6.2-sol,,,,False,,,,,0.2-0.3,,0.7241,29.0,0.2307
+calibration,aoj,gpt-6.2-sol,,,,False,,,,,0.3-0.4,,0.6875,16.0,0.325
+calibration,aoj,gpt-6.2-sol,,,,False,,,,,0.4-0.5,,0.5,4.0,0.4425
+calibration,aoj,gpt-6.2-sol,,,,False,,,,,0.5-0.6,,0.3333,3.0,0.55
+calibration,aoj,gpt-6.2-sol,,,,False,,,,,0.6-0.7,,0.8462,13.0,0.6362
+calibration,aoj,gpt-6.2-sol,,,,False,,,,,0.7-0.8,,0.9286,14.0,0.7386
+calibration,aoj,gpt-6.2-sol,,,,False,,,,,0.8-0.9,,0.8571,35.0,0.846
+calibration,aoj,gpt-6.2-sol,,,,False,,,,,0.9-1.0,,0.9056,826.0,0.9885
+calibration,aoj,claude-sonnet-5-6,,,,False,,,,,all,0.1021,0.5,,
+calibration,aoj,claude-sonnet-5-6,,,,False,,,,,0.0-0.1,,0.018,557.0,0.0338
+calibration,aoj,claude-sonnet-5-6,,,,False,,,,,0.1-0.2,,0.0962,104.0,0.1362
+calibration,aoj,claude-sonnet-5-6,,,,False,,,,,0.2-0.3,,0.1644,73.0,0.237
+calibration,aoj,claude-sonnet-5-6,,,,False,,,,,0.3-0.4,,0.1228,57.0,0.3423
+calibration,aoj,claude-sonnet-5-6,,,,False,,,,,0.4-0.5,,0.2857,42.0,0.4362
+calibration,aoj,claude-sonnet-5-6,,,,False,,,,,0.5-0.6,,0.2593,27.0,0.54
+calibration,aoj,claude-sonnet-5-6,,,,False,,,,,0.6-0.7,,0.3061,49.0,0.6502
+calibration,aoj,claude-sonnet-5-6,,,,False,,,,,0.7-0.8,,0.38,50.0,0.745
+calibration,aoj,claude-sonnet-5-6,,,,False,,,,,0.8-0.9,,0.625,112.0,0.8468
+calibration,aoj,claude-sonnet-5-6,,,,False,,,,,0.9-1.0,,0.902,929.0,0.9674
+calibration,atcoder,predictor,,,,True,,,,,all,0.2161,0.5508,,
+calibration,atcoder,predictor,,,,True,,,,,0.0-0.1,,0.0,1.0,0.0426
+calibration,atcoder,predictor,,,,True,,,,,0.1-0.2,,0.0476,18.0,0.1678
+calibration,atcoder,predictor,,,,True,,,,,0.2-0.3,,0.2248,125.0,0.2564
+calibration,atcoder,predictor,,,,True,,,,,0.3-0.4,,0.3029,256.0,0.3503
+calibration,atcoder,predictor,,,,True,,,,,0.4-0.5,,0.462,303.0,0.4517
+calibration,atcoder,predictor,,,,True,,,,,0.5-0.6,,0.5087,314.0,0.5502
+calibration,atcoder,predictor,,,,True,,,,,0.6-0.7,,0.5918,405.0,0.6515
+calibration,atcoder,predictor,,,,True,,,,,0.7-0.8,,0.775,310.0,0.7481
+calibration,atcoder,predictor,,,,True,,,,,0.8-0.9,,0.7641,245.0,0.8432
+calibration,atcoder,predictor,,,,True,,,,,0.9-1.0,,0.7166,23.0,0.919
+calibration,atcoder,gpt-6.2-sol,,,,True,,,,,all,0.0448,0.5508,,
+calibration,atcoder,gpt-6.2-sol,,,,True,,,,,0.0-0.1,,0.0651,1012.0,0.0006
+calibration,atcoder,gpt-6.2-sol,,,,True,,,,,0.1-0.2,,0.2807,10.0,0.1199
+calibration,atcoder,gpt-6.2-sol,,,,True,,,,,0.2-0.3,,0.3518,8.0,0.2312
+calibration,atcoder,gpt-6.2-sol,,,,True,,,,,0.3-0.4,,0.6032,2.0,0.3198
+calibration,atcoder,gpt-6.2-sol,,,,True,,,,,0.6-0.7,,0.0,1.0,0.65
+calibration,atcoder,gpt-6.2-sol,,,,True,,,,,0.7-0.8,,0.4268,2.0,0.7287
+calibration,atcoder,gpt-6.2-sol,,,,True,,,,,0.8-0.9,,0.6471,2.0,0.8071
+calibration,atcoder,gpt-6.2-sol,,,,True,,,,,0.9-1.0,,0.9757,963.0,0.9974
+calibration,atcoder,claude-sonnet-5-6,,,,True,,,,,all,0.0437,0.5508,,
+calibration,atcoder,claude-sonnet-5-6,,,,True,,,,,0.0-0.1,,0.0107,747.0,0.0224
+calibration,atcoder,claude-sonnet-5-6,,,,True,,,,,0.1-0.2,,0.0544,69.0,0.1387
+calibration,atcoder,claude-sonnet-5-6,,,,True,,,,,0.2-0.3,,0.0147,33.0,0.2275
+calibration,atcoder,claude-sonnet-5-6,,,,True,,,,,0.3-0.4,,0.1098,38.0,0.3295
+calibration,atcoder,claude-sonnet-5-6,,,,True,,,,,0.4-0.5,,0.1605,20.0,0.437
+calibration,atcoder,claude-sonnet-5-6,,,,True,,,,,0.5-0.6,,0.2115,13.0,0.5543
+calibration,atcoder,claude-sonnet-5-6,,,,True,,,,,0.6-0.7,,0.0,15.0,0.6228
+calibration,atcoder,claude-sonnet-5-6,,,,True,,,,,0.7-0.8,,0.2832,18.0,0.7393
+calibration,atcoder,claude-sonnet-5-6,,,,True,,,,,0.8-0.9,,0.4779,31.0,0.8447
+calibration,atcoder,claude-sonnet-5-6,,,,True,,,,,0.9-1.0,,0.9619,1016.0,0.9844
+calibration,atcoder,predictor,,,,False,,,,,all,0.2471,0.5,,
+calibration,atcoder,predictor,,,,False,,,,,0.0-0.1,,0.0,1.0,0.0426
+calibration,atcoder,predictor,,,,False,,,,,0.1-0.2,,0.0556,18.0,0.1679
+calibration,atcoder,predictor,,,,False,,,,,0.2-0.3,,0.288,125.0,0.2577
+calibration,atcoder,predictor,,,,False,,,,,0.3-0.4,,0.3359,256.0,0.3513
+calibration,atcoder,predictor,,,,False,,,,,0.4-0.5,,0.4587,303.0,0.452
+calibration,atcoder,predictor,,,,False,,,,,0.5-0.6,,0.4809,314.0,0.5503
+calibration,atcoder,predictor,,,,False,,,,,0.6-0.7,,0.5259,405.0,0.6506
+calibration,atcoder,predictor,,,,False,,,,,0.7-0.8,,0.6742,310.0,0.7465
+calibration,atcoder,predictor,,,,False,,,,,0.8-0.9,,0.6245,245.0,0.8433
+calibration,atcoder,predictor,,,,False,,,,,0.9-1.0,,0.5217,23.0,0.9181
+calibration,atcoder,gpt-6.2-sol,,,,False,,,,,all,0.0596,0.5,,
+calibration,atcoder,gpt-6.2-sol,,,,False,,,,,0.0-0.1,,0.0702,1012.0,0.0006
+calibration,atcoder,gpt-6.2-sol,,,,False,,,,,0.1-0.2,,0.3,10.0,0.115
+calibration,atcoder,gpt-6.2-sol,,,,False,,,,,0.2-0.3,,0.375,8.0,0.2313
+calibration,atcoder,gpt-6.2-sol,,,,False,,,,,0.3-0.4,,0.5,2.0,0.325
+calibration,atcoder,gpt-6.2-sol,,,,False,,,,,0.6-0.7,,0.0,1.0,0.65
+calibration,atcoder,gpt-6.2-sol,,,,False,,,,,0.7-0.8,,0.5,2.0,0.725
+calibration,atcoder,gpt-6.2-sol,,,,False,,,,,0.8-0.9,,0.5,2.0,0.81
+calibration,atcoder,gpt-6.2-sol,,,,False,,,,,0.9-1.0,,0.9553,963.0,0.9968
+calibration,atcoder,claude-sonnet-5-6,,,,False,,,,,all,0.0558,0.5,,
+calibration,atcoder,claude-sonnet-5-6,,,,False,,,,,0.0-0.1,,0.012,747.0,0.0221
+calibration,atcoder,claude-sonnet-5-6,,,,False,,,,,0.1-0.2,,0.058,69.0,0.1381
+calibration,atcoder,claude-sonnet-5-6,,,,False,,,,,0.2-0.3,,0.0303,33.0,0.2306
+calibration,atcoder,claude-sonnet-5-6,,,,False,,,,,0.3-0.4,,0.1316,38.0,0.3282
+calibration,atcoder,claude-sonnet-5-6,,,,False,,,,,0.4-0.5,,0.2,20.0,0.4365
+calibration,atcoder,claude-sonnet-5-6,,,,False,,,,,0.5-0.6,,0.2308,13.0,0.5531
+calibration,atcoder,claude-sonnet-5-6,,,,False,,,,,0.6-0.7,,0.0,15.0,0.626
+calibration,atcoder,claude-sonnet-5-6,,,,False,,,,,0.7-0.8,,0.2778,18.0,0.7417
+calibration,atcoder,claude-sonnet-5-6,,,,False,,,,,0.8-0.9,,0.4839,31.0,0.8455
+calibration,atcoder,claude-sonnet-5-6,,,,False,,,,,0.9-1.0,,0.939,1016.0,0.9831

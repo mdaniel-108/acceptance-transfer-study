@@ -1,0 +1,65 @@
+population,label,model,measure,programs,failures,problems,value,lo,hi
+AI answers passing this study's sample run,AOJ label,esh,pooled AUC,287,192,12,0.5651,0.3908,0.7245
+AI answers passing this study's sample run,AOJ label,esh,within-problem AUC,287,192,12,0.3834,0.2235,0.5476
+AI answers passing this study's sample run,AOJ label,es,pooled AUC,287,192,12,0.5095,0.314,0.7072
+AI answers passing this study's sample run,AOJ label,es,within-problem AUC,287,192,12,0.4263,0.2423,0.644
+AI answers passing this study's sample run,AOJ label,h,pooled AUC,287,192,12,0.5669,0.4235,0.6719
+AI answers passing this study's sample run,AOJ label,h,within-problem AUC,287,192,12,0.3928,0.2545,0.5069
+AI answers passing this study's sample run,AOJ label,ft_code,pooled AUC,287,192,12,0.5511,0.3514,0.6793
+AI answers passing this study's sample run,AOJ label,ft_code,within-problem AUC,287,192,12,0.367,0.1997,0.528
+AI answers passing this study's sample run,AOJ label,ft_stmt,pooled AUC,287,192,12,0.557,0.3711,0.7072
+AI answers passing this study's sample run,AOJ label,ft_stmt,within-problem AUC,287,192,12,0.4453,0.2654,0.6676
+AI answers passing this study's sample run,AOJ label,gpt,pooled AUC,287,192,12,0.9752,0.9299,1.0
+AI answers passing this study's sample run,AOJ label,gpt,within-problem AUC,287,192,12,0.9817,0.9452,1.0
+AI answers passing this study's sample run,AOJ label,sonnet,pooled AUC,287,192,12,0.979,0.9324,1.0
+AI answers passing this study's sample run,AOJ label,sonnet,within-problem AUC,287,192,12,0.9699,0.9242,1.0
+AI answers passing this study's sample run,AOJ label,opus,pooled AUC,287,192,12,0.9909,0.9639,1.0
+AI answers passing this study's sample run,AOJ label,opus,within-problem AUC,287,192,12,0.9913,0.9654,1.0
+AI answers passing this study's sample run,oracle label,esh,pooled AUC,287,118,12,0.4282,0.2992,0.6402
+AI answers passing this study's sample run,oracle label,esh,within-problem AUC,287,118,12,0.4306,0.248,0.6213
+AI answers passing this study's sample run,oracle label,es,pooled AUC,287,118,12,0.4238,0.2821,0.6191
+AI answers passing this study's sample run,oracle label,es,within-problem AUC,287,118,12,0.4471,0.2581,0.6617
+AI answers passing this study's sample run,oracle label,h,pooled AUC,287,118,12,0.4781,0.3459,0.643
+AI answers passing this study's sample run,oracle label,h,within-problem AUC,287,118,12,0.4379,0.2715,0.5763
+AI answers passing this study's sample run,oracle label,ft_code,pooled AUC,287,118,12,0.4155,0.2467,0.5934
+AI answers passing this study's sample run,oracle label,ft_code,within-problem AUC,287,118,12,0.3575,0.1969,0.5266
+AI answers passing this study's sample run,oracle label,ft_stmt,pooled AUC,287,118,12,0.4992,0.333,0.6711
+AI answers passing this study's sample run,oracle label,ft_stmt,within-problem AUC,287,118,12,0.5303,0.3562,0.7274
+AI answers passing this study's sample run,oracle label,gpt,pooled AUC,287,118,12,0.8047,0.7139,0.9771
+AI answers passing this study's sample run,oracle label,gpt,within-problem AUC,287,118,12,0.8414,0.7296,0.985
+AI answers passing this study's sample run,oracle label,sonnet,pooled AUC,287,118,12,0.9443,0.8633,0.9967
+AI answers passing this study's sample run,oracle label,sonnet,within-problem AUC,287,118,12,0.9596,0.903,1.0
+AI answers passing this study's sample run,oracle label,opus,pooled AUC,287,118,12,0.9424,0.8656,0.9992
+AI answers passing this study's sample run,oracle label,opus,within-problem AUC,287,118,12,0.9574,0.8968,1.0
+"AI answers, all 341",AOJ label,esh,pooled AUC,341,240,13,0.5691,0.4135,0.7255
+"AI answers, all 341",AOJ label,esh,within-problem AUC,341,240,13,0.395,0.2481,0.5438
+"AI answers, all 341",AOJ label,es,pooled AUC,341,240,13,0.5311,0.3398,0.7091
+"AI answers, all 341",AOJ label,es,within-problem AUC,341,240,13,0.4062,0.2486,0.602
+"AI answers, all 341",AOJ label,h,pooled AUC,341,240,13,0.5578,0.4402,0.6583
+"AI answers, all 341",AOJ label,h,within-problem AUC,341,240,13,0.4164,0.2808,0.5223
+"AI answers, all 341",AOJ label,ft_code,pooled AUC,341,240,13,0.5374,0.3818,0.6513
+"AI answers, all 341",AOJ label,ft_code,within-problem AUC,341,240,13,0.348,0.1987,0.4913
+"AI answers, all 341",AOJ label,ft_stmt,pooled AUC,341,240,13,0.5552,0.3838,0.6934
+"AI answers, all 341",AOJ label,ft_stmt,within-problem AUC,341,240,13,0.4291,0.2687,0.6445
+"AI answers, all 341",AOJ label,gpt,pooled AUC,341,240,13,0.9614,0.905,0.9985
+"AI answers, all 341",AOJ label,gpt,within-problem AUC,341,240,13,0.9424,0.8403,0.9985
+"AI answers, all 341",AOJ label,sonnet,pooled AUC,341,240,13,0.9811,0.9426,1.0
+"AI answers, all 341",AOJ label,sonnet,within-problem AUC,341,240,13,0.9748,0.935,1.0
+"AI answers, all 341",AOJ label,opus,pooled AUC,341,240,13,0.9902,0.9701,1.0
+"AI answers, all 341",AOJ label,opus,within-problem AUC,341,240,13,0.9915,0.9713,1.0
+"AI answers, all 341",oracle label,esh,pooled AUC,341,161,13,0.4584,0.3235,0.645
+"AI answers, all 341",oracle label,esh,within-problem AUC,341,161,13,0.4304,0.2649,0.5888
+"AI answers, all 341",oracle label,es,pooled AUC,341,161,13,0.4874,0.3257,0.6463
+"AI answers, all 341",oracle label,es,within-problem AUC,341,161,13,0.4462,0.2761,0.6307
+"AI answers, all 341",oracle label,h,pooled AUC,341,161,13,0.4714,0.3535,0.6303
+"AI answers, all 341",oracle label,h,within-problem AUC,341,161,13,0.4454,0.2893,0.5526
+"AI answers, all 341",oracle label,ft_code,pooled AUC,341,161,13,0.4274,0.2868,0.5639
+"AI answers, all 341",oracle label,ft_code,within-problem AUC,341,161,13,0.3516,0.2083,0.4861
+"AI answers, all 341",oracle label,ft_stmt,pooled AUC,341,161,13,0.5171,0.3645,0.657
+"AI answers, all 341",oracle label,ft_stmt,within-problem AUC,341,161,13,0.5108,0.3504,0.6809
+"AI answers, all 341",oracle label,gpt,pooled AUC,341,161,13,0.8052,0.7139,0.9516
+"AI answers, all 341",oracle label,gpt,within-problem AUC,341,161,13,0.8229,0.723,0.9567
+"AI answers, all 341",oracle label,sonnet,pooled AUC,341,161,13,0.9493,0.8782,0.9927
+"AI answers, all 341",oracle label,sonnet,within-problem AUC,341,161,13,0.9545,0.8995,0.9944
+"AI answers, all 341",oracle label,opus,pooled AUC,341,161,13,0.9493,0.8823,0.9963
+"AI answers, all 341",oracle label,opus,within-problem AUC,341,161,13,0.9561,0.9018,1.0

@@ -1,0 +1,19 @@
+setting,sample,model,n,within_problem_auc,within_lo,within_hi,distinct_values
+aoj,full,execution + structure + history,2000,0.7046,0.6484,0.7478,1995.0
+aoj,full,execution + structure,2000,0.5486,0.4964,0.5997,1943.0
+aoj,full,history,2000,0.6972,0.6421,0.7425,1906.0
+aoj,full,gpt-6.2-sol,2000,0.916,0.8866,0.9403,43.0
+aoj,full,claude-sonnet-5-6,2000,0.9466,0.9225,0.9662,91.0
+aoj,full,execution + structure minus execution + structure + history,2000,-0.156,-0.2075,-0.1021,
+aoj,full,history minus execution + structure + history,2000,-0.0074,-0.0294,0.0119,
+aoj,full,gpt-6.2-sol minus execution + structure + history,2000,0.2115,0.1617,0.2709,
+aoj,full,claude-sonnet-5-6 minus execution + structure + history,2000,0.242,0.1939,0.3001,
+atcoder,full,execution + structure + history,2000,0.6426,0.5873,0.6838,1999.0
+atcoder,full,execution + structure,2000,0.5486,0.4989,0.597,1982.0
+atcoder,full,history,2000,0.6347,0.5819,0.6759,1698.0
+atcoder,full,gpt-6.2-sol,2000,0.9559,0.9362,0.9728,28.0
+atcoder,full,claude-sonnet-5-6,2000,0.9785,0.963,0.9903,84.0
+atcoder,full,execution + structure minus execution + structure + history,2000,-0.094,-0.1349,-0.041,
+atcoder,full,history minus execution + structure + history,2000,-0.0079,-0.0357,0.0222,
+atcoder,full,gpt-6.2-sol minus execution + structure + history,2000,0.3133,0.2691,0.3696,
+atcoder,full,claude-sonnet-5-6 minus execution + structure + history,2000,0.3359,0.2927,0.3915,

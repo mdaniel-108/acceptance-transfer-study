@@ -1,0 +1,34 @@
+{
+ "aoj_e": {
+  "sample_passing": 117478,
+  "accepted": 70612,
+  "hidden_test_failures": 46866,
+  "problems": 1321,
+  "failure_verdicts": {
+   "Wrong Answer": 29762,
+   "Time Limit Exceeded": 6809,
+   "Runtime Error": 5035,
+   "Memory Limit Exceeded": 2124,
+   "Compile Error": 1994,
+   "WA: Presentation Error": 1137,
+   "Output Limit Exceeded": 5
+  }
+ },
+ "atcoder_e": {
+  "sample_passing": 111411,
+  "accepted": 67545,
+  "hidden_test_failures": 43866,
+  "problems": 1360,
+  "failure_verdicts": {
+   "Wrong Answer": 32785,
+   "Time Limit Exceeded": 5583,
+   "Runtime Error": 4807,
+   "Compile Error": 491,
+   "Memory Limit Exceeded": 188,
+   "Output Limit Exceeded": 6,
+   "Internal error": 4,
+   "Judge System Error": 1,
+   "Judge Not Available": 1
+  }
+ }
+}

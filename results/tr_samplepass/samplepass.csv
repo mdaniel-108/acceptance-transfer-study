@@ -1,0 +1,57 @@
+setting,model,kind,n,failures,roc_auc,within_problem_auc,failure_recall@10,failure_precision@10,failure_recall@20,failure_precision@20,failure_recall@30,failure_precision@30,cal_intercept,cal_slope,brier,log_loss,mean_prediction,accepted_share,roc_auc_lo,roc_auc_hi,within_problem_auc_lo,within_problem_auc_hi,failure_recall@20_lo,failure_recall@20_hi
+aoj_e: unseen problems,execution,level,117478,46866,0.5302,0.5177,0.1186,0.4733,0.2229,0.4446,0.3265,0.4341,-0.0001,0.9941,0.2384,0.6696,0.6011,0.6011,0.5196,0.54,0.5074,0.5261,0.2138,0.2309
+aoj_e: unseen problems,structure,level,117478,46866,0.6506,0.5796,0.1506,0.6009,0.2855,0.5695,0.41,0.5452,-0.0047,1.002,0.2239,0.6382,0.6021,0.6011,0.6383,0.662,0.566,0.586,0.2759,0.295
+aoj_e: unseen problems,history,level,117478,46866,0.7575,0.6998,0.1887,0.7527,0.3514,0.701,0.4955,0.6589,-0.0011,1.0172,0.1935,0.5636,0.6013,0.6011,0.7485,0.7659,0.6823,0.7047,0.3417,0.3621
+aoj_e: unseen problems,execution + structure,level,117478,46866,0.6528,0.5836,0.1517,0.6054,0.2872,0.573,0.4116,0.5474,-0.0047,1.009,0.2234,0.637,0.6021,0.6011,0.6406,0.6647,0.5698,0.5906,0.2772,0.297
+aoj_e: unseen problems,execution + structure + history,level,117478,46866,0.7721,0.7099,0.1937,0.7726,0.361,0.7201,0.5074,0.6747,-0.0022,1.0424,0.1885,0.5524,0.6015,0.6011,0.7633,0.7806,0.6931,0.714,0.35,0.3725
+aoj_e: unseen problems,transferable predictor trained on all submissions,level,117478,46866,0.7705,0.709,0.1933,0.7713,0.3599,0.7179,0.5057,0.6725,0.0035,1.0548,0.1891,0.5539,0.6004,0.6011,0.7618,0.7789,0.6918,0.7135,0.3485,0.3718
+aoj_e: unseen problems,tokens,level,117478,46866,0.6172,0.592,0.1461,0.5827,0.2745,0.5476,0.3938,0.5236,-0.3102,0.2068,0.2698,0.8428,0.6468,0.6011,0.6038,0.6293,0.5804,0.6005,0.2645,0.2832
+aoj_e: unseen problems,online Elo,level,117478,46866,0.6838,0.6511,0.1574,0.6279,0.2982,0.5948,0.4291,0.5707,0.4819,0.8717,0.2267,0.6416,0.4982,0.6011,0.6731,0.6955,0.6308,0.6553,0.2887,0.3086
+aoj_e: unseen problems,execution + structure + history minus execution + structure,difference,117478,46866,0.1193,0.1263,,,0.0738,,,,,,,,,,0.1073,0.1285,0.1126,0.1351,0.0646,0.0822
+aoj_e: unseen problems,execution + structure + history minus history,difference,117478,46866,0.0146,0.0101,,,0.0096,,,,,,,,,,0.0115,0.0177,0.0071,0.0136,0.0057,0.0138
+aoj_e: unseen problems,execution + structure + history minus tokens,difference,117478,46866,0.1549,0.1179,,,0.0865,,,,,,,,,,0.1427,0.167,0.1011,0.1241,0.0757,0.0978
+aoj_e: unseen problems,execution + structure + history minus online Elo,difference,117478,46866,0.0883,0.0588,,,0.0628,,,,,,,,,,0.08,0.0976,0.0514,0.0692,0.0548,0.0714
+aoj_e: unseen problems,execution + structure + history minus transferable predictor trained on all submissions,difference,117478,46866,0.0016,0.0009,,,0.0011,,,,,,,,,,0.0008,0.0025,-0.0005,0.0022,-0.0014,0.0034
+aoj_e: unseen problems,execution + structure minus structure,difference,117478,46866,0.0022,0.004,,,0.0017,,,,,,,,,,0.0006,0.0038,0.0012,0.0068,-0.0008,0.0044
+atcoder_e: unseen problems,execution,level,111411,43866,0.5186,0.5042,0.1099,0.4327,0.2165,0.4261,0.3186,0.4181,-0.0001,0.9253,0.2382,0.6694,0.6063,0.6063,0.5122,0.5265,0.4947,0.5115,0.2112,0.2232
+atcoder_e: unseen problems,structure,level,111411,43866,0.679,0.5691,0.1673,0.6586,0.3082,0.6067,0.4345,0.5702,-0.0013,1.0188,0.2163,0.6211,0.6066,0.6063,0.6681,0.6905,0.5579,0.577,0.299,0.3164
+atcoder_e: unseen problems,history,level,111411,43866,0.6906,0.6156,0.1768,0.6961,0.3311,0.6518,0.4675,0.6136,-0.0008,1.0061,0.2118,0.6129,0.6064,0.6063,0.683,0.6982,0.6022,0.6206,0.3226,0.3392
+atcoder_e: unseen problems,execution + structure,level,111411,43866,0.6798,0.5705,0.1676,0.6598,0.3093,0.6089,0.4366,0.573,-0.0008,1.0309,0.2161,0.6206,0.6064,0.6063,0.6687,0.6908,0.5595,0.5783,0.3002,0.3173
+atcoder_e: unseen problems,execution + structure + history,level,111411,43866,0.7371,0.6358,0.1881,0.7407,0.3474,0.6839,0.4881,0.6406,-0.0006,1.0322,0.1999,0.584,0.6064,0.6063,0.7289,0.7461,0.6227,0.6417,0.3383,0.3561
+atcoder_e: unseen problems,transferable predictor trained on all submissions,level,111411,43866,0.7351,0.6369,0.1875,0.7384,0.3464,0.6819,0.4873,0.6396,0.0025,1.0461,0.2005,0.5858,0.6058,0.6063,0.7267,0.7445,0.624,0.6422,0.3374,0.3543
+atcoder_e: unseen problems,tokens,level,111411,43866,0.6416,0.579,0.1557,0.613,0.2954,0.5815,0.4203,0.5516,-0.2121,0.2498,0.2537,0.7935,0.6383,0.6063,0.6308,0.6507,0.5679,0.5869,0.2866,0.3028
+atcoder_e: unseen problems,online Elo,level,111411,43866,0.5988,0.5751,0.1423,0.5604,0.2685,0.5285,0.3884,0.5097,0.4545,0.521,0.2471,0.6898,0.5049,0.6063,0.5913,0.6067,0.5619,0.5779,0.262,0.2739
+atcoder_e: unseen problems,execution + structure + history minus execution + structure,difference,111411,43866,0.0573,0.0653,,,0.0381,,,,,,,,,,0.051,0.063,0.054,0.0713,0.0303,0.0449
+atcoder_e: unseen problems,execution + structure + history minus history,difference,111411,43866,0.0465,0.0202,,,0.0163,,,,,,,,,,0.0409,0.0522,0.0133,0.0264,0.0111,0.0211
+atcoder_e: unseen problems,execution + structure + history minus tokens,difference,111411,43866,0.0955,0.0568,,,0.052,,,,,,,,,,0.0871,0.1042,0.0434,0.0649,0.0445,0.0596
+atcoder_e: unseen problems,execution + structure + history minus online Elo,difference,111411,43866,0.1383,0.0607,,,0.0789,,,,,,,,,,0.1293,0.1485,0.0529,0.0717,0.0713,0.0873
+atcoder_e: unseen problems,execution + structure + history minus transferable predictor trained on all submissions,difference,111411,43866,0.002,-0.0011,,,0.001,,,,,,,,,,0.001,0.0031,-0.0027,0.001,-0.001,0.0035
+atcoder_e: unseen problems,execution + structure minus structure,difference,111411,43866,0.0008,0.0014,,,0.0011,,,,,,,,,,0.0001,0.0015,-0.0003,0.0035,-0.0008,0.0029
+aoj_e to atcoder_e,execution,level,111411,43866,0.5206,0.5114,0.1106,0.4353,0.2148,0.4228,0.3178,0.4171,0.0466,0.8432,0.2383,0.6695,0.5951,0.6063,0.5143,0.5277,0.5028,0.5186,0.2087,0.2212
+aoj_e to atcoder_e,structure,level,111411,43866,0.6574,0.5588,0.1539,0.6061,0.2872,0.5655,0.413,0.542,-0.3236,1.0426,0.2267,0.6442,0.6757,0.6063,0.646,0.6682,0.5471,0.5657,0.2782,0.2958
+aoj_e to atcoder_e,history,level,111411,43866,0.6815,0.6023,0.1727,0.6798,0.3271,0.6439,0.4625,0.607,-0.1178,0.7033,0.2169,0.6308,0.6296,0.6063,0.674,0.6896,0.5897,0.6059,0.3188,0.3355
+aoj_e to atcoder_e,execution + structure,level,111411,43866,0.6574,0.5583,0.1542,0.607,0.2878,0.5665,0.4119,0.5406,-0.3167,1.0415,0.2264,0.6436,0.6743,0.6063,0.646,0.6685,0.5475,0.5658,0.2787,0.2963
+aoj_e to atcoder_e,execution + structure + history,level,111411,43866,0.7078,0.6125,0.1827,0.7193,0.339,0.6674,0.4768,0.6257,-0.1828,0.7325,0.2104,0.6171,0.641,0.6063,0.6991,0.7163,0.5987,0.6162,0.3293,0.3472
+aoj_e to atcoder_e,transferable predictor trained on all submissions,level,111411,43866,0.7073,0.6116,0.1823,0.7179,0.3392,0.6678,0.477,0.626,-0.1596,0.7562,0.21,0.6145,0.6368,0.6063,0.6988,0.7155,0.5986,0.6153,0.3293,0.347
+aoj_e to atcoder_e,tokens,level,111411,43866,0.579,0.5603,0.1388,0.5466,0.2634,0.5185,0.3756,0.493,-0.6498,0.1081,0.2805,0.9493,0.7022,0.6063,0.5697,0.5895,0.5481,0.5671,0.255,0.2715
+aoj_e to atcoder_e,online Elo,level,111411,43866,0.5988,0.5751,0.1423,0.5604,0.2685,0.5285,0.3884,0.5097,0.4545,0.521,0.2471,0.6898,0.5049,0.6063,0.5913,0.6067,0.5619,0.5779,0.262,0.2739
+aoj_e to atcoder_e,execution + structure + history minus execution + structure,difference,111411,43866,0.0504,0.0542,,,0.0512,,,,,,,,,,0.0426,0.0593,0.0412,0.0611,0.0433,0.0578
+aoj_e to atcoder_e,execution + structure + history minus history,difference,111411,43866,0.0263,0.0102,,,0.0119,,,,,,,,,,0.0231,0.0294,0.0066,0.0131,0.0074,0.0157
+aoj_e to atcoder_e,execution + structure + history minus tokens,difference,111411,43866,0.1288,0.0522,,,0.0756,,,,,,,,,,0.1183,0.1392,0.0372,0.063,0.0667,0.0852
+aoj_e to atcoder_e,execution + structure + history minus online Elo,difference,111411,43866,0.109,0.0374,,,0.0705,,,,,,,,,,0.101,0.1173,0.0289,0.0473,0.0629,0.078
+aoj_e to atcoder_e,execution + structure + history minus transferable predictor trained on all submissions,difference,111411,43866,0.0005,0.0009,,,-0.0002,,,,,,,,,,-0.0003,0.0014,-0.001,0.0026,-0.0024,0.0018
+aoj_e to atcoder_e,execution + structure minus structure,difference,111411,43866,0.0,-0.0005,,,0.0006,,,,,,,,,,-0.0009,0.001,-0.0025,0.0019,-0.0017,0.0027
+atcoder_e to aoj_e,execution,level,117478,46866,0.5311,0.516,0.1164,0.4645,0.2244,0.4476,0.3273,0.4352,-0.0676,0.9232,0.2388,0.6706,0.6171,0.6011,0.5215,0.5416,0.5059,0.5245,0.2154,0.2321
+atcoder_e to aoj_e,structure,level,117478,46866,0.6317,0.567,0.1454,0.5799,0.2751,0.5488,0.3967,0.5275,0.369,0.8064,0.2354,0.6627,0.5173,0.6011,0.6203,0.6448,0.5543,0.5742,0.2669,0.2845
+atcoder_e to aoj_e,history,level,117478,46866,0.7435,0.6907,0.1833,0.7314,0.3464,0.691,0.489,0.6503,0.0451,1.2296,0.2005,0.587,0.5915,0.6011,0.734,0.7523,0.6745,0.6962,0.3365,0.3578
+atcoder_e to aoj_e,execution + structure,level,117478,46866,0.6348,0.5712,0.1479,0.5901,0.2779,0.5544,0.3998,0.5316,0.352,0.8251,0.2339,0.6595,0.5213,0.6011,0.6231,0.6482,0.5584,0.5787,0.2696,0.2875
+atcoder_e to aoj_e,execution + structure + history,level,117478,46866,0.7417,0.6832,0.1887,0.7527,0.3536,0.7053,0.4954,0.6587,0.2397,1.1272,0.2019,0.5901,0.5509,0.6011,0.7323,0.7502,0.666,0.6878,0.3424,0.3649
+atcoder_e to aoj_e,transferable predictor trained on all submissions,level,117478,46866,0.7415,0.6835,0.189,0.7541,0.353,0.7042,0.4963,0.66,0.2166,1.1309,0.2014,0.589,0.5557,0.6011,0.7321,0.75,0.6665,0.687,0.3423,0.3636
+atcoder_e to aoj_e,tokens,level,117478,46866,0.6079,0.5665,0.1407,0.5614,0.2689,0.5364,0.3864,0.5138,0.8062,0.2205,0.286,0.8511,0.4648,0.6011,0.597,0.6187,0.5539,0.5737,0.2591,0.2777
+atcoder_e to aoj_e,online Elo,level,117478,46866,0.6838,0.6511,0.1574,0.6279,0.2982,0.5948,0.4291,0.5707,0.4819,0.8717,0.2267,0.6416,0.4982,0.6011,0.6731,0.6955,0.6308,0.6553,0.2887,0.3086
+atcoder_e to aoj_e,execution + structure + history minus execution + structure,difference,117478,46866,0.1069,0.112,,,0.0757,,,,,,,,,,0.0972,0.1164,0.0969,0.1192,0.0663,0.086
+atcoder_e to aoj_e,execution + structure + history minus history,difference,117478,46866,-0.0018,-0.0075,,,0.0072,,,,,,,,,,-0.0067,0.0041,-0.014,-0.0018,0.0022,0.0109
+atcoder_e to aoj_e,execution + structure + history minus tokens,difference,117478,46866,0.1338,0.1167,,,0.0847,,,,,,,,,,0.123,0.144,0.1004,0.1241,0.0744,0.0961
+atcoder_e to aoj_e,execution + structure + history minus online Elo,difference,117478,46866,0.0579,0.0321,,,0.0554,,,,,,,,,,0.0486,0.0684,0.0238,0.0444,0.048,0.0643
+atcoder_e to aoj_e,execution + structure + history minus transferable predictor trained on all submissions,difference,117478,46866,0.0002,-0.0003,,,0.0006,,,,,,,,,,-0.0009,0.0013,-0.0018,0.0019,-0.0023,0.0024
+atcoder_e to aoj_e,execution + structure minus structure,difference,117478,46866,0.0031,0.0042,,,0.0028,,,,,,,,,,0.0017,0.0044,0.0018,0.0069,0.0005,0.0057

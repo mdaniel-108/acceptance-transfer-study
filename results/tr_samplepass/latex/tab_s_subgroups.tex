@@ -1,0 +1,48 @@
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{lllrrrrrr}
+\caption{\SCAP}\label{\SLAB}\\
+\toprule
+Judge & Dimension & Level & Programs & Problems & E+S+H & \makecell{Fine-tuned,\\stmt + code} & gpt-6.2-sol & \makecell{claude-\\sonnet-5-6} \\
+\midrule
+\endfirsthead
+\toprule
+Judge & Dimension & Level & Programs & Problems & E+S+H & \makecell{Fine-tuned,\\stmt + code} & gpt-6.2-sol & \makecell{claude-\\sonnet-5-6} \\
+\midrule
+\endhead
+AOJ & language & C & 140 & 26 & 0.747 & 0.627 & 0.945 & 0.966 \\
+AOJ & language & C++ & 1,627 & 100 & 0.698 & 0.638 & 0.916 & 0.949 \\
+AOJ & language & Java & 93 & 23 & 0.629 & 0.582 & 0.936 & 0.889 \\
+AOJ & problem acceptance tercile & easy & 660 & 33 & 0.699 & 0.613 & 0.900 & 0.935 \\
+AOJ & problem acceptance tercile & hard & 680 & 34 & 0.702 & 0.657 & 0.909 & 0.944 \\
+AOJ & problem acceptance tercile & middle & 660 & 33 & 0.713 & 0.644 & 0.939 & 0.960 \\
+AOJ & program length tercile & long & 636 & 66 & 0.702 & 0.592 & 0.910 & 0.938 \\
+AOJ & program length tercile & middle & 639 & 80 & 0.736 & 0.707 & 0.925 & 0.954 \\
+AOJ & program length tercile & short & 645 & 53 & 0.654 & 0.623 & 0.929 & 0.955 \\
+AOJ & earlier submissions of the submitter & 1-9 & 42 & 10 & 0.854 & 0.782 & 0.857 & 1.000 \\
+AOJ & earlier submissions of the submitter & 10-99 & 260 & 47 & 0.802 & 0.718 & 0.914 & 0.967 \\
+AOJ & earlier submissions of the submitter & 100+ & 1,606 & 99 & 0.678 & 0.611 & 0.913 & 0.942 \\
+AOJ & submission year & 2012-2015 & 707 & 74 & 0.633 & 0.595 & 0.925 & 0.940 \\
+AOJ & submission year & 2016-2018 & 923 & 94 & 0.702 & 0.599 & 0.899 & 0.951 \\
+AOJ & submission year & 2019+ & 51 & 10 & 0.765 & 0.660 & 0.899 & 0.908 \\
+AOJ & submission year & to 2011 & 123 & 28 & 0.690 & 0.586 & 0.902 & 0.921 \\
+AtCoder & language & C & 33 & 9 & 0.838 & 0.535 & 0.977 & 1.000 \\
+AtCoder & language & C++ & 1,842 & 100 & 0.636 & 0.595 & 0.956 & 0.980 \\
+AtCoder & language & Java & 46 & 20 & 0.804 & 0.641 & 0.908 & 0.913 \\
+AtCoder & problem acceptance tercile & easy & 660 & 33 & 0.699 & 0.635 & 0.961 & 0.970 \\
+AtCoder & problem acceptance tercile & hard & 680 & 34 & 0.610 & 0.603 & 0.938 & 0.983 \\
+AtCoder & problem acceptance tercile & middle & 660 & 33 & 0.620 & 0.575 & 0.969 & 0.982 \\
+AtCoder & program length tercile & long & 618 & 73 & 0.718 & 0.614 & 0.950 & 0.972 \\
+AtCoder & program length tercile & middle & 634 & 82 & 0.611 & 0.601 & 0.954 & 0.977 \\
+AtCoder & program length tercile & short & 642 & 63 & 0.607 & 0.589 & 0.969 & 0.984 \\
+AtCoder & earlier submissions of the submitter & 1-9 & 58 & 18 & 0.590 & 0.695 & 0.951 & 0.977 \\
+AtCoder & earlier submissions of the submitter & 10-99 & 498 & 83 & 0.630 & 0.588 & 0.963 & 0.971 \\
+AtCoder & earlier submissions of the submitter & 100+ & 1,336 & 100 & 0.637 & 0.588 & 0.956 & 0.980 \\
+AtCoder & submission year & 2016-2018 & 631 & 57 & 0.646 & 0.602 & 0.956 & 0.973 \\
+AtCoder & submission year & 2019+ & 1,358 & 97 & 0.636 & 0.594 & 0.956 & 0.980 \\
+AtCoder & contest type & ABC & 900 & 45 & 0.628 & 0.587 & 0.968 & 0.988 \\
+AtCoder & contest type & AGC & 460 & 23 & 0.645 & 0.624 & 0.950 & 0.969 \\
+AtCoder & contest type & ARC & 240 & 12 & 0.709 & 0.671 & 0.946 & 0.985 \\
+AtCoder & contest type & other & 400 & 20 & 0.633 & 0.580 & 0.942 & 0.965 \\
+\bottomrule
+\end{longtable}

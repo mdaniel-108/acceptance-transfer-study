@@ -1,0 +1,38 @@
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llr}
+\caption{\SCAP}\label{\SLAB}\\
+\toprule
+Setting & Difference & Within-problem AUC (95\% CI) \\
+\midrule
+\endfirsthead
+\toprule
+Setting & Difference & Within-problem AUC (95\% CI) \\
+\midrule
+\endhead
+aoj & execution + structure + history minus execution + structure & +0.126 (+0.113, +0.135) \\
+aoj & execution + structure + history minus history & +0.010 (+0.007, +0.014) \\
+aoj & fine-tuned, statement + code minus execution + structure + history & $-$0.061 ($-$0.067, $-$0.046) \\
+aoj & fine-tuned, statement + code minus fine-tuned, code only & +0.012 (+0.006, +0.019) \\
+aoj & fine-tuned, code only minus execution + structure & +0.053 (+0.041, +0.064) \\
+aoj & fine-tuned, statement + code minus execution + structure & +0.065 (+0.054, +0.076) \\
+atcoder & execution + structure + history minus execution + structure & +0.065 (+0.054, +0.071) \\
+atcoder & execution + structure + history minus history & +0.020 (+0.013, +0.026) \\
+atcoder & fine-tuned, statement + code minus execution + structure + history & $-$0.017 ($-$0.025, $-$0.005) \\
+atcoder & fine-tuned, statement + code minus fine-tuned, code only & +0.019 (+0.012, +0.026) \\
+atcoder & fine-tuned, code only minus execution + structure & +0.030 (+0.021, +0.038) \\
+atcoder & fine-tuned, statement + code minus execution + structure & +0.049 (+0.039, +0.059) \\
+aoj2atcoder & execution + structure + history minus execution + structure & +0.054 (+0.041, +0.061) \\
+aoj2atcoder & execution + structure + history minus history & +0.010 (+0.007, +0.013) \\
+aoj2atcoder & fine-tuned, statement + code minus execution + structure + history & $-$0.048 ($-$0.055, $-$0.033) \\
+aoj2atcoder & fine-tuned, statement + code minus fine-tuned, code only & +0.013 (+0.007, +0.020) \\
+aoj2atcoder & fine-tuned, code only minus execution + structure & $-$0.006 ($-$0.015, +0.003) \\
+aoj2atcoder & fine-tuned, statement + code minus execution + structure & +0.007 ($-$0.003, +0.016) \\
+atcoder2aoj & execution + structure + history minus execution + structure & +0.112 (+0.097, +0.119) \\
+atcoder2aoj & execution + structure + history minus history & $-$0.007 ($-$0.014, $-$0.002) \\
+atcoder2aoj & fine-tuned, statement + code minus execution + structure + history & $-$0.082 ($-$0.089, $-$0.066) \\
+atcoder2aoj & fine-tuned, statement + code minus fine-tuned, code only & +0.015 (+0.008, +0.022) \\
+atcoder2aoj & fine-tuned, code only minus execution + structure & +0.014 (+0.004, +0.023) \\
+atcoder2aoj & fine-tuned, statement + code minus execution + structure & +0.030 (+0.018, +0.039) \\
+\bottomrule
+\end{longtable}

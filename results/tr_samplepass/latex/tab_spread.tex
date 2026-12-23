@@ -1,0 +1,18 @@
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+& \multicolumn{5}{c}{AOJ (100 problems)} & \multicolumn{5}{c}{AtCoder (100 problems)} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-11}
+Predictor & 10th pct. & Median & 90th pct. & $<0.5$ & $\geq 0.9$ & 10th pct. & Median & 90th pct. & $<0.5$ & $\geq 0.9$ \\
+\midrule
+Execution + structure (E+S) & 0.329 & 0.560 & 0.760 & 0.39 & 0.03 & 0.374 & 0.530 & 0.741 & 0.41 & 0.00 \\
+History (H) & 0.516 & 0.720 & 0.881 & 0.10 & 0.09 & 0.449 & 0.643 & 0.802 & 0.16 & 0.01 \\
+Trained predictor (E+S+H) & 0.489 & 0.720 & 0.891 & 0.11 & 0.10 & 0.449 & 0.655 & 0.830 & 0.16 & 0.00 \\
+Fine-tuned, code & 0.419 & 0.620 & 0.840 & 0.23 & 0.03 & 0.374 & 0.540 & 0.800 & 0.33 & 0.02 \\
+Fine-tuned, statement + code & 0.399 & 0.650 & 0.830 & 0.21 & 0.07 & 0.420 & 0.610 & 0.806 & 0.21 & 0.01 \\
+LLM reviewer: gpt-6.2-sol & 0.794 & 0.945 & 1.000 & 0.00 & 0.65 & 0.900 & 0.962 & 1.000 & 0.00 & 0.92 \\
+LLM reviewer: claude-sonnet-5-6 & 0.819 & 0.980 & 1.000 & 0.00 & 0.81 & 0.925 & 1.000 & 1.000 & 0.00 & 0.94 \\
+Mean of the two LLM reviewers & 0.858 & 0.990 & 1.000 & 0.00 & 0.85 & 0.954 & 1.000 & 1.000 & 0.00 & 0.97 \\
+\bottomrule
+\end{tabular}

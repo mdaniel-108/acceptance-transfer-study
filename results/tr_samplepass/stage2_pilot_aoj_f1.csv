@@ -1,0 +1,10 @@
+fold,model,n,roc_auc,within_problem_auc,within_lo,within_hi,failure_recall_20,failure_precision_20
+1,execution + structure + history,23460,0.7717,0.7156,0.6883,0.7277,0.3593,0.7178
+1,execution + structure,23460,0.6437,0.5778,0.5493,0.5966,0.283,0.5654
+1,history,23460,0.7612,0.7075,0.6815,0.719,0.3519,0.7029
+1,"fine-tuned, code only",23460,0.6938,0.6145,0.5933,0.6356,0.3024,0.6041
+1,"fine-tuned, statement + code",23460,0.7041,0.6384,0.6156,0.6588,0.3092,0.6177
+1,execution + structure minus execution + structure + history,23460,,-0.1378,-0.1583,-0.1137,,
+1,history minus execution + structure + history,23460,,-0.0081,-0.0162,-0.0002,,
+1,"fine-tuned, code only minus execution + structure + history",23460,,-0.1011,-0.1192,-0.0727,,
+1,"fine-tuned, statement + code minus execution + structure + history",23460,,-0.0772,-0.0931,-0.0524,,

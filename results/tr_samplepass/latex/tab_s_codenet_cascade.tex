@@ -1,0 +1,82 @@
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llrrrrr}
+\caption{\SCAP}\label{\SLAB}\\
+\toprule
+Judge & Weighted & Route & Budget (\%) & Failure recall & Precision & \makecell{Recall, random\\budget} \\
+\midrule
+\endfirsthead
+\toprule
+Judge & Weighted & Route & Budget (\%) & Failure recall & Precision & \makecell{Recall, random\\budget} \\
+\midrule
+\endhead
+AOJ & yes & gpt-6.2-sol & 5 & 0.092 & 0.918 & 0.047 \\
+AOJ & yes & gpt-6.2-sol & 10 & 0.166 & 0.922 & 0.093 \\
+AOJ & yes & gpt-6.2-sol & 20 & 0.313 & 0.900 & 0.188 \\
+AOJ & yes & gpt-6.2-sol & 30 & 0.436 & 0.895 & 0.282 \\
+AOJ & yes & gpt-6.2-sol & 50 & 0.649 & 0.877 & 0.470 \\
+AOJ & yes & gpt-6.2-sol & 100 & 0.939 & 0.799 & 0.939 \\
+AOJ & yes & claude-sonnet-5-6 & 5 & 0.078 & 0.953 & 0.042 \\
+AOJ & yes & claude-sonnet-5-6 & 10 & 0.141 & 0.974 & 0.082 \\
+AOJ & yes & claude-sonnet-5-6 & 20 & 0.271 & 0.974 & 0.165 \\
+AOJ & yes & claude-sonnet-5-6 & 30 & 0.379 & 0.967 & 0.247 \\
+AOJ & yes & claude-sonnet-5-6 & 50 & 0.571 & 0.968 & 0.412 \\
+AOJ & yes & claude-sonnet-5-6 & 100 & 0.823 & 0.929 & 0.823 \\
+AOJ & yes & predictor alone & 5 & 0.097 & 0.815 & -- \\
+AOJ & yes & predictor alone & 10 & 0.175 & 0.760 & -- \\
+AOJ & yes & predictor alone & 20 & 0.328 & 0.714 & -- \\
+AOJ & yes & predictor alone & 30 & 0.457 & 0.678 & -- \\
+AOJ & yes & predictor alone & 50 & 0.684 & 0.606 & -- \\
+AOJ & no & gpt-6.2-sol & 5 & 0.078 & 0.929 & 0.045 \\
+AOJ & no & gpt-6.2-sol & 10 & 0.143 & 0.923 & 0.091 \\
+AOJ & no & gpt-6.2-sol & 20 & 0.271 & 0.891 & 0.182 \\
+AOJ & no & gpt-6.2-sol & 30 & 0.392 & 0.895 & 0.272 \\
+AOJ & no & gpt-6.2-sol & 50 & 0.602 & 0.885 & 0.455 \\
+AOJ & no & gpt-6.2-sol & 100 & 0.912 & 0.822 & 0.912 \\
+AOJ & no & claude-sonnet-5-6 & 5 & 0.064 & 0.970 & 0.039 \\
+AOJ & no & claude-sonnet-5-6 & 10 & 0.117 & 0.983 & 0.078 \\
+AOJ & no & claude-sonnet-5-6 & 20 & 0.228 & 0.979 & 0.158 \\
+AOJ & no & claude-sonnet-5-6 & 30 & 0.330 & 0.971 & 0.235 \\
+AOJ & no & claude-sonnet-5-6 & 50 & 0.513 & 0.970 & 0.390 \\
+AOJ & no & claude-sonnet-5-6 & 100 & 0.782 & 0.939 & 0.782 \\
+AOJ & no & predictor alone & 5 & 0.083 & 0.830 & -- \\
+AOJ & no & predictor alone & 10 & 0.152 & 0.760 & -- \\
+AOJ & no & predictor alone & 20 & 0.287 & 0.718 & -- \\
+AOJ & no & predictor alone & 30 & 0.417 & 0.695 & -- \\
+AOJ & no & predictor alone & 50 & 0.647 & 0.647 & -- \\
+AtCoder & yes & gpt-6.2-sol & 5 & 0.097 & 0.977 & 0.049 \\
+AtCoder & yes & gpt-6.2-sol & 10 & 0.179 & 0.964 & 0.097 \\
+AtCoder & yes & gpt-6.2-sol & 20 & 0.322 & 0.965 & 0.194 \\
+AtCoder & yes & gpt-6.2-sol & 30 & 0.422 & 0.954 & 0.289 \\
+AtCoder & yes & gpt-6.2-sol & 50 & 0.635 & 0.947 & 0.483 \\
+AtCoder & yes & gpt-6.2-sol & 100 & 0.968 & 0.930 & 0.968 \\
+AtCoder & yes & claude-sonnet-5-6 & 5 & 0.083 & 0.991 & 0.044 \\
+AtCoder & yes & claude-sonnet-5-6 & 10 & 0.161 & 0.979 & 0.090 \\
+AtCoder & yes & claude-sonnet-5-6 & 20 & 0.289 & 0.982 & 0.180 \\
+AtCoder & yes & claude-sonnet-5-6 & 30 & 0.383 & 0.981 & 0.268 \\
+AtCoder & yes & claude-sonnet-5-6 & 50 & 0.579 & 0.979 & 0.449 \\
+AtCoder & yes & claude-sonnet-5-6 & 100 & 0.897 & 0.978 & 0.897 \\
+AtCoder & yes & predictor alone & 5 & 0.097 & 0.818 & -- \\
+AtCoder & yes & predictor alone & 10 & 0.180 & 0.794 & -- \\
+AtCoder & yes & predictor alone & 20 & 0.325 & 0.737 & -- \\
+AtCoder & yes & predictor alone & 30 & 0.435 & 0.678 & -- \\
+AtCoder & yes & predictor alone & 50 & 0.653 & 0.611 & -- \\
+AtCoder & no & gpt-6.2-sol & 5 & 0.075 & 0.962 & 0.048 \\
+AtCoder & no & gpt-6.2-sol & 10 & 0.147 & 0.948 & 0.095 \\
+AtCoder & no & gpt-6.2-sol & 20 & 0.272 & 0.951 & 0.190 \\
+AtCoder & no & gpt-6.2-sol & 30 & 0.373 & 0.940 & 0.287 \\
+AtCoder & no & gpt-6.2-sol & 50 & 0.578 & 0.938 & 0.477 \\
+AtCoder & no & gpt-6.2-sol & 100 & 0.954 & 0.924 & 0.954 \\
+AtCoder & no & claude-sonnet-5-6 & 5 & 0.063 & 0.984 & 0.044 \\
+AtCoder & no & claude-sonnet-5-6 & 10 & 0.131 & 0.970 & 0.088 \\
+AtCoder & no & claude-sonnet-5-6 & 20 & 0.243 & 0.976 & 0.177 \\
+AtCoder & no & claude-sonnet-5-6 & 30 & 0.336 & 0.974 & 0.264 \\
+AtCoder & no & claude-sonnet-5-6 & 50 & 0.526 & 0.974 & 0.442 \\
+AtCoder & no & claude-sonnet-5-6 & 100 & 0.884 & 0.975 & 0.884 \\
+AtCoder & no & predictor alone & 5 & 0.075 & 0.750 & -- \\
+AtCoder & no & predictor alone & 10 & 0.149 & 0.745 & -- \\
+AtCoder & no & predictor alone & 20 & 0.277 & 0.693 & -- \\
+AtCoder & no & predictor alone & 30 & 0.387 & 0.645 & -- \\
+AtCoder & no & predictor alone & 50 & 0.598 & 0.598 & -- \\
+\bottomrule
+\end{longtable}

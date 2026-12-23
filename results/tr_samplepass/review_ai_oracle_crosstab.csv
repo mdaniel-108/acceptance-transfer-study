@@ -1,0 +1,7 @@
+aoj_accepted,aoj_verdict,oracle_fail,oracle_pass
+0,MLE,7,0
+0,PE,2,0
+0,RE,7,8
+0,TLE,52,40
+0,WA,46,30
+1,AC,4,91

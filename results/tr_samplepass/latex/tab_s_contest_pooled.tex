@@ -1,0 +1,113 @@
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{lllr}
+\caption{\SCAP}\label{\SLAB}\\
+\toprule
+Population & Failures & Predictor & Pooled AUC (95\% CI) \\
+\midrule
+\endfirsthead
+\toprule
+Population & Failures & Predictor & Pooled AUC (95\% CI) \\
+\midrule
+\endhead
+PCK 2026 submissions & all failures & Trained predictor (E+S+H) & 0.725 (0.566, 0.832) \\
+PCK 2026 submissions & all failures & Execution + structure (E+S) & 0.552 (0.335, 0.722) \\
+PCK 2026 submissions & all failures & History (H) & 0.721 (0.593, 0.810) \\
+PCK 2026 submissions & all failures & LLM reviewer: gpt-6.2-sol & 0.971 (0.931, 0.996) \\
+PCK 2026 submissions & all failures & LLM reviewer: claude-sonnet-5-6 & 0.986 (0.960, 1.000) \\
+PCK 2026 submissions & all failures & LLM reviewer: claude-opus-5-6 & 0.993 (0.976, 1.000) \\
+PCK 2026 submissions & all failures & Mean of gpt-6.2-sol and claude-sonnet-5-6 & 0.990 (0.967, 1.000) \\
+PCK 2026 submissions & all failures & Fine-tuned, code & 0.563 (0.366, 0.710) \\
+PCK 2026 submissions & all failures & Fine-tuned, statement + code & 0.536 (0.347, 0.702) \\
+\addlinespace
+PCK 2026 submissions & Wrong Answer & Trained predictor (E+S+H) & 0.728 (0.561, 0.837) \\
+PCK 2026 submissions & Wrong Answer & Execution + structure (E+S) & 0.585 (0.370, 0.764) \\
+PCK 2026 submissions & Wrong Answer & History (H) & 0.714 (0.556, 0.804) \\
+PCK 2026 submissions & Wrong Answer & LLM reviewer: gpt-6.2-sol & 0.966 (0.924, 0.995) \\
+PCK 2026 submissions & Wrong Answer & LLM reviewer: claude-sonnet-5-6 & 0.980 (0.935, 1.000) \\
+PCK 2026 submissions & Wrong Answer & LLM reviewer: claude-opus-5-6 & 0.994 (0.980, 1.000) \\
+PCK 2026 submissions & Wrong Answer & Mean of gpt-6.2-sol and claude-sonnet-5-6 & 0.986 (0.960, 1.000) \\
+PCK 2026 submissions & Wrong Answer & Fine-tuned, code & 0.612 (0.308, 0.778) \\
+PCK 2026 submissions & Wrong Answer & Fine-tuned, statement + code & 0.623 (0.426, 0.792) \\
+\addlinespace
+PCK 2026 submissions & Time Limit Exceeded & Trained predictor (E+S+H) & 0.735 (0.550, 0.850) \\
+PCK 2026 submissions & Time Limit Exceeded & Execution + structure (E+S) & 0.534 (0.303, 0.715) \\
+PCK 2026 submissions & Time Limit Exceeded & History (H) & 0.736 (0.570, 0.837) \\
+PCK 2026 submissions & Time Limit Exceeded & LLM reviewer: gpt-6.2-sol & 0.976 (0.938, 0.999) \\
+PCK 2026 submissions & Time Limit Exceeded & LLM reviewer: claude-sonnet-5-6 & 0.991 (0.972, 1.000) \\
+PCK 2026 submissions & Time Limit Exceeded & LLM reviewer: claude-opus-5-6 & 0.993 (0.973, 1.000) \\
+PCK 2026 submissions & Time Limit Exceeded & Mean of gpt-6.2-sol and claude-sonnet-5-6 & 0.994 (0.978, 1.000) \\
+PCK 2026 submissions & Time Limit Exceeded & Fine-tuned, code & 0.543 (0.299, 0.684) \\
+PCK 2026 submissions & Time Limit Exceeded & Fine-tuned, statement + code & 0.482 (0.269, 0.672) \\
+\addlinespace
+PCK 2025 submissions & all failures & Trained predictor (E+S+H) & 0.864 (0.715, 0.936) \\
+PCK 2025 submissions & all failures & Execution + structure (E+S) & 0.612 (0.440, 0.776) \\
+PCK 2025 submissions & all failures & History (H) & 0.866 (0.702, 0.932) \\
+PCK 2025 submissions & all failures & LLM reviewer: gpt-6.2-sol & 0.973 (0.920, 0.997) \\
+PCK 2025 submissions & all failures & LLM reviewer: claude-sonnet-5-6 & 0.986 (0.951, 0.999) \\
+PCK 2025 submissions & all failures & LLM reviewer: claude-opus-5-6 & 0.994 (0.972, 1.000) \\
+PCK 2025 submissions & all failures & Mean of gpt-6.2-sol and claude-sonnet-5-6 & 0.990 (0.952, 1.000) \\
+PCK 2025 submissions & all failures & Fine-tuned, code & 0.510 (0.337, 0.741) \\
+PCK 2025 submissions & all failures & Fine-tuned, statement + code & 0.421 (0.211, 0.799) \\
+\addlinespace
+PCK 2025 submissions & Wrong Answer & Trained predictor (E+S+H) & 0.849 (0.686, 0.955) \\
+PCK 2025 submissions & Wrong Answer & Execution + structure (E+S) & 0.676 (0.478, 0.817) \\
+PCK 2025 submissions & Wrong Answer & History (H) & 0.840 (0.654, 0.961) \\
+PCK 2025 submissions & Wrong Answer & LLM reviewer: gpt-6.2-sol & 0.970 (0.911, 1.000) \\
+PCK 2025 submissions & Wrong Answer & LLM reviewer: claude-sonnet-5-6 & 0.991 (0.957, 1.000) \\
+PCK 2025 submissions & Wrong Answer & LLM reviewer: claude-opus-5-6 & 0.997 (0.986, 1.000) \\
+PCK 2025 submissions & Wrong Answer & Mean of gpt-6.2-sol and claude-sonnet-5-6 & 0.992 (0.962, 1.000) \\
+PCK 2025 submissions & Wrong Answer & Fine-tuned, code & 0.586 (0.352, 0.777) \\
+PCK 2025 submissions & Wrong Answer & Fine-tuned, statement + code & 0.622 (0.350, 0.853) \\
+\addlinespace
+PCK 2025 submissions & Time Limit Exceeded & Trained predictor (E+S+H) & 0.876 (0.715, 0.945) \\
+PCK 2025 submissions & Time Limit Exceeded & Execution + structure (E+S) & 0.570 (0.411, 0.807) \\
+PCK 2025 submissions & Time Limit Exceeded & History (H) & 0.885 (0.686, 0.943) \\
+PCK 2025 submissions & Time Limit Exceeded & LLM reviewer: gpt-6.2-sol & 0.981 (0.946, 1.000) \\
+PCK 2025 submissions & Time Limit Exceeded & LLM reviewer: claude-sonnet-5-6 & 0.989 (0.971, 1.000) \\
+PCK 2025 submissions & Time Limit Exceeded & LLM reviewer: claude-opus-5-6 & 0.996 (0.977, 1.000) \\
+PCK 2025 submissions & Time Limit Exceeded & Mean of gpt-6.2-sol and claude-sonnet-5-6 & 0.994 (0.977, 1.000) \\
+PCK 2025 submissions & Time Limit Exceeded & Fine-tuned, code & 0.459 (0.295, 0.700) \\
+PCK 2025 submissions & Time Limit Exceeded & Fine-tuned, statement + code & 0.293 (0.159, 0.890) \\
+\addlinespace
+PCK 2026 AI answers, AOJ label & all failures & Trained predictor (E+S+H) & 0.572 (0.414, 0.720) \\
+PCK 2026 AI answers, AOJ label & all failures & Execution + structure (E+S) & 0.531 (0.338, 0.707) \\
+PCK 2026 AI answers, AOJ label & all failures & History (H) & 0.562 (0.452, 0.660) \\
+PCK 2026 AI answers, AOJ label & all failures & LLM reviewer: gpt-6.2-sol & 0.961 (0.905, 0.998) \\
+PCK 2026 AI answers, AOJ label & all failures & LLM reviewer: claude-sonnet-5-6 & 0.981 (0.940, 1.000) \\
+PCK 2026 AI answers, AOJ label & all failures & LLM reviewer: claude-opus-5-6 & 0.990 (0.968, 1.000) \\
+PCK 2026 AI answers, AOJ label & all failures & Mean of gpt-6.2-sol and claude-sonnet-5-6 & 0.986 (0.952, 1.000) \\
+PCK 2026 AI answers, AOJ label & all failures & Fine-tuned, code & 0.537 (0.385, 0.656) \\
+PCK 2026 AI answers, AOJ label & all failures & Fine-tuned, statement + code & 0.555 (0.383, 0.697) \\
+\addlinespace
+PCK 2026 AI answers, AOJ label & Wrong Answer & Trained predictor (E+S+H) & 0.567 (0.388, 0.787) \\
+PCK 2026 AI answers, AOJ label & Wrong Answer & Execution + structure (E+S) & 0.589 (0.381, 0.820) \\
+PCK 2026 AI answers, AOJ label & Wrong Answer & History (H) & 0.525 (0.386, 0.718) \\
+PCK 2026 AI answers, AOJ label & Wrong Answer & LLM reviewer: gpt-6.2-sol & 0.959 (0.907, 0.995) \\
+PCK 2026 AI answers, AOJ label & Wrong Answer & LLM reviewer: claude-sonnet-5-6 & 0.982 (0.943, 1.000) \\
+PCK 2026 AI answers, AOJ label & Wrong Answer & LLM reviewer: claude-opus-5-6 & 0.993 (0.976, 1.000) \\
+PCK 2026 AI answers, AOJ label & Wrong Answer & Mean of gpt-6.2-sol and claude-sonnet-5-6 & 0.984 (0.954, 1.000) \\
+PCK 2026 AI answers, AOJ label & Wrong Answer & Fine-tuned, code & 0.613 (0.363, 0.776) \\
+PCK 2026 AI answers, AOJ label & Wrong Answer & Fine-tuned, statement + code & 0.635 (0.425, 0.795) \\
+\addlinespace
+PCK 2026 AI answers, AOJ label & Time Limit Exceeded & Trained predictor (E+S+H) & 0.596 (0.418, 0.735) \\
+PCK 2026 AI answers, AOJ label & Time Limit Exceeded & Execution + structure (E+S) & 0.467 (0.258, 0.662) \\
+PCK 2026 AI answers, AOJ label & Time Limit Exceeded & History (H) & 0.624 (0.468, 0.749) \\
+PCK 2026 AI answers, AOJ label & Time Limit Exceeded & LLM reviewer: gpt-6.2-sol & 0.965 (0.903, 1.000) \\
+PCK 2026 AI answers, AOJ label & Time Limit Exceeded & LLM reviewer: claude-sonnet-5-6 & 0.987 (0.951, 1.000) \\
+PCK 2026 AI answers, AOJ label & Time Limit Exceeded & LLM reviewer: claude-opus-5-6 & 0.988 (0.957, 1.000) \\
+PCK 2026 AI answers, AOJ label & Time Limit Exceeded & Mean of gpt-6.2-sol and claude-sonnet-5-6 & 0.990 (0.954, 1.000) \\
+PCK 2026 AI answers, AOJ label & Time Limit Exceeded & Fine-tuned, code & 0.504 (0.331, 0.628) \\
+PCK 2026 AI answers, AOJ label & Time Limit Exceeded & Fine-tuned, statement + code & 0.486 (0.282, 0.674) \\
+\addlinespace
+PCK 2026 AI answers, oracle label & all failures & Trained predictor (E+S+H) & 0.457 (0.326, 0.648) \\
+PCK 2026 AI answers, oracle label & all failures & Execution + structure (E+S) & 0.487 (0.322, 0.642) \\
+PCK 2026 AI answers, oracle label & all failures & History (H) & 0.472 (0.354, 0.638) \\
+PCK 2026 AI answers, oracle label & all failures & LLM reviewer: gpt-6.2-sol & 0.805 (0.714, 0.960) \\
+PCK 2026 AI answers, oracle label & all failures & LLM reviewer: claude-sonnet-5-6 & 0.949 (0.888, 0.992) \\
+PCK 2026 AI answers, oracle label & all failures & LLM reviewer: claude-opus-5-6 & 0.949 (0.889, 0.996) \\
+PCK 2026 AI answers, oracle label & all failures & Mean of gpt-6.2-sol and claude-sonnet-5-6 & 0.949 (0.887, 0.992) \\
+PCK 2026 AI answers, oracle label & all failures & Fine-tuned, code & 0.427 (0.279, 0.578) \\
+PCK 2026 AI answers, oracle label & all failures & Fine-tuned, statement + code & 0.517 (0.363, 0.655) \\
+\bottomrule
+\end{longtable}

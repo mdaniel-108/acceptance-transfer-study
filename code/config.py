@@ -33,3 +33,14 @@ PCK25_PACKAGE = os.environ.get("ACCEPT_PCK25_PACKAGE", os.path.join(_ROOT, "pck2
 # frozen code model (Hugging Face cache, offline)
 HF_HOME = os.environ.get("ACCEPT_HF_HOME", os.path.join(_ROOT, "hf"))
 QWEN_DIR = os.environ.get("ACCEPT_QWEN_DIR", os.path.join(HF_HOME, "hub", "models--Qwen--Qwen2.5-Coder-0.5B", "snapshots", "main"))
+
+# Software-failure-prediction study after preliminary tests (IEEE Transactions on Reliability manuscript; scripts
+# code/t65_*.py): work folder with sandbox runs, the LLM reviewer requests and answers, fine-tuned predictions and
+# contest items (not released), and the same folder as seen from inside WSL
+TR_WORK = os.environ.get("ACCEPT_TR_WORK", os.path.join(_ROOT, "tr"))
+TR_WORK_WSL = os.environ.get("ACCEPT_TR_WORK_WSL", TR_WORK)
+# hidden AOJ test data of the contest problems (problem list) and the PCK 2026 AI-answer records with the oracle
+# labels (private)
+AOJ_TESTS = os.environ.get("ACCEPT_AOJ_TESTS", os.path.join(_ROOT, "aoj_tests"))
+STUDY2 = os.environ.get("ACCEPT_STUDY2", os.path.join(_ROOT, "pck2026", "ai_answers"))
+PCK_T61 = os.environ.get("ACCEPT_PCK_T61", os.path.join(_ROOT, "pck2026", "dataset"))

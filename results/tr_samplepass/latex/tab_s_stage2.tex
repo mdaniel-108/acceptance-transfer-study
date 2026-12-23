@@ -1,0 +1,65 @@
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llrrrr}
+\caption{\SCAP}\label{\SLAB}\\
+\toprule
+Setting & Predictor or paired difference & AUC & Within-problem AUC (95\% CI) & R@20 & P@20 \\
+\midrule
+\endfirsthead
+\toprule
+Setting & Predictor or paired difference & AUC & Within-problem AUC (95\% CI) & R@20 & P@20 \\
+\midrule
+\endhead
+AOJ, unseen problems & Trained predictor (E+S+H) & 0.772 & 0.710 (0.693, 0.715) & 0.361 & 0.720 \\
+AOJ, unseen problems & Execution + structure (E+S) & 0.653 & 0.584 (0.570, 0.592) & 0.287 & 0.573 \\
+AOJ, unseen problems & History (H) & 0.757 & 0.700 (0.682, 0.705) & 0.351 & 0.701 \\
+AOJ, unseen problems & Fine-tuned, code & 0.705 & 0.637 (0.620, 0.647) & 0.310 & 0.618 \\
+AOJ, unseen problems & Fine-tuned, statement + code & 0.706 & 0.649 (0.634, 0.660) & 0.309 & 0.616 \\
+AOJ, unseen problems & Execution + structure (E+S) minus Trained predictor (E+S+H) & & $-$0.126 ($-$0.134, $-$0.111) & & \\
+AOJ, unseen problems & History (H) minus Trained predictor (E+S+H) & & $-$0.010 ($-$0.013, $-$0.007) & & \\
+AOJ, unseen problems & Fine-tuned, code minus Trained predictor (E+S+H) & & $-$0.073 ($-$0.080, $-$0.057) & & \\
+AOJ, unseen problems & Fine-tuned, statement + code minus Trained predictor (E+S+H) & & $-$0.061 ($-$0.067, $-$0.046) & & \\
+AOJ, unseen problems & Fine-tuned, statement + code minus Fine-tuned, code & & +0.012 (+0.006, +0.019) & & \\
+AOJ, unseen problems & Fine-tuned, code minus Execution + structure (E+S) & & +0.053 (+0.041, +0.064) & & \\
+AOJ, unseen problems & Fine-tuned, statement + code minus Execution + structure (E+S) & & +0.065 (+0.054, +0.076) & & \\
+\addlinespace
+AtCoder, unseen problems & Trained predictor (E+S+H) & 0.737 & 0.636 (0.622, 0.641) & 0.347 & 0.684 \\
+AtCoder, unseen problems & Execution + structure (E+S) & 0.680 & 0.571 (0.559, 0.579) & 0.309 & 0.609 \\
+AtCoder, unseen problems & History (H) & 0.691 & 0.616 (0.602, 0.620) & 0.331 & 0.652 \\
+AtCoder, unseen problems & Fine-tuned, code & 0.710 & 0.601 (0.589, 0.609) & 0.326 & 0.641 \\
+AtCoder, unseen problems & Fine-tuned, statement + code & 0.717 & 0.619 (0.608, 0.627) & 0.324 & 0.637 \\
+AtCoder, unseen problems & Execution + structure (E+S) minus Trained predictor (E+S+H) & & $-$0.065 ($-$0.072, $-$0.056) & & \\
+AtCoder, unseen problems & History (H) minus Trained predictor (E+S+H) & & $-$0.020 ($-$0.027, $-$0.014) & & \\
+AtCoder, unseen problems & Fine-tuned, code minus Trained predictor (E+S+H) & & $-$0.035 ($-$0.042, $-$0.023) & & \\
+AtCoder, unseen problems & Fine-tuned, statement + code minus Trained predictor (E+S+H) & & $-$0.017 ($-$0.025, $-$0.005) & & \\
+AtCoder, unseen problems & Fine-tuned, statement + code minus Fine-tuned, code & & +0.019 (+0.012, +0.026) & & \\
+AtCoder, unseen problems & Fine-tuned, code minus Execution + structure (E+S) & & +0.030 (+0.021, +0.038) & & \\
+AtCoder, unseen problems & Fine-tuned, statement + code minus Execution + structure (E+S) & & +0.049 (+0.039, +0.059) & & \\
+\addlinespace
+AOJ to AtCoder & Trained predictor (E+S+H) & 0.708 & 0.613 (0.599, 0.617) & 0.339 & 0.667 \\
+AOJ to AtCoder & Execution + structure (E+S) & 0.657 & 0.558 (0.548, 0.567) & 0.288 & 0.567 \\
+AOJ to AtCoder & History (H) & 0.681 & 0.602 (0.589, 0.606) & 0.327 & 0.644 \\
+AOJ to AtCoder & Fine-tuned, code & 0.627 & 0.552 (0.540, 0.559) & 0.282 & 0.556 \\
+AOJ to AtCoder & Fine-tuned, statement + code & 0.623 & 0.565 (0.554, 0.573) & 0.281 & 0.553 \\
+AOJ to AtCoder & Execution + structure (E+S) minus Trained predictor (E+S+H) & & $-$0.054 ($-$0.061, $-$0.042) & & \\
+AOJ to AtCoder & History (H) minus Trained predictor (E+S+H) & & $-$0.010 ($-$0.013, $-$0.006) & & \\
+AOJ to AtCoder & Fine-tuned, code minus Trained predictor (E+S+H) & & $-$0.060 ($-$0.067, $-$0.047) & & \\
+AOJ to AtCoder & Fine-tuned, statement + code minus Trained predictor (E+S+H) & & $-$0.048 ($-$0.055, $-$0.033) & & \\
+AOJ to AtCoder & Fine-tuned, statement + code minus Fine-tuned, code & & +0.013 (+0.007, +0.020) & & \\
+AOJ to AtCoder & Fine-tuned, code minus Execution + structure (E+S) & & $-$0.006 ($-$0.015, +0.003) & & \\
+AOJ to AtCoder & Fine-tuned, statement + code minus Execution + structure (E+S) & & +0.007 ($-$0.003, +0.016) & & \\
+\addlinespace
+AtCoder to AOJ & Trained predictor (E+S+H) & 0.742 & 0.683 (0.667, 0.687) & 0.354 & 0.705 \\
+AtCoder to AOJ & Execution + structure (E+S) & 0.635 & 0.571 (0.559, 0.581) & 0.278 & 0.554 \\
+AtCoder to AOJ & History (H) & 0.744 & 0.691 (0.674, 0.695) & 0.346 & 0.691 \\
+AtCoder to AOJ & Fine-tuned, code & 0.645 & 0.586 (0.573, 0.594) & 0.282 & 0.563 \\
+AtCoder to AOJ & Fine-tuned, statement + code & 0.629 & 0.601 (0.587, 0.609) & 0.269 & 0.535 \\
+AtCoder to AOJ & Execution + structure (E+S) minus Trained predictor (E+S+H) & & $-$0.112 ($-$0.119, $-$0.099) & & \\
+AtCoder to AOJ & History (H) minus Trained predictor (E+S+H) & & +0.007 (+0.002, +0.014) & & \\
+AtCoder to AOJ & Fine-tuned, code minus Trained predictor (E+S+H) & & $-$0.098 ($-$0.104, $-$0.084) & & \\
+AtCoder to AOJ & Fine-tuned, statement + code minus Trained predictor (E+S+H) & & $-$0.082 ($-$0.089, $-$0.066) & & \\
+AtCoder to AOJ & Fine-tuned, statement + code minus Fine-tuned, code & & +0.015 (+0.008, +0.022) & & \\
+AtCoder to AOJ & Fine-tuned, code minus Execution + structure (E+S) & & +0.014 (+0.004, +0.023) & & \\
+AtCoder to AOJ & Fine-tuned, statement + code minus Execution + structure (E+S) & & +0.030 (+0.018, +0.039) & & \\
+\bottomrule
+\end{longtable}

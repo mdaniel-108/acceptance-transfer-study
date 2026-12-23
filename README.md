@@ -25,6 +25,9 @@ crossed and temporal hold-outs, against code-free baselines, and in transfer bet
 | [`results/`](results/) | Aggregate outputs of every analysis (CSV, JSON) |
 | [`figures/`](figures/) | Figures (PDF, with PNG copies for viewing): result figures rebuilt from `results/` by `code/make_figures.py`; the two design diagrams from TikZ sources in `figures/src/` |
 | [`reproduce/`](reproduce/) | A script that recomputes the transferable-predictor results from `data/` and checks them against `results/` |
+| [`results/tr_samplepass/`](results/tr_samplepass/) | Aggregate outputs of the failure-prediction study after preliminary tests (see [below](#failure-prediction-after-preliminary-tests-pass)), with its LaTeX tables in `latex/` |
+| [`figures/tr/`](figures/tr/) | Figures of that study, rebuilt from `results/` by `code/t65_tr_figures.py` and `code/t65_tr_tables.py` |
+| [`docs/tr_protocol.md`](docs/tr_protocol.md) | Protocol of that study with every dated amendment |
 
 ## Research questions and main results
 
@@ -92,6 +95,34 @@ to six significant digits, so values can differ in the third decimal. Expected l
 The result figures are rebuilt from `results/` with `python code/make_figures.py` (pandas, Matplotlib); the two
 design diagrams with `pdflatex` on the files in `figures/src/` (TikZ, Libertine font).
 
+## Failure prediction after preliminary tests pass
+
+A second study, "Software Failure Prediction After Preliminary Tests Pass: An Empirical Study of Generalization Across
+Online Judges and AI-Assisted Programming" (manuscript for IEEE Transactions on Reliability), uses the same judges and
+contests. Its population is the programs that pass every sample test of their statement in the sandbox: 117,478 on AOJ
+and 111,411 on AtCoder, 529 on PCK 2026, 388 on PCK 2025, and 287 assistant answers from the PCK 2026 session. The
+outcome is rejection by the judge's hidden tests. Within-problem ROC-AUC with a two-way cluster bootstrap is the main
+measure. Its scripts are `code/t65_*.py`, its aggregates are in `results/tr_samplepass/` and its protocol is
+`docs/tr_protocol.md`.
+
+| Question | Result (files in `results/tr_samplepass/`) |
+|---|---|
+| RQ1: Which signals predict residual failure on the judges, on unseen problems and on an unseen judge? | Submitter history carries the trained predictors: within-problem AUC 0.61 to 0.71 on unseen problems and on an unseen judge; fine-tuned Qwen2.5-Coder models stay below them across judges. Two LLM reviewers reach 0.92 to 0.98 within problems on a 4,000-program sample (`samplepass.csv`, `stage2_*.csv`, `llmjudge_full.csv`). |
+| RQ2: Do the predictors keep their discrimination on AI-assisted code? | No trained predictor shows a detectable within-problem advantage over chance on PCK 2026, PCK 2025 or the AI answers (0.34 to 0.56), while pooled AUC reaches up to 0.86 (`contest_stage3.csv`, `review_contest_ai.csv`, `review_history_time.csv`). |
+| RQ3: Does a cheap gate in front of an LLM reviewer help? | At a 20% budget the gate catches 1.63 to 1.71 times as many failures as a random budget of the same realized size on the judges, 1.34 to 1.49 within problems; on the AI-assisted populations no advantage is detectable within problems (`review_cascade.csv`). |
+
+Pipeline, in order: `t65_samplepass.py` (sample-passing population and trained predictors), `t65_ft.py` (fine-tuned
+code models, on a GPU), `t65_llmjudge.py` (sample, LLM reviewer batches, scoring; needs the user's own OpenAI and
+Anthropic API keys and spends money), `t65_llmextra.py`, `t65_perspectives.py`, `t65_failtype.py` and `t65_probe.py`
+(further analyses on the reviewed sample), `t65_contest.py` (contest items, sandbox run in WSL, frozen transfer),
+`t65_histtime.py` (history of the AI answers at the answer's time stamp), `t65_review.py verdicts / ftcodenet /
+contest / cascade / evaluable / perproblem`, and `t65_tr_tables.py` and `t65_tr_figures.py`. The last two read only
+`results/` and rebuild every table and figure of the manuscript:
+
+```
+python code/t65_tr_tables.py
+```
+
 ## Pipeline
 
 The full pipeline needs the CodeNet archive and the private contest records; input locations are set in
@@ -132,11 +163,15 @@ cache.
 
 - Source code written by contest participants, prompts, assistant answers, editor events and timestamps.
 - Judge submission IDs, account IDs, contest problem statements and their test cases (contest copyright).
+- The requests sent to the LLM reviewers and their answers, the fine-tuned model weights and their predictions, and
+  the oracle inputs built for the PCK 2026 problems.
 - The extracted CodeNet source code and the intermediate work files (feature caches, predictions, sandbox outputs);
   CodeNet itself is available from https://github.com/IBM/Project_CodeNet.
 
 ## Changes
 
+- 23 December 2026: added the scripts, aggregates, figures and protocol of the failure-prediction study after
+  preliminary tests pass (`code/t65_*.py`, `results/tr_samplepass/`, `figures/tr/`, `docs/tr_protocol.md`).
 - 18 December 2026: under the earlier 4 GB address-space limit the Java virtual machine could not start its
   256 MB-stack thread, so no Java program ran in the sandbox and every Java submission counted as crashed. The limit
   for Java is now 8 GB (heap still 512 MB); all execution features, the tables in `data/`, every execution-based

@@ -1,0 +1,5 @@
+judge,site,programs,input_tokens,output_tokens,usd,usd_per_program,usd_per_caught_failure,caught_failures
+gpt-6.2-sol,aoj,2000,2992693,412870,5.06,0.00253,0.0055,912
+gpt-6.2-sol,atcoder,2000,2446882,494243,4.92,0.00246,0.0052,954
+claude-sonnet-5-6,aoj,2000,4527667,1760809,13.33,0.00667,0.017,782
+claude-sonnet-5-6,atcoder,2000,3930979,1886996,13.37,0.00668,0.0151,884

@@ -1,0 +1,15 @@
+site,measure,value,lo,hi
+aoj,spearman gpt vs claude,0.8672,,
+aoj,agreement at 0.5,0.846,,
+aoj,cohen kappa at 0.5,0.6975,,
+aoj,disagreements,308.0,,
+aoj,gpt right when they disagree,0.474,,
+aoj,within-problem AUC difference ens - claude,0.0063,-0.0026,0.018
+aoj,within-problem AUC difference ens - gpt,0.0368,0.0194,0.0566
+atcoder,spearman gpt vs claude,0.8794,,
+atcoder,agreement at 0.5,0.9325,,
+atcoder,cohen kappa at 0.5,0.8654,,
+atcoder,disagreements,135.0,,
+atcoder,gpt right when they disagree,0.5556,,
+atcoder,within-problem AUC difference ens - claude,0.0063,-0.0002,0.015
+atcoder,within-problem AUC difference ens - gpt,0.029,0.0161,0.0448

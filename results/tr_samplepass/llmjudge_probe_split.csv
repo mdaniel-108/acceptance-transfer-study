@@ -1,0 +1,9 @@
+judge_model,site,recognised,problems,within_problem_auc,lo,hi
+gpt-6.2-sol,aoj,True,25,0.9038,0.8397,0.9533
+gpt-6.2-sol,aoj,False,75,0.9201,0.8882,0.9466
+gpt-6.2-sol,atcoder,True,69,0.9564,0.9329,0.9749
+gpt-6.2-sol,atcoder,False,31,0.9547,0.9182,0.9793
+claude-sonnet-5-6,aoj,True,37,0.9393,0.8964,0.9704
+claude-sonnet-5-6,aoj,False,63,0.9508,0.9216,0.9756
+claude-sonnet-5-6,atcoder,True,66,0.9816,0.965,0.9934
+claude-sonnet-5-6,atcoder,False,34,0.9725,0.9405,0.9935

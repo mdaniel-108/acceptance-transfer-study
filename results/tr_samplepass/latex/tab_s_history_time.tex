@@ -1,0 +1,33 @@
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llllrr}
+\caption{\SCAP}\label{\SLAB}\\
+\toprule
+AI answers & Label & Predictor & History taken at & Pooled AUC (95\% CI) & Within-problem AUC (95\% CI) \\
+\midrule
+\endfirsthead
+\toprule
+AI answers & Label & Predictor & History taken at & Pooled AUC (95\% CI) & Within-problem AUC (95\% CI) \\
+\midrule
+\endhead
+287 & AOJ & Trained predictor (E+S+H) & next submission (sensitivity) & 0.569 (0.403, 0.718) & 0.391 (0.246, 0.563) \\
+287 & AOJ & Trained predictor (E+S+H) & answer time (primary) & 0.565 (0.397, 0.716) & 0.383 (0.238, 0.558) \\
+287 & AOJ & History only & next submission (sensitivity) & 0.573 (0.440, 0.680) & 0.399 (0.256, 0.529) \\
+287 & AOJ & History only & answer time (primary) & 0.567 (0.435, 0.669) & 0.393 (0.254, 0.504) \\
+\addlinespace
+287 & oracle & Trained predictor (E+S+H) & next submission (sensitivity) & 0.427 (0.299, 0.658) & 0.439 (0.253, 0.637) \\
+287 & oracle & Trained predictor (E+S+H) & answer time (primary) & 0.428 (0.301, 0.654) & 0.431 (0.246, 0.626) \\
+287 & oracle & History only & next submission (sensitivity) & 0.483 (0.343, 0.667) & 0.462 (0.284, 0.607) \\
+287 & oracle & History only & answer time (primary) & 0.478 (0.340, 0.649) & 0.438 (0.261, 0.573) \\
+\addlinespace
+341 & AOJ & Trained predictor (E+S+H) & next submission (sensitivity) & 0.572 (0.411, 0.720) & 0.401 (0.253, 0.555) \\
+341 & AOJ & Trained predictor (E+S+H) & answer time (primary) & 0.569 (0.408, 0.718) & 0.395 (0.246, 0.545) \\
+341 & AOJ & History only & next submission (sensitivity) & 0.562 (0.447, 0.662) & 0.415 (0.278, 0.523) \\
+341 & AOJ & History only & answer time (primary) & 0.558 (0.444, 0.653) & 0.416 (0.279, 0.513) \\
+\addlinespace
+341 & oracle & Trained predictor (E+S+H) & next submission (sensitivity) & 0.457 (0.324, 0.666) & 0.436 (0.272, 0.592) \\
+341 & oracle & Trained predictor (E+S+H) & answer time (primary) & 0.458 (0.324, 0.665) & 0.430 (0.266, 0.585) \\
+341 & oracle & History only & next submission (sensitivity) & 0.472 (0.354, 0.637) & 0.463 (0.304, 0.585) \\
+341 & oracle & History only & answer time (primary) & 0.471 (0.354, 0.625) & 0.445 (0.282, 0.559) \\
+\bottomrule
+\end{longtable}

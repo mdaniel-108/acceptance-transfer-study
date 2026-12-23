@@ -1,0 +1,190 @@
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llrrlrrrr}
+\caption{\SCAP}\label{\SLAB}\\
+\toprule
+Population & Budget & \% & Sent & Route & Recall (95\% CI) & Precision & \makecell{Random\\recall} & \makecell{Times random\\(95\% CI)} \\
+\midrule
+\endfirsthead
+\toprule
+Population & Budget & \% & Sent & Route & Recall (95\% CI) & Precision & \makecell{Random\\recall} & \makecell{Times random\\(95\% CI)} \\
+\midrule
+\endhead
+CodeNet aoj & global & 10 & 0.098 & gpt-6.2-sol & 0.166 (0.109, 0.229) & 0.922 & 0.091 & 1.82 (1.46, 2.15) \\
+CodeNet aoj & global & 10 & 0.098 & claude-sonnet-5-6 & 0.141 (0.087, 0.207) & 0.974 & 0.080 & 1.76 (1.35, 2.18) \\
+CodeNet aoj & global & 10 & 0.098 & predictor alone & 0.175 (0.117, 0.237) & 0.760 & -- & -- \\
+CodeNet aoj & within problem & 10 & 0.093 & gpt-6.2-sol & 0.138 (0.105, 0.175) & 0.906 & 0.094 & 1.47 (1.16, 1.67) \\
+CodeNet aoj & within problem & 10 & 0.093 & claude-sonnet-5-6 & 0.115 (0.083, 0.151) & 0.968 & 0.083 & 1.40 (1.08, 1.66) \\
+CodeNet aoj & within problem & 10 & 0.093 & predictor alone & 0.145 (0.113, 0.183) & 0.658 & -- & -- \\
+CodeNet aoj & global & 20 & 0.194 & gpt-6.2-sol & 0.313 (0.240, 0.384) & 0.900 & 0.182 & 1.71 (1.47, 1.99) \\
+CodeNet aoj & global & 20 & 0.194 & claude-sonnet-5-6 & 0.271 (0.202, 0.349) & 0.974 & 0.160 & 1.70 (1.44, 2.00) \\
+CodeNet aoj & global & 20 & 0.194 & predictor alone & 0.328 (0.255, 0.401) & 0.714 & -- & -- \\
+CodeNet aoj & within problem & 20 & 0.183 & gpt-6.2-sol & 0.275 (0.225, 0.328) & 0.917 & 0.185 & 1.49 (1.26, 1.65) \\
+CodeNet aoj & within problem & 20 & 0.183 & claude-sonnet-5-6 & 0.238 (0.189, 0.294) & 0.978 & 0.163 & 1.46 (1.21, 1.64) \\
+CodeNet aoj & within problem & 20 & 0.183 & predictor alone & 0.290 (0.237, 0.342) & 0.668 & -- & -- \\
+CodeNet aoj & global & 30 & 0.285 & gpt-6.2-sol & 0.436 (0.356, 0.511) & 0.895 & 0.267 & 1.63 (1.44, 1.86) \\
+CodeNet aoj & global & 30 & 0.285 & claude-sonnet-5-6 & 0.379 (0.303, 0.455) & 0.967 & 0.234 & 1.62 (1.41, 1.85) \\
+CodeNet aoj & global & 30 & 0.285 & predictor alone & 0.457 (0.380, 0.531) & 0.678 & -- & -- \\
+CodeNet aoj & within problem & 30 & 0.281 & gpt-6.2-sol & 0.394 (0.337, 0.457) & 0.899 & 0.279 & 1.41 (1.24, 1.53) \\
+CodeNet aoj & within problem & 30 & 0.281 & claude-sonnet-5-6 & 0.346 (0.289, 0.409) & 0.971 & 0.246 & 1.41 (1.21, 1.53) \\
+CodeNet aoj & within problem & 30 & 0.281 & predictor alone & 0.415 (0.358, 0.477) & 0.625 & -- & -- \\
+CodeNet aoj & global & 50 & 0.478 & gpt-6.2-sol & 0.649 (0.582, 0.715) & 0.877 & 0.449 & 1.45 (1.31, 1.61) \\
+CodeNet aoj & global & 50 & 0.478 & claude-sonnet-5-6 & 0.571 (0.500, 0.643) & 0.968 & 0.393 & 1.45 (1.32, 1.61) \\
+CodeNet aoj & global & 50 & 0.478 & predictor alone & 0.684 (0.617, 0.750) & 0.606 & -- & -- \\
+CodeNet aoj & within problem & 50 & 0.472 & gpt-6.2-sol & 0.604 (0.540, 0.666) & 0.881 & 0.463 & 1.30 (1.18, 1.39) \\
+CodeNet aoj & within problem & 50 & 0.472 & claude-sonnet-5-6 & 0.534 (0.467, 0.603) & 0.968 & 0.406 & 1.31 (1.18, 1.40) \\
+CodeNet aoj & within problem & 50 & 0.472 & predictor alone & 0.640 (0.574, 0.703) & 0.573 & -- & -- \\
+CodeNet atcoder & global & 10 & 0.102 & gpt-6.2-sol & 0.179 (0.128, 0.234) & 0.964 & 0.099 & 1.81 (1.55, 2.11) \\
+CodeNet atcoder & global & 10 & 0.102 & claude-sonnet-5-6 & 0.161 (0.116, 0.213) & 0.979 & 0.092 & 1.76 (1.47, 2.09) \\
+CodeNet atcoder & global & 10 & 0.102 & predictor alone & 0.180 (0.129, 0.235) & 0.794 & -- & -- \\
+CodeNet atcoder & within problem & 10 & 0.092 & gpt-6.2-sol & 0.147 (0.112, 0.186) & 0.987 & 0.100 & 1.47 (1.23, 1.67) \\
+CodeNet atcoder & within problem & 10 & 0.092 & claude-sonnet-5-6 & 0.132 (0.098, 0.172) & 1.000 & 0.092 & 1.43 (1.18, 1.65) \\
+CodeNet atcoder & within problem & 10 & 0.092 & predictor alone & 0.150 (0.116, 0.190) & 0.734 & -- & -- \\
+CodeNet atcoder & global & 20 & 0.198 & gpt-6.2-sol & 0.322 (0.259, 0.387) & 0.965 & 0.192 & 1.68 (1.48, 1.93) \\
+CodeNet atcoder & global & 20 & 0.198 & claude-sonnet-5-6 & 0.289 (0.229, 0.352) & 0.982 & 0.178 & 1.63 (1.41, 1.89) \\
+CodeNet atcoder & global & 20 & 0.198 & predictor alone & 0.325 (0.262, 0.391) & 0.737 & -- & -- \\
+CodeNet atcoder & within problem & 20 & 0.184 & gpt-6.2-sol & 0.268 (0.223, 0.319) & 0.960 & 0.195 & 1.37 (1.21, 1.49) \\
+CodeNet atcoder & within problem & 20 & 0.184 & claude-sonnet-5-6 & 0.241 (0.199, 0.292) & 0.990 & 0.180 & 1.34 (1.17, 1.49) \\
+CodeNet atcoder & within problem & 20 & 0.184 & predictor alone & 0.277 (0.232, 0.326) & 0.674 & -- & -- \\
+CodeNet atcoder & global & 30 & 0.288 & gpt-6.2-sol & 0.422 (0.353, 0.490) & 0.954 & 0.279 & 1.51 (1.34, 1.72) \\
+CodeNet atcoder & global & 30 & 0.288 & claude-sonnet-5-6 & 0.383 (0.318, 0.448) & 0.981 & 0.259 & 1.48 (1.31, 1.68) \\
+CodeNet atcoder & global & 30 & 0.288 & predictor alone & 0.435 (0.363, 0.502) & 0.678 & -- & -- \\
+CodeNet atcoder & within problem & 30 & 0.280 & gpt-6.2-sol & 0.377 (0.325, 0.429) & 0.959 & 0.289 & 1.30 (1.17, 1.39) \\
+CodeNet atcoder & within problem & 30 & 0.280 & claude-sonnet-5-6 & 0.344 (0.296, 0.397) & 0.985 & 0.268 & 1.29 (1.15, 1.40) \\
+CodeNet atcoder & within problem & 30 & 0.280 & predictor alone & 0.391 (0.339, 0.444) & 0.628 & -- & -- \\
+CodeNet atcoder & global & 50 & 0.480 & gpt-6.2-sol & 0.635 (0.568, 0.698) & 0.947 & 0.465 & 1.37 (1.25, 1.50) \\
+CodeNet atcoder & global & 50 & 0.480 & claude-sonnet-5-6 & 0.579 (0.508, 0.645) & 0.979 & 0.431 & 1.34 (1.22, 1.48) \\
+CodeNet atcoder & global & 50 & 0.480 & predictor alone & 0.653 (0.586, 0.714) & 0.611 & -- & -- \\
+CodeNet atcoder & within problem & 50 & 0.480 & gpt-6.2-sol & 0.567 (0.509, 0.621) & 0.949 & 0.481 & 1.18 (1.08, 1.25) \\
+CodeNet atcoder & within problem & 50 & 0.480 & claude-sonnet-5-6 & 0.519 (0.463, 0.576) & 0.980 & 0.445 & 1.17 (1.07, 1.24) \\
+CodeNet atcoder & within problem & 50 & 0.480 & predictor alone & 0.586 (0.529, 0.639) & 0.549 & -- & -- \\
+PCK 2026 submissions & global & 10 & 0.100 & gpt-6.2-sol & 0.141 (0.007, 0.266) & 0.935 & 0.099 & 1.43 (0.74, 2.21) \\
+PCK 2026 submissions & global & 10 & 0.100 & claude-sonnet-5-6 & 0.125 (0.000, 0.244) & 1.000 & 0.093 & 1.35 (0.00, 2.07) \\
+PCK 2026 submissions & global & 10 & 0.100 & claude-opus-5-6 & 0.135 (0.007, 0.256) & 1.000 & 0.097 & 1.40 (0.74, 2.21) \\
+PCK 2026 submissions & global & 10 & 0.100 & predictor alone & 0.141 (0.007, 0.266) & 0.811 & -- & -- \\
+PCK 2026 submissions & within problem & 10 & 0.102 & gpt-6.2-sol & 0.092 (0.041, 0.161) & 0.875 & 0.100 & 0.93 (0.57, 1.45) \\
+PCK 2026 submissions & within problem & 10 & 0.102 & claude-sonnet-5-6 & 0.082 (0.028, 0.149) & 0.962 & 0.093 & 0.88 (0.36, 1.39) \\
+PCK 2026 submissions & within problem & 10 & 0.102 & claude-opus-5-6 & 0.089 (0.037, 0.161) & 0.964 & 0.097 & 0.91 (0.53, 1.45) \\
+PCK 2026 submissions & within problem & 10 & 0.102 & predictor alone & 0.092 (0.041, 0.161) & 0.518 & -- & -- \\
+PCK 2026 submissions & global & 20 & 0.200 & gpt-6.2-sol & 0.257 (0.062, 0.405) & 0.907 & 0.198 & 1.30 (0.87, 2.01) \\
+PCK 2026 submissions & global & 20 & 0.200 & claude-sonnet-5-6 & 0.234 (0.049, 0.372) & 0.973 & 0.185 & 1.26 (0.84, 1.92) \\
+PCK 2026 submissions & global & 20 & 0.200 & claude-opus-5-6 & 0.247 (0.062, 0.391) & 0.974 & 0.193 & 1.28 (0.86, 2.00) \\
+PCK 2026 submissions & global & 20 & 0.200 & predictor alone & 0.260 (0.062, 0.409) & 0.745 & -- & -- \\
+PCK 2026 submissions & within problem & 20 & 0.204 & gpt-6.2-sol & 0.204 (0.121, 0.314) & 0.899 & 0.198 & 1.03 (0.77, 1.46) \\
+PCK 2026 submissions & within problem & 20 & 0.204 & claude-sonnet-5-6 & 0.194 (0.109, 0.302) & 0.952 & 0.186 & 1.04 (0.72, 1.46) \\
+PCK 2026 submissions & within problem & 20 & 0.204 & claude-opus-5-6 & 0.201 (0.118, 0.313) & 0.953 & 0.194 & 1.04 (0.77, 1.48) \\
+PCK 2026 submissions & within problem & 20 & 0.204 & predictor alone & 0.204 (0.121, 0.314) & 0.574 & -- & -- \\
+PCK 2026 submissions & global & 30 & 0.301 & gpt-6.2-sol & 0.398 (0.135, 0.566) & 0.938 & 0.297 & 1.34 (1.03, 2.01) \\
+PCK 2026 submissions & global & 30 & 0.301 & claude-sonnet-5-6 & 0.352 (0.125, 0.498) & 0.982 & 0.278 & 1.27 (0.97, 1.93) \\
+PCK 2026 submissions & global & 30 & 0.301 & claude-opus-5-6 & 0.378 (0.135, 0.533) & 0.983 & 0.290 & 1.31 (1.01, 1.99) \\
+PCK 2026 submissions & global & 30 & 0.301 & predictor alone & 0.401 (0.135, 0.574) & 0.767 & -- & -- \\
+PCK 2026 submissions & within problem & 30 & 0.301 & gpt-6.2-sol & 0.309 (0.193, 0.444) & 0.931 & 0.295 & 1.05 (0.85, 1.37) \\
+PCK 2026 submissions & within problem & 30 & 0.301 & claude-sonnet-5-6 & 0.293 (0.181, 0.429) & 0.967 & 0.277 & 1.06 (0.85, 1.39) \\
+PCK 2026 submissions & within problem & 30 & 0.301 & claude-opus-5-6 & 0.303 (0.185, 0.443) & 0.968 & 0.288 & 1.05 (0.84, 1.37) \\
+PCK 2026 submissions & within problem & 30 & 0.301 & predictor alone & 0.309 (0.193, 0.444) & 0.591 & -- & -- \\
+PCK 2026 submissions & global & 50 & 0.499 & gpt-6.2-sol & 0.618 (0.380, 0.752) & 0.940 & 0.492 & 1.26 (1.04, 1.75) \\
+PCK 2026 submissions & global & 50 & 0.499 & claude-sonnet-5-6 & 0.562 (0.359, 0.704) & 0.988 & 0.461 & 1.22 (1.01, 1.71) \\
+PCK 2026 submissions & global & 50 & 0.499 & claude-opus-5-6 & 0.602 (0.382, 0.746) & 0.989 & 0.481 & 1.25 (1.03, 1.75) \\
+PCK 2026 submissions & global & 50 & 0.499 & predictor alone & 0.632 (0.389, 0.770) & 0.727 & -- & -- \\
+PCK 2026 submissions & within problem & 50 & 0.499 & gpt-6.2-sol & 0.507 (0.374, 0.656) & 0.922 & 0.492 & 1.03 (0.92, 1.24) \\
+PCK 2026 submissions & within problem & 50 & 0.499 & claude-sonnet-5-6 & 0.480 (0.344, 0.646) & 0.980 & 0.461 & 1.04 (0.90, 1.23) \\
+PCK 2026 submissions & within problem & 50 & 0.499 & claude-opus-5-6 & 0.497 (0.356, 0.656) & 0.981 & 0.481 & 1.03 (0.91, 1.23) \\
+PCK 2026 submissions & within problem & 50 & 0.499 & predictor alone & 0.510 (0.379, 0.656) & 0.587 & -- & -- \\
+PCK 2025 submissions & global & 10 & 0.101 & gpt-6.2-sol & 0.157 (0.000, 0.270) & 1.000 & 0.100 & 1.57 (0.14, 2.91) \\
+PCK 2025 submissions & global & 10 & 0.101 & claude-sonnet-5-6 & 0.152 (0.000, 0.257) & 1.000 & 0.093 & 1.64 (0.15, 3.53) \\
+PCK 2025 submissions & global & 10 & 0.101 & claude-opus-5-6 & 0.157 (0.000, 0.270) & 1.000 & 0.098 & 1.60 (0.15, 3.04) \\
+PCK 2025 submissions & global & 10 & 0.101 & predictor alone & 0.157 (0.000, 0.270) & 0.923 & -- & -- \\
+PCK 2025 submissions & within problem & 10 & 0.106 & gpt-6.2-sol & 0.096 (0.034, 0.165) & 1.000 & 0.097 & 0.98 (0.51, 1.59) \\
+PCK 2025 submissions & within problem & 10 & 0.106 & claude-sonnet-5-6 & 0.091 (0.025, 0.159) & 1.000 & 0.090 & 1.02 (0.51, 1.79) \\
+PCK 2025 submissions & within problem & 10 & 0.106 & claude-opus-5-6 & 0.096 (0.034, 0.165) & 1.000 & 0.095 & 1.00 (0.56, 1.59) \\
+PCK 2025 submissions & within problem & 10 & 0.106 & predictor alone & 0.096 (0.034, 0.165) & 0.537 & -- & -- \\
+PCK 2025 submissions & global & 20 & 0.201 & gpt-6.2-sol & 0.304 (0.000, 0.459) & 1.000 & 0.199 & 1.53 (0.00, 2.65) \\
+PCK 2025 submissions & global & 20 & 0.201 & claude-sonnet-5-6 & 0.296 (0.000, 0.446) & 1.000 & 0.185 & 1.60 (0.00, 2.99) \\
+PCK 2025 submissions & global & 20 & 0.201 & claude-opus-5-6 & 0.300 (0.000, 0.459) & 1.000 & 0.196 & 1.53 (0.00, 2.67) \\
+PCK 2025 submissions & global & 20 & 0.201 & predictor alone & 0.304 (0.000, 0.459) & 0.897 & -- & -- \\
+PCK 2025 submissions & within problem & 20 & 0.196 & gpt-6.2-sol & 0.196 (0.085, 0.288) & 0.978 & 0.198 & 0.99 (0.67, 1.32) \\
+PCK 2025 submissions & within problem & 20 & 0.196 & claude-sonnet-5-6 & 0.187 (0.061, 0.278) & 1.000 & 0.185 & 1.01 (0.69, 1.39) \\
+PCK 2025 submissions & within problem & 20 & 0.196 & claude-opus-5-6 & 0.196 (0.085, 0.288) & 1.000 & 0.195 & 1.01 (0.73, 1.34) \\
+PCK 2025 submissions & within problem & 20 & 0.196 & predictor alone & 0.196 (0.085, 0.288) & 0.592 & -- & -- \\
+PCK 2025 submissions & global & 30 & 0.299 & gpt-6.2-sol & 0.457 (0.015, 0.600) & 1.000 & 0.296 & 1.54 (0.81, 2.82) \\
+PCK 2025 submissions & global & 30 & 0.299 & claude-sonnet-5-6 & 0.435 (0.015, 0.590) & 1.000 & 0.276 & 1.58 (0.99, 3.16) \\
+PCK 2025 submissions & global & 30 & 0.299 & claude-opus-5-6 & 0.448 (0.015, 0.600) & 1.000 & 0.291 & 1.54 (0.69, 2.82) \\
+PCK 2025 submissions & global & 30 & 0.299 & predictor alone & 0.457 (0.015, 0.600) & 0.905 & -- & -- \\
+PCK 2025 submissions & within problem & 30 & 0.299 & gpt-6.2-sol & 0.304 (0.152, 0.426) & 0.986 & 0.299 & 1.02 (0.84, 1.31) \\
+PCK 2025 submissions & within problem & 30 & 0.299 & claude-sonnet-5-6 & 0.274 (0.099, 0.395) & 1.000 & 0.279 & 0.98 (0.66, 1.34) \\
+PCK 2025 submissions & within problem & 30 & 0.299 & claude-opus-5-6 & 0.296 (0.144, 0.424) & 1.000 & 0.294 & 1.01 (0.80, 1.35) \\
+PCK 2025 submissions & within problem & 30 & 0.299 & predictor alone & 0.309 (0.167, 0.440) & 0.612 & -- & -- \\
+PCK 2025 submissions & global & 50 & 0.500 & gpt-6.2-sol & 0.744 (0.333, 0.847) & 0.988 & 0.496 & 1.50 (1.16, 3.16) \\
+PCK 2025 submissions & global & 50 & 0.500 & claude-sonnet-5-6 & 0.696 (0.114, 0.826) & 0.988 & 0.461 & 1.51 (1.11, 3.06) \\
+PCK 2025 submissions & global & 50 & 0.500 & claude-opus-5-6 & 0.730 (0.333, 0.846) & 0.988 & 0.487 & 1.50 (1.16, 3.16) \\
+PCK 2025 submissions & global & 50 & 0.500 & predictor alone & 0.744 (0.333, 0.847) & 0.881 & -- & -- \\
+PCK 2025 submissions & within problem & 50 & 0.500 & gpt-6.2-sol & 0.504 (0.308, 0.649) & 0.975 & 0.490 & 1.03 (0.93, 1.28) \\
+PCK 2025 submissions & within problem & 50 & 0.500 & claude-sonnet-5-6 & 0.457 (0.214, 0.591) & 0.991 & 0.455 & 1.00 (0.86, 1.18) \\
+PCK 2025 submissions & within problem & 50 & 0.500 & claude-opus-5-6 & 0.491 (0.305, 0.636) & 0.991 & 0.482 & 1.02 (0.91, 1.24) \\
+PCK 2025 submissions & within problem & 50 & 0.500 & predictor alone & 0.513 (0.327, 0.682) & 0.608 & -- & -- \\
+AI answers (287), AOJ label & global & 10 & 0.101 & gpt-6.2-sol & 0.104 (0.000, 0.208) & 0.909 & 0.100 & 1.04 (0.44, 1.78) \\
+AI answers (287), AOJ label & global & 10 & 0.101 & claude-sonnet-5-6 & 0.078 (0.000, 0.157) & 1.000 & 0.092 & 0.85 (0.00, 1.69) \\
+AI answers (287), AOJ label & global & 10 & 0.101 & claude-opus-5-6 & 0.088 (0.000, 0.170) & 1.000 & 0.097 & 0.91 (0.44, 1.75) \\
+AI answers (287), AOJ label & global & 10 & 0.101 & predictor alone & 0.104 (0.000, 0.208) & 0.690 & -- & -- \\
+AI answers (287), AOJ label & within problem & 10 & 0.104 & gpt-6.2-sol & 0.073 (0.017, 0.142) & 0.933 & 0.098 & 0.74 (0.21, 1.32) \\
+AI answers (287), AOJ label & within problem & 10 & 0.104 & claude-sonnet-5-6 & 0.057 (0.007, 0.131) & 1.000 & 0.091 & 0.63 (0.08, 1.31) \\
+AI answers (287), AOJ label & within problem & 10 & 0.104 & claude-opus-5-6 & 0.062 (0.012, 0.140) & 1.000 & 0.095 & 0.66 (0.15, 1.29) \\
+AI answers (287), AOJ label & within problem & 10 & 0.104 & predictor alone & 0.073 (0.017, 0.142) & 0.467 & -- & -- \\
+AI answers (287), AOJ label & global & 20 & 0.199 & gpt-6.2-sol & 0.208 (0.026, 0.389) & 0.930 & 0.197 & 1.06 (0.52, 1.53) \\
+AI answers (287), AOJ label & global & 20 & 0.199 & claude-sonnet-5-6 & 0.172 (0.020, 0.314) & 0.971 & 0.181 & 0.95 (0.40, 1.47) \\
+AI answers (287), AOJ label & global & 20 & 0.199 & claude-opus-5-6 & 0.193 (0.026, 0.357) & 0.974 & 0.190 & 1.01 (0.51, 1.53) \\
+AI answers (287), AOJ label & global & 20 & 0.199 & predictor alone & 0.208 (0.026, 0.389) & 0.702 & -- & -- \\
+AI answers (287), AOJ label & within problem & 20 & 0.202 & gpt-6.2-sol & 0.167 (0.080, 0.255) & 0.941 & 0.200 & 0.83 (0.53, 1.20) \\
+AI answers (287), AOJ label & within problem & 20 & 0.202 & claude-sonnet-5-6 & 0.146 (0.069, 0.241) & 1.000 & 0.185 & 0.79 (0.44, 1.21) \\
+AI answers (287), AOJ label & within problem & 20 & 0.202 & claude-opus-5-6 & 0.156 (0.078, 0.250) & 1.000 & 0.194 & 0.80 (0.53, 1.19) \\
+AI answers (287), AOJ label & within problem & 20 & 0.202 & predictor alone & 0.167 (0.080, 0.255) & 0.552 & -- & -- \\
+AI answers (287), AOJ label & global & 30 & 0.300 & gpt-6.2-sol & 0.292 (0.088, 0.474) & 0.889 & 0.296 & 0.98 (0.69, 1.31) \\
+AI answers (287), AOJ label & global & 30 & 0.300 & claude-sonnet-5-6 & 0.250 (0.084, 0.392) & 0.960 & 0.273 & 0.92 (0.67, 1.24) \\
+AI answers (287), AOJ label & global & 30 & 0.300 & claude-opus-5-6 & 0.271 (0.088, 0.437) & 0.963 & 0.287 & 0.94 (0.69, 1.29) \\
+AI answers (287), AOJ label & global & 30 & 0.300 & predictor alone & 0.292 (0.088, 0.474) & 0.651 & -- & -- \\
+AI answers (287), AOJ label & within problem & 30 & 0.300 & gpt-6.2-sol & 0.266 (0.145, 0.400) & 0.944 & 0.297 & 0.90 (0.65, 1.23) \\
+AI answers (287), AOJ label & within problem & 30 & 0.300 & claude-sonnet-5-6 & 0.234 (0.123, 0.381) & 0.978 & 0.273 & 0.86 (0.58, 1.23) \\
+AI answers (287), AOJ label & within problem & 30 & 0.300 & claude-opus-5-6 & 0.250 (0.140, 0.396) & 0.980 & 0.287 & 0.87 (0.63, 1.22) \\
+AI answers (287), AOJ label & within problem & 30 & 0.300 & predictor alone & 0.266 (0.145, 0.400) & 0.593 & -- & -- \\
+AI answers (287), AOJ label & global & 50 & 0.502 & gpt-6.2-sol & 0.521 (0.265, 0.691) & 0.926 & 0.496 & 1.05 (0.84, 1.29) \\
+AI answers (287), AOJ label & global & 50 & 0.502 & claude-sonnet-5-6 & 0.453 (0.255, 0.585) & 0.978 & 0.457 & 0.99 (0.81, 1.25) \\
+AI answers (287), AOJ label & global & 50 & 0.502 & claude-opus-5-6 & 0.484 (0.265, 0.629) & 0.979 & 0.481 & 1.01 (0.82, 1.28) \\
+AI answers (287), AOJ label & global & 50 & 0.502 & predictor alone & 0.521 (0.265, 0.691) & 0.694 & -- & -- \\
+AI answers (287), AOJ label & within problem & 50 & 0.502 & gpt-6.2-sol & 0.490 (0.328, 0.634) & 0.931 & 0.495 & 0.99 (0.84, 1.15) \\
+AI answers (287), AOJ label & within problem & 50 & 0.502 & claude-sonnet-5-6 & 0.453 (0.300, 0.618) & 0.978 & 0.457 & 0.99 (0.83, 1.18) \\
+AI answers (287), AOJ label & within problem & 50 & 0.502 & claude-opus-5-6 & 0.474 (0.306, 0.628) & 0.979 & 0.480 & 0.99 (0.83, 1.16) \\
+AI answers (287), AOJ label & within problem & 50 & 0.502 & predictor alone & 0.490 (0.328, 0.634) & 0.653 & -- & -- \\
+AI answers (341), AOJ label & global & 10 & 0.100 & gpt-6.2-sol & 0.104 (0.013, 0.190) & 0.926 & 0.099 & 1.05 (0.61, 1.62) \\
+AI answers (341), AOJ label & global & 10 & 0.100 & claude-sonnet-5-6 & 0.087 (0.003, 0.152) & 1.000 & 0.092 & 0.95 (0.25, 1.59) \\
+AI answers (341), AOJ label & global & 10 & 0.100 & claude-opus-5-6 & 0.096 (0.013, 0.164) & 1.000 & 0.096 & 0.99 (0.59, 1.62) \\
+AI answers (341), AOJ label & global & 10 & 0.100 & predictor alone & 0.104 (0.013, 0.190) & 0.735 & -- & -- \\
+AI answers (341), AOJ label & within problem & 10 & 0.103 & gpt-6.2-sol & 0.079 (0.025, 0.136) & 0.950 & 0.097 & 0.81 (0.34, 1.22) \\
+AI answers (341), AOJ label & within problem & 10 & 0.103 & claude-sonnet-5-6 & 0.067 (0.017, 0.126) & 1.000 & 0.090 & 0.74 (0.20, 1.19) \\
+AI answers (341), AOJ label & within problem & 10 & 0.103 & claude-opus-5-6 & 0.071 (0.021, 0.134) & 1.000 & 0.095 & 0.75 (0.25, 1.21) \\
+AI answers (341), AOJ label & within problem & 10 & 0.103 & predictor alone & 0.079 (0.025, 0.136) & 0.543 & -- & -- \\
+AI answers (341), AOJ label & global & 20 & 0.199 & gpt-6.2-sol & 0.217 (0.038, 0.364) & 0.946 & 0.198 & 1.10 (0.70, 1.43) \\
+AI answers (341), AOJ label & global & 20 & 0.199 & claude-sonnet-5-6 & 0.188 (0.032, 0.308) & 0.978 & 0.184 & 1.02 (0.53, 1.41) \\
+AI answers (341), AOJ label & global & 20 & 0.199 & claude-opus-5-6 & 0.204 (0.038, 0.336) & 0.980 & 0.193 & 1.06 (0.66, 1.41) \\
+AI answers (341), AOJ label & global & 20 & 0.199 & predictor alone & 0.217 (0.038, 0.364) & 0.765 & -- & -- \\
+AI answers (341), AOJ label & within problem & 20 & 0.202 & gpt-6.2-sol & 0.179 (0.094, 0.257) & 0.956 & 0.201 & 0.89 (0.59, 1.22) \\
+AI answers (341), AOJ label & within problem & 20 & 0.202 & claude-sonnet-5-6 & 0.163 (0.078, 0.248) & 1.000 & 0.187 & 0.87 (0.53, 1.20) \\
+AI answers (341), AOJ label & within problem & 20 & 0.202 & claude-opus-5-6 & 0.171 (0.090, 0.254) & 1.000 & 0.196 & 0.87 (0.58, 1.19) \\
+AI answers (341), AOJ label & within problem & 20 & 0.202 & predictor alone & 0.179 (0.094, 0.257) & 0.623 & -- & -- \\
+AI answers (341), AOJ label & global & 30 & 0.299 & gpt-6.2-sol & 0.296 (0.102, 0.442) & 0.899 & 0.297 & 1.00 (0.71, 1.22) \\
+AI answers (341), AOJ label & global & 30 & 0.299 & claude-sonnet-5-6 & 0.263 (0.095, 0.376) & 0.969 & 0.275 & 0.95 (0.69, 1.22) \\
+AI answers (341), AOJ label & global & 30 & 0.299 & claude-opus-5-6 & 0.279 (0.102, 0.406) & 0.957 & 0.289 & 0.97 (0.69, 1.20) \\
+AI answers (341), AOJ label & global & 30 & 0.299 & predictor alone & 0.296 (0.102, 0.442) & 0.696 & -- & -- \\
+AI answers (341), AOJ label & within problem & 30 & 0.299 & gpt-6.2-sol & 0.275 (0.138, 0.410) & 0.943 & 0.297 & 0.93 (0.68, 1.23) \\
+AI answers (341), AOJ label & within problem & 30 & 0.299 & claude-sonnet-5-6 & 0.250 (0.123, 0.394) & 0.984 & 0.276 & 0.91 (0.61, 1.22) \\
+AI answers (341), AOJ label & within problem & 30 & 0.299 & claude-opus-5-6 & 0.263 (0.137, 0.403) & 0.984 & 0.289 & 0.91 (0.67, 1.23) \\
+AI answers (341), AOJ label & within problem & 30 & 0.299 & predictor alone & 0.275 (0.138, 0.410) & 0.647 & -- & -- \\
+AI answers (341), AOJ label & global & 50 & 0.498 & gpt-6.2-sol & 0.517 (0.253, 0.670) & 0.925 & 0.494 & 1.05 (0.87, 1.26) \\
+AI answers (341), AOJ label & global & 50 & 0.498 & claude-sonnet-5-6 & 0.458 (0.252, 0.590) & 0.982 & 0.459 & 1.00 (0.83, 1.23) \\
+AI answers (341), AOJ label & global & 50 & 0.498 & claude-opus-5-6 & 0.487 (0.253, 0.634) & 0.975 & 0.482 & 1.01 (0.84, 1.24) \\
+AI answers (341), AOJ label & global & 50 & 0.498 & predictor alone & 0.517 (0.253, 0.670) & 0.729 & -- & -- \\
+AI answers (341), AOJ label & within problem & 50 & 0.501 & gpt-6.2-sol & 0.492 (0.325, 0.626) & 0.929 & 0.496 & 0.99 (0.85, 1.13) \\
+AI answers (341), AOJ label & within problem & 50 & 0.501 & claude-sonnet-5-6 & 0.458 (0.305, 0.604) & 0.982 & 0.461 & 0.99 (0.84, 1.14) \\
+AI answers (341), AOJ label & within problem & 50 & 0.501 & claude-opus-5-6 & 0.479 (0.322, 0.626) & 0.975 & 0.484 & 0.99 (0.84, 1.12) \\
+AI answers (341), AOJ label & within problem & 50 & 0.501 & predictor alone & 0.492 (0.325, 0.626) & 0.690 & -- & -- \\
+\bottomrule
+\end{longtable}

@@ -1,0 +1,17 @@
+site,model,problems,q10,median,q90,share_below_05,share_at_least_09
+aoj,history predictor,100,0.489,0.72,0.891,0.11,0.1
+aoj,execution + structure,100,0.329,0.56,0.76,0.39,0.03
+aoj,history only,100,0.516,0.72,0.881,0.1,0.09
+aoj,"fine-tuned, code only",100,0.419,0.62,0.84,0.23,0.03
+aoj,"fine-tuned, statement + code",100,0.399,0.65,0.83,0.21,0.07
+aoj,gpt-6.2-sol,100,0.794,0.945,1.0,0.0,0.65
+aoj,claude-sonnet-5-6,100,0.819,0.98,1.0,0.0,0.81
+aoj,gpt + claude average,100,0.858,0.99,1.0,0.0,0.85
+atcoder,history predictor,100,0.449,0.655,0.83,0.16,0.0
+atcoder,execution + structure,100,0.374,0.53,0.741,0.41,0.0
+atcoder,history only,100,0.449,0.643,0.802,0.16,0.01
+atcoder,"fine-tuned, code only",100,0.374,0.54,0.8,0.33,0.02
+atcoder,"fine-tuned, statement + code",100,0.42,0.61,0.806,0.21,0.01
+atcoder,gpt-6.2-sol,100,0.9,0.962,1.0,0.0,0.92
+atcoder,claude-sonnet-5-6,100,0.925,1.0,1.0,0.0,0.94
+atcoder,gpt + claude average,100,0.954,1.0,1.0,0.0,0.97

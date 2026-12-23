@@ -1,0 +1,16 @@
+set,verdict,n
+ai26,WA,110
+ai26,TLE,106
+ai26,AC,101
+ai26,RE,15
+ai26,MLE,7
+ai26,PE,2
+pck25,Accept,158
+pck25,Time Limit Exceeded,139
+pck25,Wrong Answer,90
+pck25,Compile Error,1
+pck26,AC,225
+pck26,TLE,170
+pck26,WA,124
+pck26,MLE,9
+pck26,CE,1

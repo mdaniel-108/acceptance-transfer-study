@@ -1,0 +1,22 @@
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{lllr}
+\caption{\SCAP}\label{\SLAB}\\
+\toprule
+Population & Failures & Difference & Within-problem AUC (95\% CI) \\
+\midrule
+\endfirsthead
+\toprule
+Population & Failures & Difference & Within-problem AUC (95\% CI) \\
+\midrule
+\endhead
+PCK 2026 submissions & all failures & gpt minus opus & $-$0.018 ($-$0.048, $-$0.002) \\
+PCK 2026 submissions & all failures & sonnet minus opus & $-$0.014 ($-$0.035, +0.000) \\
+PCK 2025 submissions & all failures & gpt minus opus & $-$0.090 ($-$0.253, +0.000) \\
+PCK 2025 submissions & all failures & sonnet minus opus & $-$0.027 ($-$0.126, +0.000) \\
+PCK 2026 AI answers, AOJ label & all failures & gpt minus opus & $-$0.049 ($-$0.147, $-$0.000) \\
+PCK 2026 AI answers, AOJ label & all failures & sonnet minus opus & $-$0.017 ($-$0.051, +0.004) \\
+PCK 2026 AI answers, oracle label & all failures & gpt minus opus & $-$0.133 ($-$0.232, $-$0.023) \\
+PCK 2026 AI answers, oracle label & all failures & sonnet minus opus & $-$0.002 ($-$0.029, +0.021) \\
+\bottomrule
+\end{longtable}

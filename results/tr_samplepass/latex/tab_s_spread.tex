@@ -1,0 +1,30 @@
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llrrrrrr}
+\caption{\SCAP}\label{\SLAB}\\
+\toprule
+Judge & Predictor & Problems & 10th pct. & Median & 90th pct. & \makecell{Share\\below 0.5} & \makecell{Share\\$\geq$0.9} \\
+\midrule
+\endfirsthead
+\toprule
+Judge & Predictor & Problems & 10th pct. & Median & 90th pct. & \makecell{Share\\below 0.5} & \makecell{Share\\$\geq$0.9} \\
+\midrule
+\endhead
+AOJ & Trained predictor (E+S+H) & 100 & 0.489 & 0.720 & 0.891 & 0.11 & 0.10 \\
+AOJ & Execution + structure (E+S) & 100 & 0.329 & 0.560 & 0.760 & 0.39 & 0.03 \\
+AOJ & History (H) & 100 & 0.516 & 0.720 & 0.881 & 0.10 & 0.09 \\
+AOJ & Fine-tuned, code & 100 & 0.419 & 0.620 & 0.840 & 0.23 & 0.03 \\
+AOJ & Fine-tuned, statement + code & 100 & 0.399 & 0.650 & 0.830 & 0.21 & 0.07 \\
+AOJ & LLM reviewer: gpt-6.2-sol & 100 & 0.794 & 0.945 & 1.000 & 0.00 & 0.65 \\
+AOJ & LLM reviewer: claude-sonnet-5-6 & 100 & 0.819 & 0.980 & 1.000 & 0.00 & 0.81 \\
+AOJ & Mean of the two LLM reviewers & 100 & 0.858 & 0.990 & 1.000 & 0.00 & 0.85 \\
+AtCoder & Trained predictor (E+S+H) & 100 & 0.449 & 0.655 & 0.830 & 0.16 & 0.00 \\
+AtCoder & Execution + structure (E+S) & 100 & 0.374 & 0.530 & 0.741 & 0.41 & 0.00 \\
+AtCoder & History (H) & 100 & 0.449 & 0.643 & 0.802 & 0.16 & 0.01 \\
+AtCoder & Fine-tuned, code & 100 & 0.374 & 0.540 & 0.800 & 0.33 & 0.02 \\
+AtCoder & Fine-tuned, statement + code & 100 & 0.420 & 0.610 & 0.806 & 0.21 & 0.01 \\
+AtCoder & LLM reviewer: gpt-6.2-sol & 100 & 0.900 & 0.962 & 1.000 & 0.00 & 0.92 \\
+AtCoder & LLM reviewer: claude-sonnet-5-6 & 100 & 0.925 & 1.000 & 1.000 & 0.00 & 0.94 \\
+AtCoder & Mean of the two LLM reviewers & 100 & 0.954 & 1.000 & 1.000 & 0.00 & 0.97 \\
+\bottomrule
+\end{longtable}

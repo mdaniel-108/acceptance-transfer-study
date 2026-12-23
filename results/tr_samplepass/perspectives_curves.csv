@@ -1,0 +1,3233 @@
+site,model,kind,x,y
+aoj,history predictor,precision-recall,0.0009,1.0
+aoj,history predictor,risk-coverage,0.0006,0.0
+aoj,history predictor,precision-recall,0.0208,0.8582
+aoj,history predictor,risk-coverage,0.0132,0.0
+aoj,history predictor,precision-recall,0.0414,0.8523
+aoj,history predictor,risk-coverage,0.0255,0.0151
+aoj,history predictor,precision-recall,0.0672,0.9035
+aoj,history predictor,risk-coverage,0.0391,0.0197
+aoj,history predictor,precision-recall,0.0792,0.8201
+aoj,history predictor,risk-coverage,0.0509,0.0254
+aoj,history predictor,precision-recall,0.0974,0.8153
+aoj,history predictor,risk-coverage,0.0621,0.0354
+aoj,history predictor,precision-recall,0.1154,0.8119
+aoj,history predictor,risk-coverage,0.073,0.0612
+aoj,history predictor,precision-recall,0.1298,0.7964
+aoj,history predictor,risk-coverage,0.0835,0.0705
+aoj,history predictor,precision-recall,0.1445,0.7839
+aoj,history predictor,risk-coverage,0.0933,0.0741
+aoj,history predictor,precision-recall,0.1615,0.774
+aoj,history predictor,risk-coverage,0.1035,0.0758
+aoj,history predictor,precision-recall,0.1752,0.7599
+aoj,history predictor,risk-coverage,0.1137,0.0806
+aoj,history predictor,precision-recall,0.1954,0.7678
+aoj,history predictor,risk-coverage,0.1241,0.0857
+aoj,history predictor,precision-recall,0.207,0.7535
+aoj,history predictor,risk-coverage,0.1337,0.1084
+aoj,history predictor,precision-recall,0.2204,0.728
+aoj,history predictor,risk-coverage,0.1443,0.1152
+aoj,history predictor,precision-recall,0.2379,0.7315
+aoj,history predictor,risk-coverage,0.1559,0.117
+aoj,history predictor,precision-recall,0.2566,0.7373
+aoj,history predictor,risk-coverage,0.166,0.1253
+aoj,history predictor,precision-recall,0.2699,0.7315
+aoj,history predictor,risk-coverage,0.1786,0.1304
+aoj,history predictor,precision-recall,0.2854,0.7306
+aoj,history predictor,risk-coverage,0.1887,0.1342
+aoj,history predictor,precision-recall,0.3018,0.7312
+aoj,history predictor,risk-coverage,0.2007,0.1291
+aoj,history predictor,precision-recall,0.3129,0.7235
+aoj,history predictor,risk-coverage,0.2103,0.138
+aoj,history predictor,precision-recall,0.3282,0.7143
+aoj,history predictor,risk-coverage,0.2231,0.1333
+aoj,history predictor,precision-recall,0.3408,0.7112
+aoj,history predictor,risk-coverage,0.2334,0.1432
+aoj,history predictor,precision-recall,0.3574,0.7135
+aoj,history predictor,risk-coverage,0.244,0.1432
+aoj,history predictor,precision-recall,0.3699,0.7073
+aoj,history predictor,risk-coverage,0.2538,0.1535
+aoj,history predictor,precision-recall,0.377,0.6932
+aoj,history predictor,risk-coverage,0.2646,0.1603
+aoj,history predictor,precision-recall,0.3906,0.6914
+aoj,history predictor,risk-coverage,0.2757,0.1682
+aoj,history predictor,precision-recall,0.4048,0.687
+aoj,history predictor,risk-coverage,0.2869,0.1702
+aoj,history predictor,precision-recall,0.4176,0.6858
+aoj,history predictor,risk-coverage,0.2975,0.1653
+aoj,history predictor,precision-recall,0.4288,0.684
+aoj,history predictor,risk-coverage,0.3074,0.1756
+aoj,history predictor,precision-recall,0.4457,0.6824
+aoj,history predictor,risk-coverage,0.3162,0.178
+aoj,history predictor,precision-recall,0.4567,0.6785
+aoj,history predictor,risk-coverage,0.3265,0.1793
+aoj,history predictor,precision-recall,0.4711,0.6781
+aoj,history predictor,risk-coverage,0.3362,0.1828
+aoj,history predictor,precision-recall,0.4854,0.6774
+aoj,history predictor,risk-coverage,0.3461,0.1864
+aoj,history predictor,precision-recall,0.4954,0.6712
+aoj,history predictor,risk-coverage,0.3564,0.1906
+aoj,history predictor,precision-recall,0.5095,0.6677
+aoj,history predictor,risk-coverage,0.3666,0.1955
+aoj,history predictor,precision-recall,0.5182,0.6581
+aoj,history predictor,risk-coverage,0.375,0.1995
+aoj,history predictor,precision-recall,0.5262,0.6511
+aoj,history predictor,risk-coverage,0.385,0.2028
+aoj,history predictor,precision-recall,0.5353,0.6441
+aoj,history predictor,risk-coverage,0.3946,0.2088
+aoj,history predictor,precision-recall,0.5459,0.6393
+aoj,history predictor,risk-coverage,0.4053,0.2132
+aoj,history predictor,precision-recall,0.558,0.6378
+aoj,history predictor,risk-coverage,0.4149,0.2159
+aoj,history predictor,precision-recall,0.5721,0.6345
+aoj,history predictor,risk-coverage,0.4245,0.218
+aoj,history predictor,precision-recall,0.5845,0.6342
+aoj,history predictor,risk-coverage,0.4332,0.2228
+aoj,history predictor,precision-recall,0.5997,0.6346
+aoj,history predictor,risk-coverage,0.4424,0.2285
+aoj,history predictor,precision-recall,0.6102,0.6261
+aoj,history predictor,risk-coverage,0.4515,0.2293
+aoj,history predictor,precision-recall,0.6234,0.6248
+aoj,history predictor,risk-coverage,0.4614,0.2315
+aoj,history predictor,precision-recall,0.6282,0.6172
+aoj,history predictor,risk-coverage,0.4713,0.2316
+aoj,history predictor,precision-recall,0.6437,0.6187
+aoj,history predictor,risk-coverage,0.4812,0.2367
+aoj,history predictor,precision-recall,0.6576,0.6169
+aoj,history predictor,risk-coverage,0.4917,0.2439
+aoj,history predictor,precision-recall,0.6655,0.6129
+aoj,history predictor,risk-coverage,0.5023,0.2481
+aoj,history predictor,precision-recall,0.6793,0.6129
+aoj,history predictor,risk-coverage,0.5123,0.2506
+aoj,history predictor,precision-recall,0.6845,0.6058
+aoj,history predictor,risk-coverage,0.5221,0.2556
+aoj,history predictor,precision-recall,0.6965,0.6041
+aoj,history predictor,risk-coverage,0.5311,0.2554
+aoj,history predictor,precision-recall,0.7054,0.5996
+aoj,history predictor,risk-coverage,0.5407,0.2617
+aoj,history predictor,precision-recall,0.7164,0.5963
+aoj,history predictor,risk-coverage,0.5491,0.2638
+aoj,history predictor,precision-recall,0.7307,0.5958
+aoj,history predictor,risk-coverage,0.5599,0.2692
+aoj,history predictor,precision-recall,0.742,0.5937
+aoj,history predictor,risk-coverage,0.5695,0.2762
+aoj,history predictor,precision-recall,0.7475,0.5871
+aoj,history predictor,risk-coverage,0.5779,0.2757
+aoj,history predictor,precision-recall,0.7552,0.5825
+aoj,history predictor,risk-coverage,0.5877,0.2805
+aoj,history predictor,precision-recall,0.761,0.5773
+aoj,history predictor,risk-coverage,0.6003,0.2821
+aoj,history predictor,precision-recall,0.7719,0.576
+aoj,history predictor,risk-coverage,0.6101,0.288
+aoj,history predictor,precision-recall,0.7812,0.5742
+aoj,history predictor,risk-coverage,0.6186,0.2926
+aoj,history predictor,precision-recall,0.7882,0.5699
+aoj,history predictor,risk-coverage,0.6299,0.2968
+aoj,history predictor,precision-recall,0.7957,0.566
+aoj,history predictor,risk-coverage,0.6388,0.3007
+aoj,history predictor,precision-recall,0.8052,0.5627
+aoj,history predictor,risk-coverage,0.6485,0.3031
+aoj,history predictor,precision-recall,0.8154,0.5609
+aoj,history predictor,risk-coverage,0.6581,0.3045
+aoj,history predictor,precision-recall,0.8232,0.5571
+aoj,history predictor,risk-coverage,0.6669,0.3056
+aoj,history predictor,precision-recall,0.8306,0.5547
+aoj,history predictor,risk-coverage,0.6772,0.3064
+aoj,history predictor,precision-recall,0.8394,0.5517
+aoj,history predictor,risk-coverage,0.6878,0.3103
+aoj,history predictor,precision-recall,0.8475,0.5483
+aoj,history predictor,risk-coverage,0.6969,0.3124
+aoj,history predictor,precision-recall,0.8547,0.5446
+aoj,history predictor,risk-coverage,0.7061,0.3168
+aoj,history predictor,precision-recall,0.8616,0.5412
+aoj,history predictor,risk-coverage,0.7153,0.3213
+aoj,history predictor,precision-recall,0.867,0.5363
+aoj,history predictor,risk-coverage,0.7237,0.324
+aoj,history predictor,precision-recall,0.8724,0.5328
+aoj,history predictor,risk-coverage,0.7348,0.3288
+aoj,history predictor,precision-recall,0.8837,0.5321
+aoj,history predictor,risk-coverage,0.7424,0.3318
+aoj,history predictor,precision-recall,0.8846,0.5247
+aoj,history predictor,risk-coverage,0.7507,0.3354
+aoj,history predictor,precision-recall,0.8903,0.52
+aoj,history predictor,risk-coverage,0.761,0.3387
+aoj,history predictor,precision-recall,0.8997,0.5175
+aoj,history predictor,risk-coverage,0.77,0.3423
+aoj,history predictor,precision-recall,0.9079,0.5147
+aoj,history predictor,risk-coverage,0.7788,0.3422
+aoj,history predictor,precision-recall,0.9174,0.5133
+aoj,history predictor,risk-coverage,0.7881,0.3449
+aoj,history predictor,precision-recall,0.921,0.5082
+aoj,history predictor,risk-coverage,0.7973,0.3497
+aoj,history predictor,precision-recall,0.9297,0.5062
+aoj,history predictor,risk-coverage,0.8056,0.3527
+aoj,history predictor,precision-recall,0.9314,0.4989
+aoj,history predictor,risk-coverage,0.8171,0.3557
+aoj,history predictor,precision-recall,0.9387,0.4968
+aoj,history predictor,risk-coverage,0.8254,0.3578
+aoj,history predictor,precision-recall,0.9401,0.4902
+aoj,history predictor,risk-coverage,0.8348,0.3621
+aoj,history predictor,precision-recall,0.9449,0.4866
+aoj,history predictor,risk-coverage,0.8439,0.366
+aoj,history predictor,precision-recall,0.9508,0.4822
+aoj,history predictor,risk-coverage,0.8528,0.3687
+aoj,history predictor,precision-recall,0.9569,0.4795
+aoj,history predictor,risk-coverage,0.8624,0.3738
+aoj,history predictor,precision-recall,0.9607,0.4749
+aoj,history predictor,risk-coverage,0.872,0.3782
+aoj,history predictor,precision-recall,0.9657,0.4715
+aoj,history predictor,risk-coverage,0.8838,0.3796
+aoj,history predictor,precision-recall,0.9749,0.4708
+aoj,history predictor,risk-coverage,0.8924,0.3814
+aoj,history predictor,precision-recall,0.9783,0.467
+aoj,history predictor,risk-coverage,0.9025,0.3866
+aoj,history predictor,precision-recall,0.9815,0.4631
+aoj,history predictor,risk-coverage,0.9117,0.389
+aoj,history predictor,precision-recall,0.9837,0.4589
+aoj,history predictor,risk-coverage,0.922,0.3925
+aoj,history predictor,precision-recall,0.9861,0.4551
+aoj,history predictor,risk-coverage,0.9311,0.3954
+aoj,history predictor,precision-recall,0.9894,0.4515
+aoj,history predictor,risk-coverage,0.9399,0.3981
+aoj,history predictor,precision-recall,0.9948,0.4487
+aoj,history predictor,risk-coverage,0.9495,0.4021
+aoj,history predictor,precision-recall,0.9969,0.4443
+aoj,history predictor,risk-coverage,0.9592,0.4061
+aoj,history predictor,precision-recall,0.9982,0.4394
+aoj,history predictor,risk-coverage,0.9686,0.4074
+aoj,history predictor,precision-recall,0.9991,0.4337
+aoj,history predictor,risk-coverage,0.9795,0.414
+aoj,history predictor,precision-recall,1.0,0.4287
+aoj,history predictor,risk-coverage,0.9898,0.4185
+aoj,history predictor,precision-recall,1.0,0.423
+aoj,history predictor,risk-coverage,1.0,0.423
+aoj,execution + structure,precision-recall,0.0019,1.0
+aoj,execution + structure,risk-coverage,0.0012,0.0
+aoj,execution + structure,precision-recall,0.0123,0.6917
+aoj,execution + structure,risk-coverage,0.0114,0.2205
+aoj,execution + structure,precision-recall,0.0209,0.5575
+aoj,execution + structure,risk-coverage,0.0206,0.243
+aoj,execution + structure,precision-recall,0.0316,0.5659
+aoj,execution + structure,risk-coverage,0.0288,0.2789
+aoj,execution + structure,precision-recall,0.043,0.554
+aoj,execution + structure,risk-coverage,0.0367,0.3047
+aoj,execution + structure,precision-recall,0.0596,0.5877
+aoj,execution + structure,risk-coverage,0.0472,0.3103
+aoj,execution + structure,precision-recall,0.0751,0.6078
+aoj,execution + structure,risk-coverage,0.0561,0.3175
+aoj,execution + structure,precision-recall,0.0805,0.5517
+aoj,execution + structure,risk-coverage,0.0642,0.3087
+aoj,execution + structure,precision-recall,0.0898,0.5378
+aoj,execution + structure,risk-coverage,0.0752,0.3053
+aoj,execution + structure,precision-recall,0.1029,0.5438
+aoj,execution + structure,risk-coverage,0.0865,0.2931
+aoj,execution + structure,precision-recall,0.1175,0.5479
+aoj,execution + structure,risk-coverage,0.0979,0.2804
+aoj,execution + structure,precision-recall,0.1272,0.5273
+aoj,execution + structure,risk-coverage,0.1068,0.2846
+aoj,execution + structure,precision-recall,0.1433,0.5415
+aoj,execution + structure,risk-coverage,0.1178,0.2883
+aoj,execution + structure,precision-recall,0.1538,0.538
+aoj,execution + structure,risk-coverage,0.1276,0.2886
+aoj,execution + structure,precision-recall,0.1666,0.5398
+aoj,execution + structure,risk-coverage,0.1353,0.305
+aoj,execution + structure,precision-recall,0.1782,0.5368
+aoj,execution + structure,risk-coverage,0.146,0.3078
+aoj,execution + structure,precision-recall,0.1914,0.5339
+aoj,execution + structure,risk-coverage,0.1558,0.3091
+aoj,execution + structure,precision-recall,0.2079,0.542
+aoj,execution + structure,risk-coverage,0.1682,0.3034
+aoj,execution + structure,precision-recall,0.2199,0.5376
+aoj,execution + structure,risk-coverage,0.1777,0.3004
+aoj,execution + structure,precision-recall,0.2304,0.5349
+aoj,execution + structure,risk-coverage,0.1872,0.2979
+aoj,execution + structure,precision-recall,0.248,0.5452
+aoj,execution + structure,risk-coverage,0.1989,0.2983
+aoj,execution + structure,precision-recall,0.2617,0.5444
+aoj,execution + structure,risk-coverage,0.2084,0.2995
+aoj,execution + structure,precision-recall,0.2777,0.5508
+aoj,execution + structure,risk-coverage,0.2188,0.3076
+aoj,execution + structure,precision-recall,0.2933,0.5579
+aoj,execution + structure,risk-coverage,0.2269,0.314
+aoj,execution + structure,precision-recall,0.3074,0.5601
+aoj,execution + structure,risk-coverage,0.2367,0.3156
+aoj,execution + structure,precision-recall,0.3225,0.5649
+aoj,execution + structure,risk-coverage,0.247,0.3189
+aoj,execution + structure,precision-recall,0.3327,0.5581
+aoj,execution + structure,risk-coverage,0.2586,0.3212
+aoj,execution + structure,precision-recall,0.3431,0.5502
+aoj,execution + structure,risk-coverage,0.2687,0.3242
+aoj,execution + structure,precision-recall,0.35,0.5446
+aoj,execution + structure,risk-coverage,0.2784,0.3282
+aoj,execution + structure,precision-recall,0.3614,0.5421
+aoj,execution + structure,risk-coverage,0.2897,0.3261
+aoj,execution + structure,precision-recall,0.3742,0.5433
+aoj,execution + structure,risk-coverage,0.2996,0.331
+aoj,execution + structure,precision-recall,0.383,0.5367
+aoj,execution + structure,risk-coverage,0.3088,0.3315
+aoj,execution + structure,precision-recall,0.3949,0.535
+aoj,execution + structure,risk-coverage,0.3189,0.3335
+aoj,execution + structure,precision-recall,0.4055,0.5328
+aoj,execution + structure,risk-coverage,0.3299,0.3346
+aoj,execution + structure,precision-recall,0.4169,0.5304
+aoj,execution + structure,risk-coverage,0.3414,0.3359
+aoj,execution + structure,precision-recall,0.432,0.5334
+aoj,execution + structure,risk-coverage,0.3529,0.3328
+aoj,execution + structure,precision-recall,0.4428,0.5315
+aoj,execution + structure,risk-coverage,0.3644,0.3341
+aoj,execution + structure,precision-recall,0.4535,0.5284
+aoj,execution + structure,risk-coverage,0.3758,0.3268
+aoj,execution + structure,precision-recall,0.4656,0.5295
+aoj,execution + structure,risk-coverage,0.3856,0.3268
+aoj,execution + structure,precision-recall,0.48,0.5283
+aoj,execution + structure,risk-coverage,0.3951,0.3256
+aoj,execution + structure,precision-recall,0.4924,0.5283
+aoj,execution + structure,risk-coverage,0.4059,0.3243
+aoj,execution + structure,precision-recall,0.5021,0.5249
+aoj,execution + structure,risk-coverage,0.4147,0.3269
+aoj,execution + structure,precision-recall,0.5163,0.5257
+aoj,execution + structure,risk-coverage,0.4252,0.329
+aoj,execution + structure,precision-recall,0.5287,0.5254
+aoj,execution + structure,risk-coverage,0.4371,0.324
+aoj,execution + structure,precision-recall,0.5363,0.5213
+aoj,execution + structure,risk-coverage,0.4469,0.3266
+aoj,execution + structure,precision-recall,0.5438,0.5162
+aoj,execution + structure,risk-coverage,0.4555,0.3323
+aoj,execution + structure,precision-recall,0.5554,0.5177
+aoj,execution + structure,risk-coverage,0.4675,0.3289
+aoj,execution + structure,precision-recall,0.5633,0.5151
+aoj,execution + structure,risk-coverage,0.4786,0.3298
+aoj,execution + structure,precision-recall,0.5744,0.5128
+aoj,execution + structure,risk-coverage,0.4876,0.3286
+aoj,execution + structure,precision-recall,0.5855,0.5138
+aoj,execution + structure,risk-coverage,0.4962,0.3364
+aoj,execution + structure,precision-recall,0.596,0.512
+aoj,execution + structure,risk-coverage,0.5076,0.3366
+aoj,execution + structure,precision-recall,0.6054,0.5083
+aoj,execution + structure,risk-coverage,0.5179,0.3385
+aoj,execution + structure,precision-recall,0.6212,0.5129
+aoj,execution + structure,risk-coverage,0.5262,0.3421
+aoj,execution + structure,precision-recall,0.6268,0.5085
+aoj,execution + structure,risk-coverage,0.5374,0.3438
+aoj,execution + structure,precision-recall,0.6365,0.5056
+aoj,execution + structure,risk-coverage,0.5462,0.3444
+aoj,execution + structure,precision-recall,0.6421,0.4989
+aoj,execution + structure,risk-coverage,0.5544,0.3481
+aoj,execution + structure,precision-recall,0.6549,0.5009
+aoj,execution + structure,risk-coverage,0.5648,0.3473
+aoj,execution + structure,precision-recall,0.6652,0.4999
+aoj,execution + structure,risk-coverage,0.5743,0.3471
+aoj,execution + structure,precision-recall,0.6693,0.4925
+aoj,execution + structure,risk-coverage,0.5846,0.35
+aoj,execution + structure,precision-recall,0.6795,0.4911
+aoj,execution + structure,risk-coverage,0.5953,0.3538
+aoj,execution + structure,precision-recall,0.6888,0.4905
+aoj,execution + structure,risk-coverage,0.6057,0.3545
+aoj,execution + structure,precision-recall,0.6959,0.4866
+aoj,execution + structure,risk-coverage,0.6156,0.3573
+aoj,execution + structure,precision-recall,0.702,0.4834
+aoj,execution + structure,risk-coverage,0.628,0.3599
+aoj,execution + structure,precision-recall,0.7097,0.4809
+aoj,execution + structure,risk-coverage,0.637,0.3629
+aoj,execution + structure,precision-recall,0.7122,0.4739
+aoj,execution + structure,risk-coverage,0.6476,0.364
+aoj,execution + structure,precision-recall,0.7223,0.4722
+aoj,execution + structure,risk-coverage,0.6574,0.3655
+aoj,execution + structure,precision-recall,0.7289,0.4682
+aoj,execution + structure,risk-coverage,0.6675,0.3695
+aoj,execution + structure,precision-recall,0.739,0.4665
+aoj,execution + structure,risk-coverage,0.6781,0.3709
+aoj,execution + structure,precision-recall,0.7485,0.4649
+aoj,execution + structure,risk-coverage,0.6878,0.3721
+aoj,execution + structure,precision-recall,0.758,0.4639
+aoj,execution + structure,risk-coverage,0.6982,0.3738
+aoj,execution + structure,precision-recall,0.7655,0.4624
+aoj,execution + structure,risk-coverage,0.7086,0.3735
+aoj,execution + structure,precision-recall,0.7766,0.4625
+aoj,execution + structure,risk-coverage,0.718,0.3762
+aoj,execution + structure,precision-recall,0.784,0.4596
+aoj,execution + structure,risk-coverage,0.7282,0.3776
+aoj,execution + structure,precision-recall,0.7941,0.4593
+aoj,execution + structure,risk-coverage,0.7362,0.3774
+aoj,execution + structure,precision-recall,0.8037,0.4585
+aoj,execution + structure,risk-coverage,0.7479,0.3774
+aoj,execution + structure,precision-recall,0.8138,0.4572
+aoj,execution + structure,risk-coverage,0.7585,0.3778
+aoj,execution + structure,precision-recall,0.8234,0.4563
+aoj,execution + structure,risk-coverage,0.7678,0.3815
+aoj,execution + structure,precision-recall,0.8315,0.455
+aoj,execution + structure,risk-coverage,0.7776,0.3844
+aoj,execution + structure,precision-recall,0.8409,0.4553
+aoj,execution + structure,risk-coverage,0.7867,0.3884
+aoj,execution + structure,precision-recall,0.8525,0.4555
+aoj,execution + structure,risk-coverage,0.7966,0.392
+aoj,execution + structure,precision-recall,0.8597,0.454
+aoj,execution + structure,risk-coverage,0.8076,0.3939
+aoj,execution + structure,precision-recall,0.8682,0.4518
+aoj,execution + structure,risk-coverage,0.8178,0.3981
+aoj,execution + structure,precision-recall,0.8738,0.4495
+aoj,execution + structure,risk-coverage,0.827,0.399
+aoj,execution + structure,precision-recall,0.8793,0.4472
+aoj,execution + structure,risk-coverage,0.8378,0.4
+aoj,execution + structure,precision-recall,0.8861,0.444
+aoj,execution + structure,risk-coverage,0.8483,0.4032
+aoj,execution + structure,precision-recall,0.8937,0.4427
+aoj,execution + structure,risk-coverage,0.8595,0.4044
+aoj,execution + structure,precision-recall,0.9025,0.4415
+aoj,execution + structure,risk-coverage,0.8695,0.4055
+aoj,execution + structure,precision-recall,0.9129,0.4427
+aoj,execution + structure,risk-coverage,0.879,0.4072
+aoj,execution + structure,precision-recall,0.9197,0.441
+aoj,execution + structure,risk-coverage,0.8881,0.4081
+aoj,execution + structure,precision-recall,0.9281,0.4395
+aoj,execution + structure,risk-coverage,0.898,0.4112
+aoj,execution + structure,precision-recall,0.9351,0.4385
+aoj,execution + structure,risk-coverage,0.9093,0.4105
+aoj,execution + structure,precision-recall,0.94,0.4353
+aoj,execution + structure,risk-coverage,0.92,0.4125
+aoj,execution + structure,precision-recall,0.9457,0.4326
+aoj,execution + structure,risk-coverage,0.9294,0.4143
+aoj,execution + structure,precision-recall,0.9531,0.4308
+aoj,execution + structure,risk-coverage,0.9383,0.4145
+aoj,execution + structure,precision-recall,0.9579,0.4293
+aoj,execution + structure,risk-coverage,0.9477,0.4128
+aoj,execution + structure,precision-recall,0.9654,0.4286
+aoj,execution + structure,risk-coverage,0.9571,0.4156
+aoj,execution + structure,precision-recall,0.9736,0.4275
+aoj,execution + structure,risk-coverage,0.9672,0.4186
+aoj,execution + structure,precision-recall,0.981,0.4273
+aoj,execution + structure,risk-coverage,0.9764,0.4196
+aoj,execution + structure,precision-recall,0.9882,0.4268
+aoj,execution + structure,risk-coverage,0.9841,0.4208
+aoj,execution + structure,precision-recall,0.9941,0.4253
+aoj,execution + structure,risk-coverage,0.9924,0.421
+aoj,execution + structure,precision-recall,1.0,0.423
+aoj,execution + structure,risk-coverage,1.0,0.423
+aoj,history only,precision-recall,0.0015,1.0
+aoj,history only,risk-coverage,0.0007,0.0
+aoj,history only,precision-recall,0.0221,0.744
+aoj,history only,risk-coverage,0.0131,0.0
+aoj,history only,precision-recall,0.0467,0.8599
+aoj,history only,risk-coverage,0.0245,0.0
+aoj,history only,precision-recall,0.0653,0.8804
+aoj,history only,risk-coverage,0.0386,0.0199
+aoj,history only,precision-recall,0.0797,0.8445
+aoj,history only,risk-coverage,0.0505,0.0233
+aoj,history only,precision-recall,0.0936,0.8177
+aoj,history only,risk-coverage,0.0624,0.0411
+aoj,history only,precision-recall,0.1132,0.8103
+aoj,history only,risk-coverage,0.0737,0.0623
+aoj,history only,precision-recall,0.127,0.7864
+aoj,history only,risk-coverage,0.0846,0.062
+aoj,history only,precision-recall,0.1435,0.7891
+aoj,history only,risk-coverage,0.0949,0.0621
+aoj,history only,precision-recall,0.1602,0.7753
+aoj,history only,risk-coverage,0.106,0.0678
+aoj,history only,precision-recall,0.1747,0.7552
+aoj,history only,risk-coverage,0.1145,0.0814
+aoj,history only,precision-recall,0.1914,0.7486
+aoj,history only,risk-coverage,0.1257,0.0913
+aoj,history only,precision-recall,0.207,0.7449
+aoj,history only,risk-coverage,0.1348,0.0999
+aoj,history only,precision-recall,0.2198,0.727
+aoj,history only,risk-coverage,0.1459,0.1001
+aoj,history only,precision-recall,0.2358,0.7276
+aoj,history only,risk-coverage,0.1572,0.1024
+aoj,history only,precision-recall,0.2464,0.7163
+aoj,history only,risk-coverage,0.168,0.1064
+aoj,history only,precision-recall,0.2626,0.7183
+aoj,history only,risk-coverage,0.1781,0.1123
+aoj,history only,precision-recall,0.2767,0.7142
+aoj,history only,risk-coverage,0.188,0.1125
+aoj,history only,precision-recall,0.2902,0.7023
+aoj,history only,risk-coverage,0.1984,0.1191
+aoj,history only,precision-recall,0.3041,0.6986
+aoj,history only,risk-coverage,0.2081,0.1248
+aoj,history only,precision-recall,0.3198,0.6905
+aoj,history only,risk-coverage,0.2188,0.1333
+aoj,history only,precision-recall,0.3275,0.6811
+aoj,history only,risk-coverage,0.2295,0.1339
+aoj,history only,precision-recall,0.3419,0.6853
+aoj,history only,risk-coverage,0.2418,0.1356
+aoj,history only,precision-recall,0.3512,0.6787
+aoj,history only,risk-coverage,0.2515,0.1462
+aoj,history only,precision-recall,0.3607,0.6745
+aoj,history only,risk-coverage,0.2624,0.1488
+aoj,history only,precision-recall,0.3785,0.6814
+aoj,history only,risk-coverage,0.274,0.158
+aoj,history only,precision-recall,0.3958,0.681
+aoj,history only,risk-coverage,0.2827,0.1638
+aoj,history only,precision-recall,0.4102,0.6739
+aoj,history only,risk-coverage,0.2919,0.1678
+aoj,history only,precision-recall,0.4199,0.6648
+aoj,history only,risk-coverage,0.3028,0.1698
+aoj,history only,precision-recall,0.4296,0.6561
+aoj,history only,risk-coverage,0.312,0.1773
+aoj,history only,precision-recall,0.4463,0.6611
+aoj,history only,risk-coverage,0.3225,0.1775
+aoj,history only,precision-recall,0.4617,0.6639
+aoj,history only,risk-coverage,0.3326,0.1828
+aoj,history only,precision-recall,0.4727,0.6558
+aoj,history only,risk-coverage,0.3416,0.186
+aoj,history only,precision-recall,0.4818,0.6463
+aoj,history only,risk-coverage,0.3529,0.1926
+aoj,history only,precision-recall,0.4915,0.6408
+aoj,history only,risk-coverage,0.3608,0.1979
+aoj,history only,precision-recall,0.5025,0.6368
+aoj,history only,risk-coverage,0.3718,0.2039
+aoj,history only,precision-recall,0.5176,0.6389
+aoj,history only,risk-coverage,0.3809,0.2091
+aoj,history only,precision-recall,0.5306,0.6377
+aoj,history only,risk-coverage,0.3882,0.2125
+aoj,history only,precision-recall,0.538,0.6308
+aoj,history only,risk-coverage,0.3978,0.2176
+aoj,history only,precision-recall,0.5473,0.6233
+aoj,history only,risk-coverage,0.4058,0.2214
+aoj,history only,precision-recall,0.5605,0.6219
+aoj,history only,risk-coverage,0.4182,0.2227
+aoj,history only,precision-recall,0.576,0.6232
+aoj,history only,risk-coverage,0.4287,0.2291
+aoj,history only,precision-recall,0.5899,0.6219
+aoj,history only,risk-coverage,0.4392,0.2377
+aoj,history only,precision-recall,0.6043,0.6225
+aoj,history only,risk-coverage,0.4475,0.2415
+aoj,history only,precision-recall,0.6144,0.618
+aoj,history only,risk-coverage,0.4566,0.2454
+aoj,history only,precision-recall,0.6266,0.6138
+aoj,history only,risk-coverage,0.4655,0.2479
+aoj,history only,precision-recall,0.6341,0.6088
+aoj,history only,risk-coverage,0.4744,0.253
+aoj,history only,precision-recall,0.6388,0.596
+aoj,history only,risk-coverage,0.4834,0.2591
+aoj,history only,precision-recall,0.6447,0.5871
+aoj,history only,risk-coverage,0.4929,0.2634
+aoj,history only,precision-recall,0.6505,0.5785
+aoj,history only,risk-coverage,0.5043,0.2722
+aoj,history only,precision-recall,0.6616,0.5769
+aoj,history only,risk-coverage,0.5149,0.278
+aoj,history only,precision-recall,0.6755,0.5764
+aoj,history only,risk-coverage,0.5244,0.282
+aoj,history only,precision-recall,0.6931,0.5782
+aoj,history only,risk-coverage,0.5355,0.2806
+aoj,history only,precision-recall,0.7039,0.5764
+aoj,history only,risk-coverage,0.5466,0.2795
+aoj,history only,precision-recall,0.7162,0.5764
+aoj,history only,risk-coverage,0.5594,0.2767
+aoj,history only,precision-recall,0.7272,0.5755
+aoj,history only,risk-coverage,0.5682,0.278
+aoj,history only,precision-recall,0.7352,0.5723
+aoj,history only,risk-coverage,0.5795,0.2815
+aoj,history only,precision-recall,0.7445,0.57
+aoj,history only,risk-coverage,0.5893,0.284
+aoj,history only,precision-recall,0.7532,0.5681
+aoj,history only,risk-coverage,0.5988,0.2897
+aoj,history only,precision-recall,0.7678,0.5685
+aoj,history only,risk-coverage,0.609,0.2945
+aoj,history only,precision-recall,0.7798,0.5669
+aoj,history only,risk-coverage,0.6188,0.3004
+aoj,history only,precision-recall,0.7876,0.5607
+aoj,history only,risk-coverage,0.6286,0.3046
+aoj,history only,precision-recall,0.7954,0.5587
+aoj,history only,risk-coverage,0.6393,0.3057
+aoj,history only,precision-recall,0.805,0.5565
+aoj,history only,risk-coverage,0.648,0.3064
+aoj,history only,precision-recall,0.8118,0.5546
+aoj,history only,risk-coverage,0.6573,0.3104
+aoj,history only,precision-recall,0.8208,0.5527
+aoj,history only,risk-coverage,0.6662,0.3159
+aoj,history only,precision-recall,0.8312,0.5501
+aoj,history only,risk-coverage,0.6755,0.3184
+aoj,history only,precision-recall,0.8393,0.5487
+aoj,history only,risk-coverage,0.6846,0.3201
+aoj,history only,precision-recall,0.8498,0.546
+aoj,history only,risk-coverage,0.6951,0.3209
+aoj,history only,precision-recall,0.8562,0.5427
+aoj,history only,risk-coverage,0.7059,0.3226
+aoj,history only,precision-recall,0.8646,0.5399
+aoj,history only,risk-coverage,0.7145,0.3278
+aoj,history only,precision-recall,0.8692,0.5344
+aoj,history only,risk-coverage,0.7231,0.3337
+aoj,history only,precision-recall,0.8785,0.533
+aoj,history only,risk-coverage,0.7328,0.3348
+aoj,history only,precision-recall,0.8842,0.5282
+aoj,history only,risk-coverage,0.7425,0.336
+aoj,history only,precision-recall,0.8905,0.5251
+aoj,history only,risk-coverage,0.7541,0.3389
+aoj,history only,precision-recall,0.8977,0.523
+aoj,history only,risk-coverage,0.7651,0.3436
+aoj,history only,precision-recall,0.9077,0.5206
+aoj,history only,risk-coverage,0.7738,0.3495
+aoj,history only,precision-recall,0.9131,0.516
+aoj,history only,risk-coverage,0.7811,0.3514
+aoj,history only,precision-recall,0.9225,0.5147
+aoj,history only,risk-coverage,0.7889,0.3528
+aoj,history only,precision-recall,0.9273,0.5091
+aoj,history only,risk-coverage,0.7966,0.3571
+aoj,history only,precision-recall,0.9311,0.5041
+aoj,history only,risk-coverage,0.8041,0.3578
+aoj,history only,precision-recall,0.9386,0.5014
+aoj,history only,risk-coverage,0.8159,0.3608
+aoj,history only,precision-recall,0.9442,0.4982
+aoj,history only,risk-coverage,0.8252,0.3638
+aoj,history only,precision-recall,0.95,0.4949
+aoj,history only,risk-coverage,0.8361,0.3659
+aoj,history only,precision-recall,0.9527,0.4904
+aoj,history only,risk-coverage,0.8453,0.369
+aoj,history only,precision-recall,0.9577,0.4869
+aoj,history only,risk-coverage,0.8545,0.3731
+aoj,history only,precision-recall,0.9619,0.4828
+aoj,history only,risk-coverage,0.8629,0.3746
+aoj,history only,precision-recall,0.9655,0.4782
+aoj,history only,risk-coverage,0.8721,0.3784
+aoj,history only,precision-recall,0.9682,0.4733
+aoj,history only,risk-coverage,0.8825,0.3801
+aoj,history only,precision-recall,0.9729,0.4707
+aoj,history only,risk-coverage,0.8918,0.3835
+aoj,history only,precision-recall,0.978,0.4672
+aoj,history only,risk-coverage,0.9022,0.387
+aoj,history only,precision-recall,0.983,0.4651
+aoj,history only,risk-coverage,0.9126,0.3893
+aoj,history only,precision-recall,0.9861,0.4609
+aoj,history only,risk-coverage,0.9231,0.3925
+aoj,history only,precision-recall,0.9876,0.4564
+aoj,history only,risk-coverage,0.9317,0.3964
+aoj,history only,precision-recall,0.9891,0.4517
+aoj,history only,risk-coverage,0.9409,0.3987
+aoj,history only,precision-recall,0.9939,0.4484
+aoj,history only,risk-coverage,0.9516,0.4029
+aoj,history only,precision-recall,0.9972,0.4443
+aoj,history only,risk-coverage,0.9601,0.4055
+aoj,history only,precision-recall,0.9982,0.4392
+aoj,history only,risk-coverage,0.9686,0.4082
+aoj,history only,precision-recall,1.0,0.4336
+aoj,history only,risk-coverage,0.9771,0.4127
+aoj,history only,precision-recall,1.0,0.4286
+aoj,history only,risk-coverage,0.9874,0.4189
+aoj,history only,precision-recall,1.0,0.423
+aoj,history only,risk-coverage,1.0,0.423
+aoj,"fine-tuned, code only",precision-recall,0.0018,1.0
+aoj,"fine-tuned, code only",risk-coverage,0.0007,0.0
+aoj,"fine-tuned, code only",precision-recall,0.0158,0.6433
+aoj,"fine-tuned, code only",risk-coverage,0.0103,0.1188
+aoj,"fine-tuned, code only",precision-recall,0.0323,0.6983
+aoj,"fine-tuned, code only",risk-coverage,0.0227,0.1177
+aoj,"fine-tuned, code only",precision-recall,0.0411,0.5976
+aoj,"fine-tuned, code only",risk-coverage,0.034,0.1201
+aoj,"fine-tuned, code only",precision-recall,0.061,0.6529
+aoj,"fine-tuned, code only",risk-coverage,0.0461,0.1046
+aoj,"fine-tuned, code only",precision-recall,0.0725,0.6132
+aoj,"fine-tuned, code only",risk-coverage,0.0589,0.0947
+aoj,"fine-tuned, code only",precision-recall,0.0837,0.6007
+aoj,"fine-tuned, code only",risk-coverage,0.0701,0.1068
+aoj,"fine-tuned, code only",precision-recall,0.0939,0.5756
+aoj,"fine-tuned, code only",risk-coverage,0.083,0.1047
+aoj,"fine-tuned, code only",precision-recall,0.11,0.5957
+aoj,"fine-tuned, code only",risk-coverage,0.0945,0.1089
+aoj,"fine-tuned, code only",precision-recall,0.1211,0.5896
+aoj,"fine-tuned, code only",risk-coverage,0.1046,0.1151
+aoj,"fine-tuned, code only",precision-recall,0.1337,0.5861
+aoj,"fine-tuned, code only",risk-coverage,0.1139,0.1178
+aoj,"fine-tuned, code only",precision-recall,0.1435,0.5722
+aoj,"fine-tuned, code only",risk-coverage,0.1247,0.1219
+aoj,"fine-tuned, code only",precision-recall,0.1616,0.5885
+aoj,"fine-tuned, code only",risk-coverage,0.1357,0.1276
+aoj,"fine-tuned, code only",precision-recall,0.1762,0.5948
+aoj,"fine-tuned, code only",risk-coverage,0.145,0.1378
+aoj,"fine-tuned, code only",precision-recall,0.1921,0.5967
+aoj,"fine-tuned, code only",risk-coverage,0.1558,0.1458
+aoj,"fine-tuned, code only",precision-recall,0.2056,0.5983
+aoj,"fine-tuned, code only",risk-coverage,0.1633,0.1508
+aoj,"fine-tuned, code only",precision-recall,0.222,0.6029
+aoj,"fine-tuned, code only",risk-coverage,0.1725,0.1557
+aoj,"fine-tuned, code only",precision-recall,0.2342,0.5937
+aoj,"fine-tuned, code only",risk-coverage,0.1839,0.1635
+aoj,"fine-tuned, code only",precision-recall,0.2493,0.5936
+aoj,"fine-tuned, code only",risk-coverage,0.1936,0.1658
+aoj,"fine-tuned, code only",precision-recall,0.2673,0.6048
+aoj,"fine-tuned, code only",risk-coverage,0.2047,0.1721
+aoj,"fine-tuned, code only",precision-recall,0.2797,0.6002
+aoj,"fine-tuned, code only",risk-coverage,0.2147,0.184
+aoj,"fine-tuned, code only",precision-recall,0.2959,0.6017
+aoj,"fine-tuned, code only",risk-coverage,0.2244,0.1939
+aoj,"fine-tuned, code only",precision-recall,0.3105,0.5989
+aoj,"fine-tuned, code only",risk-coverage,0.233,0.2087
+aoj,"fine-tuned, code only",precision-recall,0.3298,0.6063
+aoj,"fine-tuned, code only",risk-coverage,0.2423,0.2133
+aoj,"fine-tuned, code only",precision-recall,0.3405,0.596
+aoj,"fine-tuned, code only",risk-coverage,0.2518,0.2156
+aoj,"fine-tuned, code only",precision-recall,0.3542,0.5957
+aoj,"fine-tuned, code only",risk-coverage,0.2625,0.218
+aoj,"fine-tuned, code only",precision-recall,0.3672,0.5915
+aoj,"fine-tuned, code only",risk-coverage,0.2715,0.2286
+aoj,"fine-tuned, code only",precision-recall,0.3825,0.5898
+aoj,"fine-tuned, code only",risk-coverage,0.2818,0.2285
+aoj,"fine-tuned, code only",precision-recall,0.3925,0.5852
+aoj,"fine-tuned, code only",risk-coverage,0.2905,0.2409
+aoj,"fine-tuned, code only",precision-recall,0.4004,0.5807
+aoj,"fine-tuned, code only",risk-coverage,0.3007,0.2455
+aoj,"fine-tuned, code only",precision-recall,0.4123,0.5788
+aoj,"fine-tuned, code only",risk-coverage,0.313,0.2399
+aoj,"fine-tuned, code only",precision-recall,0.4262,0.5828
+aoj,"fine-tuned, code only",risk-coverage,0.3226,0.2511
+aoj,"fine-tuned, code only",precision-recall,0.4372,0.5812
+aoj,"fine-tuned, code only",risk-coverage,0.3321,0.2506
+aoj,"fine-tuned, code only",precision-recall,0.4471,0.5799
+aoj,"fine-tuned, code only",risk-coverage,0.343,0.2556
+aoj,"fine-tuned, code only",precision-recall,0.4571,0.5701
+aoj,"fine-tuned, code only",risk-coverage,0.3528,0.2569
+aoj,"fine-tuned, code only",precision-recall,0.4717,0.5718
+aoj,"fine-tuned, code only",risk-coverage,0.3631,0.2562
+aoj,"fine-tuned, code only",precision-recall,0.482,0.5687
+aoj,"fine-tuned, code only",risk-coverage,0.3719,0.2578
+aoj,"fine-tuned, code only",precision-recall,0.4935,0.5679
+aoj,"fine-tuned, code only",risk-coverage,0.3809,0.2656
+aoj,"fine-tuned, code only",precision-recall,0.5111,0.5715
+aoj,"fine-tuned, code only",risk-coverage,0.3912,0.2642
+aoj,"fine-tuned, code only",precision-recall,0.5233,0.5698
+aoj,"fine-tuned, code only",risk-coverage,0.4015,0.2663
+aoj,"fine-tuned, code only",precision-recall,0.5336,0.5652
+aoj,"fine-tuned, code only",risk-coverage,0.4095,0.2743
+aoj,"fine-tuned, code only",precision-recall,0.5445,0.563
+aoj,"fine-tuned, code only",risk-coverage,0.42,0.2772
+aoj,"fine-tuned, code only",precision-recall,0.5539,0.5609
+aoj,"fine-tuned, code only",risk-coverage,0.4295,0.2787
+aoj,"fine-tuned, code only",precision-recall,0.5599,0.5535
+aoj,"fine-tuned, code only",risk-coverage,0.4394,0.2806
+aoj,"fine-tuned, code only",precision-recall,0.5692,0.5521
+aoj,"fine-tuned, code only",risk-coverage,0.448,0.2864
+aoj,"fine-tuned, code only",precision-recall,0.5808,0.551
+aoj,"fine-tuned, code only",risk-coverage,0.4597,0.2861
+aoj,"fine-tuned, code only",precision-recall,0.5904,0.5488
+aoj,"fine-tuned, code only",risk-coverage,0.4681,0.2901
+aoj,"fine-tuned, code only",precision-recall,0.605,0.5506
+aoj,"fine-tuned, code only",risk-coverage,0.4764,0.2935
+aoj,"fine-tuned, code only",precision-recall,0.6169,0.5508
+aoj,"fine-tuned, code only",risk-coverage,0.4859,0.2957
+aoj,"fine-tuned, code only",precision-recall,0.6313,0.5513
+aoj,"fine-tuned, code only",risk-coverage,0.496,0.3008
+aoj,"fine-tuned, code only",precision-recall,0.6365,0.544
+aoj,"fine-tuned, code only",risk-coverage,0.505,0.3044
+aoj,"fine-tuned, code only",precision-recall,0.6473,0.5433
+aoj,"fine-tuned, code only",risk-coverage,0.5156,0.3025
+aoj,"fine-tuned, code only",precision-recall,0.6603,0.5433
+aoj,"fine-tuned, code only",risk-coverage,0.5263,0.3079
+aoj,"fine-tuned, code only",precision-recall,0.6694,0.5408
+aoj,"fine-tuned, code only",risk-coverage,0.5352,0.3122
+aoj,"fine-tuned, code only",precision-recall,0.679,0.54
+aoj,"fine-tuned, code only",risk-coverage,0.5449,0.3179
+aoj,"fine-tuned, code only",precision-recall,0.6891,0.5395
+aoj,"fine-tuned, code only",risk-coverage,0.5542,0.32
+aoj,"fine-tuned, code only",precision-recall,0.6967,0.5339
+aoj,"fine-tuned, code only",risk-coverage,0.5639,0.3231
+aoj,"fine-tuned, code only",precision-recall,0.7085,0.5346
+aoj,"fine-tuned, code only",risk-coverage,0.5721,0.3254
+aoj,"fine-tuned, code only",precision-recall,0.717,0.5316
+aoj,"fine-tuned, code only",risk-coverage,0.5823,0.3241
+aoj,"fine-tuned, code only",precision-recall,0.7247,0.5286
+aoj,"fine-tuned, code only",risk-coverage,0.5909,0.3261
+aoj,"fine-tuned, code only",precision-recall,0.7345,0.5261
+aoj,"fine-tuned, code only",risk-coverage,0.6006,0.3285
+aoj,"fine-tuned, code only",precision-recall,0.7472,0.5281
+aoj,"fine-tuned, code only",risk-coverage,0.6116,0.3298
+aoj,"fine-tuned, code only",precision-recall,0.7557,0.525
+aoj,"fine-tuned, code only",risk-coverage,0.6217,0.3326
+aoj,"fine-tuned, code only",precision-recall,0.7608,0.5199
+aoj,"fine-tuned, code only",risk-coverage,0.6325,0.3388
+aoj,"fine-tuned, code only",precision-recall,0.7733,0.5208
+aoj,"fine-tuned, code only",risk-coverage,0.6415,0.3416
+aoj,"fine-tuned, code only",precision-recall,0.7801,0.5181
+aoj,"fine-tuned, code only",risk-coverage,0.651,0.3432
+aoj,"fine-tuned, code only",precision-recall,0.7857,0.5136
+aoj,"fine-tuned, code only",risk-coverage,0.6608,0.3475
+aoj,"fine-tuned, code only",precision-recall,0.7927,0.5104
+aoj,"fine-tuned, code only",risk-coverage,0.6739,0.3471
+aoj,"fine-tuned, code only",precision-recall,0.8032,0.5087
+aoj,"fine-tuned, code only",risk-coverage,0.6818,0.3492
+aoj,"fine-tuned, code only",precision-recall,0.8085,0.5049
+aoj,"fine-tuned, code only",risk-coverage,0.6907,0.3514
+aoj,"fine-tuned, code only",precision-recall,0.8225,0.5064
+aoj,"fine-tuned, code only",risk-coverage,0.6987,0.3558
+aoj,"fine-tuned, code only",precision-recall,0.8255,0.4993
+aoj,"fine-tuned, code only",risk-coverage,0.7084,0.3581
+aoj,"fine-tuned, code only",precision-recall,0.8346,0.4976
+aoj,"fine-tuned, code only",risk-coverage,0.7163,0.3588
+aoj,"fine-tuned, code only",precision-recall,0.8478,0.4993
+aoj,"fine-tuned, code only",risk-coverage,0.7257,0.36
+aoj,"fine-tuned, code only",precision-recall,0.8533,0.4954
+aoj,"fine-tuned, code only",risk-coverage,0.7374,0.363
+aoj,"fine-tuned, code only",precision-recall,0.8647,0.4959
+aoj,"fine-tuned, code only",risk-coverage,0.7485,0.365
+aoj,"fine-tuned, code only",precision-recall,0.8716,0.4928
+aoj,"fine-tuned, code only",risk-coverage,0.7583,0.3679
+aoj,"fine-tuned, code only",precision-recall,0.8778,0.4901
+aoj,"fine-tuned, code only",risk-coverage,0.7699,0.3682
+aoj,"fine-tuned, code only",precision-recall,0.885,0.4881
+aoj,"fine-tuned, code only",risk-coverage,0.7807,0.3736
+aoj,"fine-tuned, code only",precision-recall,0.8972,0.4893
+aoj,"fine-tuned, code only",risk-coverage,0.792,0.3761
+aoj,"fine-tuned, code only",precision-recall,0.9066,0.4884
+aoj,"fine-tuned, code only",risk-coverage,0.8029,0.3795
+aoj,"fine-tuned, code only",precision-recall,0.9167,0.4876
+aoj,"fine-tuned, code only",risk-coverage,0.813,0.3812
+aoj,"fine-tuned, code only",precision-recall,0.9241,0.4847
+aoj,"fine-tuned, code only",risk-coverage,0.8224,0.3861
+aoj,"fine-tuned, code only",precision-recall,0.9289,0.4815
+aoj,"fine-tuned, code only",risk-coverage,0.8331,0.3888
+aoj,"fine-tuned, code only",precision-recall,0.9365,0.4787
+aoj,"fine-tuned, code only",risk-coverage,0.8442,0.3898
+aoj,"fine-tuned, code only",precision-recall,0.9418,0.4761
+aoj,"fine-tuned, code only",risk-coverage,0.8546,0.3932
+aoj,"fine-tuned, code only",precision-recall,0.9463,0.4742
+aoj,"fine-tuned, code only",risk-coverage,0.8638,0.3956
+aoj,"fine-tuned, code only",precision-recall,0.9528,0.4714
+aoj,"fine-tuned, code only",risk-coverage,0.8747,0.3984
+aoj,"fine-tuned, code only",precision-recall,0.9591,0.4694
+aoj,"fine-tuned, code only",risk-coverage,0.8839,0.4013
+aoj,"fine-tuned, code only",precision-recall,0.964,0.4659
+aoj,"fine-tuned, code only",risk-coverage,0.8939,0.4053
+aoj,"fine-tuned, code only",precision-recall,0.9683,0.4622
+aoj,"fine-tuned, code only",risk-coverage,0.9035,0.4056
+aoj,"fine-tuned, code only",precision-recall,0.9715,0.459
+aoj,"fine-tuned, code only",risk-coverage,0.9131,0.4072
+aoj,"fine-tuned, code only",precision-recall,0.9757,0.4558
+aoj,"fine-tuned, code only",risk-coverage,0.9218,0.4084
+aoj,"fine-tuned, code only",precision-recall,0.9794,0.4518
+aoj,"fine-tuned, code only",risk-coverage,0.931,0.4117
+aoj,"fine-tuned, code only",precision-recall,0.9823,0.4468
+aoj,"fine-tuned, code only",risk-coverage,0.941,0.4119
+aoj,"fine-tuned, code only",precision-recall,0.9868,0.4436
+aoj,"fine-tuned, code only",risk-coverage,0.95,0.413
+aoj,"fine-tuned, code only",precision-recall,0.9886,0.4384
+aoj,"fine-tuned, code only",risk-coverage,0.9605,0.4135
+aoj,"fine-tuned, code only",precision-recall,0.9904,0.4337
+aoj,"fine-tuned, code only",risk-coverage,0.9709,0.4178
+aoj,"fine-tuned, code only",precision-recall,0.9937,0.4301
+aoj,"fine-tuned, code only",risk-coverage,0.9804,0.4175
+aoj,"fine-tuned, code only",precision-recall,0.9971,0.4262
+aoj,"fine-tuned, code only",risk-coverage,0.9896,0.4207
+aoj,"fine-tuned, code only",precision-recall,1.0,0.423
+aoj,"fine-tuned, code only",risk-coverage,1.0,0.423
+aoj,"fine-tuned, statement + code",precision-recall,0.0,0.0
+aoj,"fine-tuned, statement + code",risk-coverage,0.0006,0.0
+aoj,"fine-tuned, statement + code",precision-recall,0.0107,0.5383
+aoj,"fine-tuned, statement + code",risk-coverage,0.0127,0.0194
+aoj,"fine-tuned, statement + code",precision-recall,0.0249,0.588
+aoj,"fine-tuned, statement + code",risk-coverage,0.0262,0.0386
+aoj,"fine-tuned, statement + code",precision-recall,0.0421,0.6284
+aoj,"fine-tuned, statement + code",risk-coverage,0.0372,0.0463
+aoj,"fine-tuned, statement + code",precision-recall,0.0574,0.6448
+aoj,"fine-tuned, statement + code",risk-coverage,0.0505,0.0469
+aoj,"fine-tuned, statement + code",precision-recall,0.0687,0.6413
+aoj,"fine-tuned, statement + code",risk-coverage,0.0621,0.0499
+aoj,"fine-tuned, statement + code",precision-recall,0.0816,0.6399
+aoj,"fine-tuned, statement + code",risk-coverage,0.0721,0.0692
+aoj,"fine-tuned, statement + code",precision-recall,0.0909,0.6219
+aoj,"fine-tuned, statement + code",risk-coverage,0.0804,0.1065
+aoj,"fine-tuned, statement + code",precision-recall,0.105,0.6155
+aoj,"fine-tuned, statement + code",risk-coverage,0.0905,0.1371
+aoj,"fine-tuned, statement + code",precision-recall,0.1193,0.6157
+aoj,"fine-tuned, statement + code",risk-coverage,0.1015,0.1451
+aoj,"fine-tuned, statement + code",precision-recall,0.1377,0.6298
+aoj,"fine-tuned, statement + code",risk-coverage,0.1111,0.1514
+aoj,"fine-tuned, statement + code",precision-recall,0.1489,0.6225
+aoj,"fine-tuned, statement + code",risk-coverage,0.1212,0.1569
+aoj,"fine-tuned, statement + code",precision-recall,0.1687,0.6391
+aoj,"fine-tuned, statement + code",risk-coverage,0.1332,0.1499
+aoj,"fine-tuned, statement + code",precision-recall,0.181,0.626
+aoj,"fine-tuned, statement + code",risk-coverage,0.1421,0.1684
+aoj,"fine-tuned, statement + code",precision-recall,0.1947,0.6223
+aoj,"fine-tuned, statement + code",risk-coverage,0.153,0.1712
+aoj,"fine-tuned, statement + code",precision-recall,0.2085,0.624
+aoj,"fine-tuned, statement + code",risk-coverage,0.1653,0.179
+aoj,"fine-tuned, statement + code",precision-recall,0.2239,0.628
+aoj,"fine-tuned, statement + code",risk-coverage,0.1757,0.1793
+aoj,"fine-tuned, statement + code",precision-recall,0.2382,0.626
+aoj,"fine-tuned, statement + code",risk-coverage,0.1846,0.1803
+aoj,"fine-tuned, statement + code",precision-recall,0.2481,0.608
+aoj,"fine-tuned, statement + code",risk-coverage,0.1944,0.1883
+aoj,"fine-tuned, statement + code",precision-recall,0.2616,0.6046
+aoj,"fine-tuned, statement + code",risk-coverage,0.204,0.2054
+aoj,"fine-tuned, statement + code",precision-recall,0.2762,0.605
+aoj,"fine-tuned, statement + code",risk-coverage,0.2154,0.2117
+aoj,"fine-tuned, statement + code",precision-recall,0.2958,0.6146
+aoj,"fine-tuned, statement + code",risk-coverage,0.2265,0.2157
+aoj,"fine-tuned, statement + code",precision-recall,0.3075,0.6115
+aoj,"fine-tuned, statement + code",risk-coverage,0.238,0.2172
+aoj,"fine-tuned, statement + code",precision-recall,0.3155,0.6001
+aoj,"fine-tuned, statement + code",risk-coverage,0.2469,0.2243
+aoj,"fine-tuned, statement + code",precision-recall,0.3302,0.6009
+aoj,"fine-tuned, statement + code",risk-coverage,0.2563,0.2265
+aoj,"fine-tuned, statement + code",precision-recall,0.3435,0.6024
+aoj,"fine-tuned, statement + code",risk-coverage,0.2673,0.2282
+aoj,"fine-tuned, statement + code",precision-recall,0.3556,0.5977
+aoj,"fine-tuned, statement + code",risk-coverage,0.2764,0.24
+aoj,"fine-tuned, statement + code",precision-recall,0.3692,0.5941
+aoj,"fine-tuned, statement + code",risk-coverage,0.288,0.2341
+aoj,"fine-tuned, statement + code",precision-recall,0.3858,0.5999
+aoj,"fine-tuned, statement + code",risk-coverage,0.2978,0.2386
+aoj,"fine-tuned, statement + code",precision-recall,0.4013,0.5999
+aoj,"fine-tuned, statement + code",risk-coverage,0.3072,0.2435
+aoj,"fine-tuned, statement + code",precision-recall,0.4061,0.5865
+aoj,"fine-tuned, statement + code",risk-coverage,0.3167,0.2475
+aoj,"fine-tuned, statement + code",precision-recall,0.4146,0.5821
+aoj,"fine-tuned, statement + code",risk-coverage,0.3277,0.2543
+aoj,"fine-tuned, statement + code",precision-recall,0.4252,0.5763
+aoj,"fine-tuned, statement + code",risk-coverage,0.3386,0.2561
+aoj,"fine-tuned, statement + code",precision-recall,0.4378,0.5725
+aoj,"fine-tuned, statement + code",risk-coverage,0.3478,0.2569
+aoj,"fine-tuned, statement + code",precision-recall,0.4474,0.567
+aoj,"fine-tuned, statement + code",risk-coverage,0.3572,0.2581
+aoj,"fine-tuned, statement + code",precision-recall,0.4556,0.5591
+aoj,"fine-tuned, statement + code",risk-coverage,0.3658,0.2623
+aoj,"fine-tuned, statement + code",precision-recall,0.4694,0.5598
+aoj,"fine-tuned, statement + code",risk-coverage,0.3766,0.2724
+aoj,"fine-tuned, statement + code",precision-recall,0.4788,0.5577
+aoj,"fine-tuned, statement + code",risk-coverage,0.386,0.275
+aoj,"fine-tuned, statement + code",precision-recall,0.4853,0.5513
+aoj,"fine-tuned, statement + code",risk-coverage,0.3957,0.2796
+aoj,"fine-tuned, statement + code",precision-recall,0.5021,0.5563
+aoj,"fine-tuned, statement + code",risk-coverage,0.4053,0.2851
+aoj,"fine-tuned, statement + code",precision-recall,0.5092,0.5505
+aoj,"fine-tuned, statement + code",risk-coverage,0.4159,0.286
+aoj,"fine-tuned, statement + code",precision-recall,0.5184,0.5468
+aoj,"fine-tuned, statement + code",risk-coverage,0.4264,0.2936
+aoj,"fine-tuned, statement + code",precision-recall,0.5329,0.5488
+aoj,"fine-tuned, statement + code",risk-coverage,0.4368,0.2954
+aoj,"fine-tuned, statement + code",precision-recall,0.5419,0.5452
+aoj,"fine-tuned, statement + code",risk-coverage,0.4464,0.2949
+aoj,"fine-tuned, statement + code",precision-recall,0.5526,0.543
+aoj,"fine-tuned, statement + code",risk-coverage,0.4579,0.2998
+aoj,"fine-tuned, statement + code",precision-recall,0.5642,0.5417
+aoj,"fine-tuned, statement + code",risk-coverage,0.4673,0.2984
+aoj,"fine-tuned, statement + code",precision-recall,0.5752,0.5398
+aoj,"fine-tuned, statement + code",risk-coverage,0.4767,0.3014
+aoj,"fine-tuned, statement + code",precision-recall,0.5862,0.5402
+aoj,"fine-tuned, statement + code",risk-coverage,0.4851,0.3048
+aoj,"fine-tuned, statement + code",precision-recall,0.5953,0.5378
+aoj,"fine-tuned, statement + code",risk-coverage,0.4944,0.3072
+aoj,"fine-tuned, statement + code",precision-recall,0.6029,0.5345
+aoj,"fine-tuned, statement + code",risk-coverage,0.5041,0.3064
+aoj,"fine-tuned, statement + code",precision-recall,0.6171,0.5362
+aoj,"fine-tuned, statement + code",risk-coverage,0.5132,0.3156
+aoj,"fine-tuned, statement + code",precision-recall,0.6348,0.5415
+aoj,"fine-tuned, statement + code",risk-coverage,0.5229,0.3212
+aoj,"fine-tuned, statement + code",precision-recall,0.641,0.5363
+aoj,"fine-tuned, statement + code",risk-coverage,0.5318,0.3219
+aoj,"fine-tuned, statement + code",precision-recall,0.6504,0.5343
+aoj,"fine-tuned, statement + code",risk-coverage,0.5409,0.3236
+aoj,"fine-tuned, statement + code",precision-recall,0.6603,0.5337
+aoj,"fine-tuned, statement + code",risk-coverage,0.5492,0.3272
+aoj,"fine-tuned, statement + code",precision-recall,0.6704,0.5324
+aoj,"fine-tuned, statement + code",risk-coverage,0.5595,0.3295
+aoj,"fine-tuned, statement + code",precision-recall,0.6754,0.5271
+aoj,"fine-tuned, statement + code",risk-coverage,0.5695,0.3323
+aoj,"fine-tuned, statement + code",precision-recall,0.6888,0.5263
+aoj,"fine-tuned, statement + code",risk-coverage,0.5796,0.3344
+aoj,"fine-tuned, statement + code",precision-recall,0.695,0.522
+aoj,"fine-tuned, statement + code",risk-coverage,0.5893,0.3353
+aoj,"fine-tuned, statement + code",precision-recall,0.704,0.5192
+aoj,"fine-tuned, statement + code",risk-coverage,0.599,0.3401
+aoj,"fine-tuned, statement + code",precision-recall,0.7188,0.5206
+aoj,"fine-tuned, statement + code",risk-coverage,0.6088,0.3411
+aoj,"fine-tuned, statement + code",precision-recall,0.7269,0.517
+aoj,"fine-tuned, statement + code",risk-coverage,0.6182,0.3407
+aoj,"fine-tuned, statement + code",precision-recall,0.7385,0.5169
+aoj,"fine-tuned, statement + code",risk-coverage,0.6276,0.3469
+aoj,"fine-tuned, statement + code",precision-recall,0.749,0.516
+aoj,"fine-tuned, statement + code",risk-coverage,0.6369,0.3462
+aoj,"fine-tuned, statement + code",precision-recall,0.7575,0.514
+aoj,"fine-tuned, statement + code",risk-coverage,0.6454,0.3478
+aoj,"fine-tuned, statement + code",precision-recall,0.7732,0.5157
+aoj,"fine-tuned, statement + code",risk-coverage,0.6553,0.3514
+aoj,"fine-tuned, statement + code",precision-recall,0.782,0.5146
+aoj,"fine-tuned, statement + code",risk-coverage,0.6662,0.3509
+aoj,"fine-tuned, statement + code",precision-recall,0.7888,0.5116
+aoj,"fine-tuned, statement + code",risk-coverage,0.6765,0.3515
+aoj,"fine-tuned, statement + code",precision-recall,0.795,0.5084
+aoj,"fine-tuned, statement + code",risk-coverage,0.6879,0.3534
+aoj,"fine-tuned, statement + code",precision-recall,0.803,0.5052
+aoj,"fine-tuned, statement + code",risk-coverage,0.6987,0.3544
+aoj,"fine-tuned, statement + code",precision-recall,0.8146,0.5043
+aoj,"fine-tuned, statement + code",risk-coverage,0.7071,0.3553
+aoj,"fine-tuned, statement + code",precision-recall,0.8231,0.5026
+aoj,"fine-tuned, statement + code",risk-coverage,0.717,0.3532
+aoj,"fine-tuned, statement + code",precision-recall,0.832,0.5012
+aoj,"fine-tuned, statement + code",risk-coverage,0.728,0.3569
+aoj,"fine-tuned, statement + code",precision-recall,0.8406,0.4994
+aoj,"fine-tuned, statement + code",risk-coverage,0.7371,0.362
+aoj,"fine-tuned, statement + code",precision-recall,0.8432,0.4929
+aoj,"fine-tuned, statement + code",risk-coverage,0.7483,0.3642
+aoj,"fine-tuned, statement + code",precision-recall,0.8558,0.4941
+aoj,"fine-tuned, statement + code",risk-coverage,0.7588,0.366
+aoj,"fine-tuned, statement + code",precision-recall,0.8628,0.4907
+aoj,"fine-tuned, statement + code",risk-coverage,0.7676,0.3691
+aoj,"fine-tuned, statement + code",precision-recall,0.8691,0.4881
+aoj,"fine-tuned, statement + code",risk-coverage,0.7776,0.3723
+aoj,"fine-tuned, statement + code",precision-recall,0.8778,0.4873
+aoj,"fine-tuned, statement + code",risk-coverage,0.7873,0.3721
+aoj,"fine-tuned, statement + code",precision-recall,0.8845,0.4837
+aoj,"fine-tuned, statement + code",risk-coverage,0.7964,0.374
+aoj,"fine-tuned, statement + code",precision-recall,0.8922,0.481
+aoj,"fine-tuned, statement + code",risk-coverage,0.8069,0.3795
+aoj,"fine-tuned, statement + code",precision-recall,0.901,0.4788
+aoj,"fine-tuned, statement + code",risk-coverage,0.817,0.3823
+aoj,"fine-tuned, statement + code",precision-recall,0.9135,0.4797
+aoj,"fine-tuned, statement + code",risk-coverage,0.8274,0.3844
+aoj,"fine-tuned, statement + code",precision-recall,0.9213,0.4779
+aoj,"fine-tuned, statement + code",risk-coverage,0.839,0.3841
+aoj,"fine-tuned, statement + code",precision-recall,0.9255,0.475
+aoj,"fine-tuned, statement + code",risk-coverage,0.8492,0.3866
+aoj,"fine-tuned, statement + code",precision-recall,0.93,0.4713
+aoj,"fine-tuned, statement + code",risk-coverage,0.8587,0.3899
+aoj,"fine-tuned, statement + code",precision-recall,0.9381,0.4685
+aoj,"fine-tuned, statement + code",risk-coverage,0.8676,0.3926
+aoj,"fine-tuned, statement + code",precision-recall,0.9434,0.4652
+aoj,"fine-tuned, statement + code",risk-coverage,0.8777,0.3947
+aoj,"fine-tuned, statement + code",precision-recall,0.9528,0.465
+aoj,"fine-tuned, statement + code",risk-coverage,0.8883,0.3958
+aoj,"fine-tuned, statement + code",precision-recall,0.955,0.4597
+aoj,"fine-tuned, statement + code",risk-coverage,0.8988,0.4005
+aoj,"fine-tuned, statement + code",precision-recall,0.9603,0.4569
+aoj,"fine-tuned, statement + code",risk-coverage,0.9075,0.4019
+aoj,"fine-tuned, statement + code",precision-recall,0.9652,0.4544
+aoj,"fine-tuned, statement + code",risk-coverage,0.918,0.4058
+aoj,"fine-tuned, statement + code",precision-recall,0.9707,0.4514
+aoj,"fine-tuned, statement + code",risk-coverage,0.9278,0.408
+aoj,"fine-tuned, statement + code",precision-recall,0.9798,0.4507
+aoj,"fine-tuned, statement + code",risk-coverage,0.9381,0.4099
+aoj,"fine-tuned, statement + code",precision-recall,0.9882,0.4505
+aoj,"fine-tuned, statement + code",risk-coverage,0.9461,0.4106
+aoj,"fine-tuned, statement + code",precision-recall,0.9927,0.4477
+aoj,"fine-tuned, statement + code",risk-coverage,0.9547,0.4126
+aoj,"fine-tuned, statement + code",precision-recall,0.9944,0.443
+aoj,"fine-tuned, statement + code",risk-coverage,0.9623,0.4143
+aoj,"fine-tuned, statement + code",precision-recall,0.9959,0.4375
+aoj,"fine-tuned, statement + code",risk-coverage,0.9717,0.417
+aoj,"fine-tuned, statement + code",precision-recall,0.9976,0.4334
+aoj,"fine-tuned, statement + code",risk-coverage,0.9821,0.42
+aoj,"fine-tuned, statement + code",precision-recall,0.9994,0.4282
+aoj,"fine-tuned, statement + code",risk-coverage,0.9916,0.422
+aoj,"fine-tuned, statement + code",precision-recall,1.0,0.423
+aoj,"fine-tuned, statement + code",risk-coverage,1.0,0.423
+aoj,gpt-6.2-sol,precision-recall,0.0019,1.0
+aoj,gpt-6.2-sol,risk-coverage,0.0004,0.0
+aoj,gpt-6.2-sol,precision-recall,0.0222,0.9575
+aoj,gpt-6.2-sol,risk-coverage,0.0109,0.0274
+aoj,gpt-6.2-sol,precision-recall,0.0381,0.8788
+aoj,gpt-6.2-sol,risk-coverage,0.0227,0.0226
+aoj,gpt-6.2-sol,precision-recall,0.057,0.883
+aoj,gpt-6.2-sol,risk-coverage,0.0338,0.0332
+aoj,gpt-6.2-sol,precision-recall,0.0761,0.8792
+aoj,gpt-6.2-sol,risk-coverage,0.0459,0.0244
+aoj,gpt-6.2-sol,precision-recall,0.0955,0.8876
+aoj,gpt-6.2-sol,risk-coverage,0.0589,0.0225
+aoj,gpt-6.2-sol,precision-recall,0.1113,0.8683
+aoj,gpt-6.2-sol,risk-coverage,0.0706,0.0268
+aoj,gpt-6.2-sol,precision-recall,0.1304,0.8664
+aoj,gpt-6.2-sol,risk-coverage,0.0822,0.0317
+aoj,gpt-6.2-sol,precision-recall,0.1522,0.8736
+aoj,gpt-6.2-sol,risk-coverage,0.0921,0.0298
+aoj,gpt-6.2-sol,precision-recall,0.1688,0.8671
+aoj,gpt-6.2-sol,risk-coverage,0.1069,0.0257
+aoj,gpt-6.2-sol,precision-recall,0.1878,0.8663
+aoj,gpt-6.2-sol,risk-coverage,0.1191,0.025
+aoj,gpt-6.2-sol,precision-recall,0.2083,0.8699
+aoj,gpt-6.2-sol,risk-coverage,0.1313,0.0227
+aoj,gpt-6.2-sol,precision-recall,0.2321,0.8752
+aoj,gpt-6.2-sol,risk-coverage,0.1452,0.0262
+aoj,gpt-6.2-sol,precision-recall,0.2529,0.8843
+aoj,gpt-6.2-sol,risk-coverage,0.1571,0.0277
+aoj,gpt-6.2-sol,precision-recall,0.2722,0.886
+aoj,gpt-6.2-sol,risk-coverage,0.1681,0.0288
+aoj,gpt-6.2-sol,precision-recall,0.2949,0.8817
+aoj,gpt-6.2-sol,risk-coverage,0.1782,0.0299
+aoj,gpt-6.2-sol,precision-recall,0.3161,0.8865
+aoj,gpt-6.2-sol,risk-coverage,0.1892,0.0289
+aoj,gpt-6.2-sol,precision-recall,0.3339,0.8869
+aoj,gpt-6.2-sol,risk-coverage,0.2017,0.0281
+aoj,gpt-6.2-sol,precision-recall,0.3525,0.8831
+aoj,gpt-6.2-sol,risk-coverage,0.2128,0.0284
+aoj,gpt-6.2-sol,precision-recall,0.3712,0.8851
+aoj,gpt-6.2-sol,risk-coverage,0.2245,0.0269
+aoj,gpt-6.2-sol,precision-recall,0.3881,0.8816
+aoj,gpt-6.2-sol,risk-coverage,0.2365,0.0255
+aoj,gpt-6.2-sol,precision-recall,0.4079,0.8827
+aoj,gpt-6.2-sol,risk-coverage,0.2474,0.025
+aoj,gpt-6.2-sol,precision-recall,0.4293,0.8862
+aoj,gpt-6.2-sol,risk-coverage,0.2578,0.0253
+aoj,gpt-6.2-sol,precision-recall,0.4466,0.8788
+aoj,gpt-6.2-sol,risk-coverage,0.2688,0.0269
+aoj,gpt-6.2-sol,precision-recall,0.4627,0.8807
+aoj,gpt-6.2-sol,risk-coverage,0.2803,0.0272
+aoj,gpt-6.2-sol,precision-recall,0.4812,0.8836
+aoj,gpt-6.2-sol,risk-coverage,0.2929,0.0287
+aoj,gpt-6.2-sol,precision-recall,0.4979,0.887
+aoj,gpt-6.2-sol,risk-coverage,0.304,0.0312
+aoj,gpt-6.2-sol,precision-recall,0.5152,0.8827
+aoj,gpt-6.2-sol,risk-coverage,0.3139,0.0323
+aoj,gpt-6.2-sol,precision-recall,0.5334,0.8786
+aoj,gpt-6.2-sol,risk-coverage,0.3249,0.0318
+aoj,gpt-6.2-sol,precision-recall,0.5475,0.8735
+aoj,gpt-6.2-sol,risk-coverage,0.3354,0.0308
+aoj,gpt-6.2-sol,precision-recall,0.5696,0.8753
+aoj,gpt-6.2-sol,risk-coverage,0.3466,0.0324
+aoj,gpt-6.2-sol,precision-recall,0.5881,0.8773
+aoj,gpt-6.2-sol,risk-coverage,0.3572,0.032
+aoj,gpt-6.2-sol,precision-recall,0.6101,0.8812
+aoj,gpt-6.2-sol,risk-coverage,0.3671,0.0351
+aoj,gpt-6.2-sol,precision-recall,0.6314,0.8831
+aoj,gpt-6.2-sol,risk-coverage,0.3776,0.0349
+aoj,gpt-6.2-sol,precision-recall,0.6516,0.8863
+aoj,gpt-6.2-sol,risk-coverage,0.3882,0.0353
+aoj,gpt-6.2-sol,precision-recall,0.6697,0.8841
+aoj,gpt-6.2-sol,risk-coverage,0.3985,0.0384
+aoj,gpt-6.2-sol,precision-recall,0.6843,0.8821
+aoj,gpt-6.2-sol,risk-coverage,0.4092,0.0412
+aoj,gpt-6.2-sol,precision-recall,0.7036,0.8834
+aoj,gpt-6.2-sol,risk-coverage,0.4213,0.0404
+aoj,gpt-6.2-sol,precision-recall,0.7195,0.8841
+aoj,gpt-6.2-sol,risk-coverage,0.4327,0.0411
+aoj,gpt-6.2-sol,precision-recall,0.7404,0.8852
+aoj,gpt-6.2-sol,risk-coverage,0.4417,0.0439
+aoj,gpt-6.2-sol,precision-recall,0.7608,0.8879
+aoj,gpt-6.2-sol,risk-coverage,0.4542,0.0448
+aoj,gpt-6.2-sol,precision-recall,0.7756,0.8888
+aoj,gpt-6.2-sol,risk-coverage,0.4658,0.0477
+aoj,gpt-6.2-sol,precision-recall,0.7945,0.8894
+aoj,gpt-6.2-sol,risk-coverage,0.4785,0.0494
+aoj,gpt-6.2-sol,precision-recall,0.8135,0.8898
+aoj,gpt-6.2-sol,risk-coverage,0.4869,0.0502
+aoj,gpt-6.2-sol,precision-recall,0.8321,0.889
+aoj,gpt-6.2-sol,risk-coverage,0.4968,0.0498
+aoj,gpt-6.2-sol,precision-recall,0.8399,0.8791
+aoj,gpt-6.2-sol,risk-coverage,0.5077,0.0542
+aoj,gpt-6.2-sol,precision-recall,0.8527,0.8736
+aoj,gpt-6.2-sol,risk-coverage,0.5173,0.0585
+aoj,gpt-6.2-sol,precision-recall,0.8666,0.8711
+aoj,gpt-6.2-sol,risk-coverage,0.5276,0.0607
+aoj,gpt-6.2-sol,precision-recall,0.8803,0.868
+aoj,gpt-6.2-sol,risk-coverage,0.5368,0.0664
+aoj,gpt-6.2-sol,precision-recall,0.8896,0.8614
+aoj,gpt-6.2-sol,risk-coverage,0.5456,0.0721
+aoj,gpt-6.2-sol,precision-recall,0.9007,0.8565
+aoj,gpt-6.2-sol,risk-coverage,0.5552,0.0757
+aoj,gpt-6.2-sol,precision-recall,0.907,0.8444
+aoj,gpt-6.2-sol,risk-coverage,0.5631,0.0829
+aoj,gpt-6.2-sol,precision-recall,0.9158,0.8363
+aoj,gpt-6.2-sol,risk-coverage,0.571,0.0887
+aoj,gpt-6.2-sol,precision-recall,0.9243,0.8277
+aoj,gpt-6.2-sol,risk-coverage,0.5792,0.0974
+aoj,gpt-6.2-sol,precision-recall,0.9285,0.8136
+aoj,gpt-6.2-sol,risk-coverage,0.5871,0.1061
+aoj,gpt-6.2-sol,precision-recall,0.9349,0.8033
+aoj,gpt-6.2-sol,risk-coverage,0.5959,0.1137
+aoj,gpt-6.2-sol,precision-recall,0.9415,0.7916
+aoj,gpt-6.2-sol,risk-coverage,0.6041,0.1176
+aoj,gpt-6.2-sol,precision-recall,0.9422,0.7768
+aoj,gpt-6.2-sol,risk-coverage,0.6133,0.1287
+aoj,gpt-6.2-sol,precision-recall,0.9441,0.7658
+aoj,gpt-6.2-sol,risk-coverage,0.6221,0.1397
+aoj,gpt-6.2-sol,precision-recall,0.9475,0.7502
+aoj,gpt-6.2-sol,risk-coverage,0.6309,0.1505
+aoj,gpt-6.2-sol,precision-recall,0.9519,0.7377
+aoj,gpt-6.2-sol,risk-coverage,0.6376,0.1587
+aoj,gpt-6.2-sol,precision-recall,0.9541,0.7229
+aoj,gpt-6.2-sol,risk-coverage,0.6462,0.17
+aoj,gpt-6.2-sol,precision-recall,0.9579,0.7143
+aoj,gpt-6.2-sol,risk-coverage,0.6558,0.181
+aoj,gpt-6.2-sol,precision-recall,0.9598,0.7015
+aoj,gpt-6.2-sol,risk-coverage,0.6631,0.1891
+aoj,gpt-6.2-sol,precision-recall,0.9602,0.6874
+aoj,gpt-6.2-sol,risk-coverage,0.6718,0.1988
+aoj,gpt-6.2-sol,precision-recall,0.9639,0.6778
+aoj,gpt-6.2-sol,risk-coverage,0.6796,0.2056
+aoj,gpt-6.2-sol,precision-recall,0.9676,0.669
+aoj,gpt-6.2-sol,risk-coverage,0.689,0.2139
+aoj,gpt-6.2-sol,precision-recall,0.9689,0.6585
+aoj,gpt-6.2-sol,risk-coverage,0.6976,0.2235
+aoj,gpt-6.2-sol,precision-recall,0.9696,0.648
+aoj,gpt-6.2-sol,risk-coverage,0.7071,0.2332
+aoj,gpt-6.2-sol,precision-recall,0.973,0.6403
+aoj,gpt-6.2-sol,risk-coverage,0.7165,0.2432
+aoj,gpt-6.2-sol,precision-recall,0.9735,0.6302
+aoj,gpt-6.2-sol,risk-coverage,0.7247,0.2512
+aoj,gpt-6.2-sol,precision-recall,0.9756,0.6209
+aoj,gpt-6.2-sol,risk-coverage,0.7349,0.2605
+aoj,gpt-6.2-sol,precision-recall,0.9756,0.6113
+aoj,gpt-6.2-sol,risk-coverage,0.7432,0.2656
+aoj,gpt-6.2-sol,precision-recall,0.976,0.6017
+aoj,gpt-6.2-sol,risk-coverage,0.7531,0.2723
+aoj,gpt-6.2-sol,precision-recall,0.9776,0.5941
+aoj,gpt-6.2-sol,risk-coverage,0.7626,0.2785
+aoj,gpt-6.2-sol,precision-recall,0.9802,0.5864
+aoj,gpt-6.2-sol,risk-coverage,0.7696,0.2851
+aoj,gpt-6.2-sol,precision-recall,0.982,0.5772
+aoj,gpt-6.2-sol,risk-coverage,0.7778,0.2922
+aoj,gpt-6.2-sol,precision-recall,0.9829,0.5686
+aoj,gpt-6.2-sol,risk-coverage,0.785,0.2982
+aoj,gpt-6.2-sol,precision-recall,0.9845,0.5612
+aoj,gpt-6.2-sol,risk-coverage,0.7951,0.3036
+aoj,gpt-6.2-sol,precision-recall,0.9854,0.5538
+aoj,gpt-6.2-sol,risk-coverage,0.8045,0.3113
+aoj,gpt-6.2-sol,precision-recall,0.9857,0.5461
+aoj,gpt-6.2-sol,risk-coverage,0.8138,0.3181
+aoj,gpt-6.2-sol,precision-recall,0.9857,0.5377
+aoj,gpt-6.2-sol,risk-coverage,0.8226,0.3233
+aoj,gpt-6.2-sol,precision-recall,0.9857,0.5297
+aoj,gpt-6.2-sol,risk-coverage,0.8311,0.3295
+aoj,gpt-6.2-sol,precision-recall,0.9866,0.5228
+aoj,gpt-6.2-sol,risk-coverage,0.8408,0.3351
+aoj,gpt-6.2-sol,precision-recall,0.9871,0.515
+aoj,gpt-6.2-sol,risk-coverage,0.8492,0.3407
+aoj,gpt-6.2-sol,precision-recall,0.9874,0.5082
+aoj,gpt-6.2-sol,risk-coverage,0.8585,0.3474
+aoj,gpt-6.2-sol,precision-recall,0.9886,0.5027
+aoj,gpt-6.2-sol,risk-coverage,0.87,0.3538
+aoj,gpt-6.2-sol,precision-recall,0.9897,0.4967
+aoj,gpt-6.2-sol,risk-coverage,0.879,0.3595
+aoj,gpt-6.2-sol,precision-recall,0.991,0.4904
+aoj,gpt-6.2-sol,risk-coverage,0.8878,0.3659
+aoj,gpt-6.2-sol,precision-recall,0.993,0.4835
+aoj,gpt-6.2-sol,risk-coverage,0.8987,0.3726
+aoj,gpt-6.2-sol,precision-recall,0.993,0.4768
+aoj,gpt-6.2-sol,risk-coverage,0.9083,0.3782
+aoj,gpt-6.2-sol,precision-recall,0.9935,0.4706
+aoj,gpt-6.2-sol,risk-coverage,0.9177,0.3832
+aoj,gpt-6.2-sol,precision-recall,0.9935,0.4629
+aoj,gpt-6.2-sol,risk-coverage,0.9263,0.3872
+aoj,gpt-6.2-sol,precision-recall,0.9938,0.458
+aoj,gpt-6.2-sol,risk-coverage,0.9363,0.3928
+aoj,gpt-6.2-sol,precision-recall,0.9955,0.4531
+aoj,gpt-6.2-sol,risk-coverage,0.9458,0.3975
+aoj,gpt-6.2-sol,precision-recall,0.9969,0.4481
+aoj,gpt-6.2-sol,risk-coverage,0.9545,0.4009
+aoj,gpt-6.2-sol,precision-recall,0.9973,0.4422
+aoj,gpt-6.2-sol,risk-coverage,0.9634,0.4057
+aoj,gpt-6.2-sol,precision-recall,0.9973,0.4366
+aoj,gpt-6.2-sol,risk-coverage,0.9727,0.4101
+aoj,gpt-6.2-sol,precision-recall,0.9988,0.4323
+aoj,gpt-6.2-sol,risk-coverage,0.9817,0.4145
+aoj,gpt-6.2-sol,precision-recall,0.9993,0.4274
+aoj,gpt-6.2-sol,risk-coverage,0.9902,0.4177
+aoj,gpt-6.2-sol,precision-recall,1.0,0.423
+aoj,gpt-6.2-sol,risk-coverage,1.0,0.423
+aoj,claude-sonnet-5-6,precision-recall,0.0018,1.0
+aoj,claude-sonnet-5-6,risk-coverage,0.0007,0.0
+aoj,claude-sonnet-5-6,precision-recall,0.0212,1.0
+aoj,claude-sonnet-5-6,risk-coverage,0.0136,0.0
+aoj,claude-sonnet-5-6,precision-recall,0.0405,1.0
+aoj,claude-sonnet-5-6,risk-coverage,0.0263,0.013
+aoj,claude-sonnet-5-6,precision-recall,0.0617,1.0
+aoj,claude-sonnet-5-6,risk-coverage,0.0397,0.0183
+aoj,claude-sonnet-5-6,precision-recall,0.083,1.0
+aoj,claude-sonnet-5-6,risk-coverage,0.0541,0.0198
+aoj,claude-sonnet-5-6,precision-recall,0.1011,1.0
+aoj,claude-sonnet-5-6,risk-coverage,0.0672,0.018
+aoj,claude-sonnet-5-6,precision-recall,0.1204,1.0
+aoj,claude-sonnet-5-6,risk-coverage,0.0828,0.0146
+aoj,claude-sonnet-5-6,precision-recall,0.1428,1.0
+aoj,claude-sonnet-5-6,risk-coverage,0.0943,0.0185
+aoj,claude-sonnet-5-6,precision-recall,0.1679,1.0
+aoj,claude-sonnet-5-6,risk-coverage,0.1093,0.0159
+aoj,claude-sonnet-5-6,precision-recall,0.1911,1.0
+aoj,claude-sonnet-5-6,risk-coverage,0.1217,0.0188
+aoj,claude-sonnet-5-6,precision-recall,0.2149,1.0
+aoj,claude-sonnet-5-6,risk-coverage,0.1339,0.0171
+aoj,claude-sonnet-5-6,precision-recall,0.2357,1.0
+aoj,claude-sonnet-5-6,risk-coverage,0.1468,0.0156
+aoj,claude-sonnet-5-6,precision-recall,0.2574,1.0
+aoj,claude-sonnet-5-6,risk-coverage,0.1591,0.0177
+aoj,claude-sonnet-5-6,precision-recall,0.276,1.0
+aoj,claude-sonnet-5-6,risk-coverage,0.1723,0.0181
+aoj,claude-sonnet-5-6,precision-recall,0.2935,0.9919
+aoj,claude-sonnet-5-6,risk-coverage,0.183,0.0193
+aoj,claude-sonnet-5-6,precision-recall,0.3146,0.9924
+aoj,claude-sonnet-5-6,risk-coverage,0.1952,0.0181
+aoj,claude-sonnet-5-6,precision-recall,0.3347,0.9898
+aoj,claude-sonnet-5-6,risk-coverage,0.207,0.0191
+aoj,claude-sonnet-5-6,precision-recall,0.3563,0.9904
+aoj,claude-sonnet-5-6,risk-coverage,0.2163,0.0206
+aoj,claude-sonnet-5-6,precision-recall,0.3787,0.9909
+aoj,claude-sonnet-5-6,risk-coverage,0.2278,0.0208
+aoj,claude-sonnet-5-6,precision-recall,0.3982,0.9914
+aoj,claude-sonnet-5-6,risk-coverage,0.2415,0.0196
+aoj,claude-sonnet-5-6,precision-recall,0.4223,0.9919
+aoj,claude-sonnet-5-6,risk-coverage,0.2529,0.0187
+aoj,claude-sonnet-5-6,precision-recall,0.4436,0.9923
+aoj,claude-sonnet-5-6,risk-coverage,0.2633,0.0185
+aoj,claude-sonnet-5-6,precision-recall,0.4644,0.9926
+aoj,claude-sonnet-5-6,risk-coverage,0.2742,0.0188
+aoj,claude-sonnet-5-6,precision-recall,0.4849,0.9883
+aoj,claude-sonnet-5-6,risk-coverage,0.2855,0.018
+aoj,claude-sonnet-5-6,precision-recall,0.5023,0.9853
+aoj,claude-sonnet-5-6,risk-coverage,0.295,0.0205
+aoj,claude-sonnet-5-6,precision-recall,0.5205,0.9827
+aoj,claude-sonnet-5-6,risk-coverage,0.3052,0.0198
+aoj,claude-sonnet-5-6,precision-recall,0.5405,0.9816
+aoj,claude-sonnet-5-6,risk-coverage,0.3157,0.0239
+aoj,claude-sonnet-5-6,precision-recall,0.5627,0.9823
+aoj,claude-sonnet-5-6,risk-coverage,0.3262,0.0236
+aoj,claude-sonnet-5-6,precision-recall,0.5832,0.9829
+aoj,claude-sonnet-5-6,risk-coverage,0.3383,0.0252
+aoj,claude-sonnet-5-6,precision-recall,0.6062,0.9807
+aoj,claude-sonnet-5-6,risk-coverage,0.3495,0.025
+aoj,claude-sonnet-5-6,precision-recall,0.6193,0.9777
+aoj,claude-sonnet-5-6,risk-coverage,0.3614,0.0241
+aoj,claude-sonnet-5-6,precision-recall,0.6409,0.975
+aoj,claude-sonnet-5-6,risk-coverage,0.371,0.025
+aoj,claude-sonnet-5-6,precision-recall,0.6594,0.9701
+aoj,claude-sonnet-5-6,risk-coverage,0.3811,0.0243
+aoj,claude-sonnet-5-6,precision-recall,0.6793,0.971
+aoj,claude-sonnet-5-6,risk-coverage,0.3921,0.025
+aoj,claude-sonnet-5-6,precision-recall,0.6982,0.9689
+aoj,claude-sonnet-5-6,risk-coverage,0.401,0.0259
+aoj,claude-sonnet-5-6,precision-recall,0.7171,0.9641
+aoj,claude-sonnet-5-6,risk-coverage,0.412,0.0285
+aoj,claude-sonnet-5-6,precision-recall,0.7313,0.9582
+aoj,claude-sonnet-5-6,risk-coverage,0.4243,0.0314
+aoj,claude-sonnet-5-6,precision-recall,0.7499,0.9466
+aoj,claude-sonnet-5-6,risk-coverage,0.4324,0.0338
+aoj,claude-sonnet-5-6,precision-recall,0.7652,0.9438
+aoj,claude-sonnet-5-6,risk-coverage,0.442,0.0334
+aoj,claude-sonnet-5-6,precision-recall,0.7785,0.939
+aoj,claude-sonnet-5-6,risk-coverage,0.4517,0.0361
+aoj,claude-sonnet-5-6,precision-recall,0.797,0.9382
+aoj,claude-sonnet-5-6,risk-coverage,0.4621,0.0385
+aoj,claude-sonnet-5-6,precision-recall,0.811,0.9315
+aoj,claude-sonnet-5-6,risk-coverage,0.4711,0.0422
+aoj,claude-sonnet-5-6,precision-recall,0.8268,0.9246
+aoj,claude-sonnet-5-6,risk-coverage,0.4819,0.0458
+aoj,claude-sonnet-5-6,precision-recall,0.8398,0.9208
+aoj,claude-sonnet-5-6,risk-coverage,0.492,0.0455
+aoj,claude-sonnet-5-6,precision-recall,0.8496,0.914
+aoj,claude-sonnet-5-6,risk-coverage,0.5021,0.0507
+aoj,claude-sonnet-5-6,precision-recall,0.8619,0.9118
+aoj,claude-sonnet-5-6,risk-coverage,0.5123,0.0543
+aoj,claude-sonnet-5-6,precision-recall,0.8704,0.9058
+aoj,claude-sonnet-5-6,risk-coverage,0.5213,0.057
+aoj,claude-sonnet-5-6,precision-recall,0.8809,0.8996
+aoj,claude-sonnet-5-6,risk-coverage,0.5304,0.0623
+aoj,claude-sonnet-5-6,precision-recall,0.8908,0.8892
+aoj,claude-sonnet-5-6,risk-coverage,0.5421,0.0631
+aoj,claude-sonnet-5-6,precision-recall,0.901,0.8833
+aoj,claude-sonnet-5-6,risk-coverage,0.5513,0.0671
+aoj,claude-sonnet-5-6,precision-recall,0.9063,0.8719
+aoj,claude-sonnet-5-6,risk-coverage,0.5603,0.0707
+aoj,claude-sonnet-5-6,precision-recall,0.9126,0.8604
+aoj,claude-sonnet-5-6,risk-coverage,0.5685,0.0737
+aoj,claude-sonnet-5-6,precision-recall,0.9192,0.8492
+aoj,claude-sonnet-5-6,risk-coverage,0.5762,0.0802
+aoj,claude-sonnet-5-6,precision-recall,0.9219,0.8304
+aoj,claude-sonnet-5-6,risk-coverage,0.5858,0.086
+aoj,claude-sonnet-5-6,precision-recall,0.9297,0.8216
+aoj,claude-sonnet-5-6,risk-coverage,0.5935,0.0924
+aoj,claude-sonnet-5-6,precision-recall,0.9343,0.8103
+aoj,claude-sonnet-5-6,risk-coverage,0.6002,0.0974
+aoj,claude-sonnet-5-6,precision-recall,0.9398,0.7985
+aoj,claude-sonnet-5-6,risk-coverage,0.6068,0.1049
+aoj,claude-sonnet-5-6,precision-recall,0.9471,0.7887
+aoj,claude-sonnet-5-6,risk-coverage,0.6142,0.1103
+aoj,claude-sonnet-5-6,precision-recall,0.9479,0.7738
+aoj,claude-sonnet-5-6,risk-coverage,0.6217,0.1179
+aoj,claude-sonnet-5-6,precision-recall,0.953,0.7622
+aoj,claude-sonnet-5-6,risk-coverage,0.6317,0.1266
+aoj,claude-sonnet-5-6,precision-recall,0.9579,0.7533
+aoj,claude-sonnet-5-6,risk-coverage,0.6407,0.1341
+aoj,claude-sonnet-5-6,precision-recall,0.9614,0.7417
+aoj,claude-sonnet-5-6,risk-coverage,0.6493,0.1443
+aoj,claude-sonnet-5-6,precision-recall,0.9651,0.7316
+aoj,claude-sonnet-5-6,risk-coverage,0.657,0.1511
+aoj,claude-sonnet-5-6,precision-recall,0.9654,0.7195
+aoj,claude-sonnet-5-6,risk-coverage,0.6649,0.1591
+aoj,claude-sonnet-5-6,precision-recall,0.9685,0.7116
+aoj,claude-sonnet-5-6,risk-coverage,0.6772,0.1679
+aoj,claude-sonnet-5-6,precision-recall,0.9723,0.6995
+aoj,claude-sonnet-5-6,risk-coverage,0.6854,0.1746
+aoj,claude-sonnet-5-6,precision-recall,0.9754,0.6888
+aoj,claude-sonnet-5-6,risk-coverage,0.6952,0.1836
+aoj,claude-sonnet-5-6,precision-recall,0.9768,0.6797
+aoj,claude-sonnet-5-6,risk-coverage,0.7041,0.1927
+aoj,claude-sonnet-5-6,precision-recall,0.9781,0.6685
+aoj,claude-sonnet-5-6,risk-coverage,0.7125,0.2022
+aoj,claude-sonnet-5-6,precision-recall,0.9781,0.6577
+aoj,claude-sonnet-5-6,risk-coverage,0.722,0.2104
+aoj,claude-sonnet-5-6,precision-recall,0.9794,0.6488
+aoj,claude-sonnet-5-6,risk-coverage,0.7321,0.22
+aoj,claude-sonnet-5-6,precision-recall,0.9794,0.6368
+aoj,claude-sonnet-5-6,risk-coverage,0.7385,0.2255
+aoj,claude-sonnet-5-6,precision-recall,0.9799,0.6264
+aoj,claude-sonnet-5-6,risk-coverage,0.749,0.2354
+aoj,claude-sonnet-5-6,precision-recall,0.9818,0.6164
+aoj,claude-sonnet-5-6,risk-coverage,0.7577,0.2441
+aoj,claude-sonnet-5-6,precision-recall,0.9822,0.6071
+aoj,claude-sonnet-5-6,risk-coverage,0.7671,0.2534
+aoj,claude-sonnet-5-6,precision-recall,0.9857,0.6002
+aoj,claude-sonnet-5-6,risk-coverage,0.776,0.2614
+aoj,claude-sonnet-5-6,precision-recall,0.9857,0.5915
+aoj,claude-sonnet-5-6,risk-coverage,0.7843,0.2684
+aoj,claude-sonnet-5-6,precision-recall,0.9878,0.5848
+aoj,claude-sonnet-5-6,risk-coverage,0.7925,0.275
+aoj,claude-sonnet-5-6,precision-recall,0.9878,0.5757
+aoj,claude-sonnet-5-6,risk-coverage,0.8021,0.2825
+aoj,claude-sonnet-5-6,precision-recall,0.9885,0.5675
+aoj,claude-sonnet-5-6,risk-coverage,0.8109,0.2902
+aoj,claude-sonnet-5-6,precision-recall,0.9888,0.5599
+aoj,claude-sonnet-5-6,risk-coverage,0.8199,0.298
+aoj,claude-sonnet-5-6,precision-recall,0.9888,0.5514
+aoj,claude-sonnet-5-6,risk-coverage,0.8301,0.3067
+aoj,claude-sonnet-5-6,precision-recall,0.9888,0.5417
+aoj,claude-sonnet-5-6,risk-coverage,0.8383,0.3135
+aoj,claude-sonnet-5-6,precision-recall,0.9894,0.5341
+aoj,claude-sonnet-5-6,risk-coverage,0.8478,0.3212
+aoj,claude-sonnet-5-6,precision-recall,0.9906,0.5284
+aoj,claude-sonnet-5-6,risk-coverage,0.8569,0.3284
+aoj,claude-sonnet-5-6,precision-recall,0.9916,0.5212
+aoj,claude-sonnet-5-6,risk-coverage,0.8659,0.3348
+aoj,claude-sonnet-5-6,precision-recall,0.9916,0.5134
+aoj,claude-sonnet-5-6,risk-coverage,0.8748,0.3416
+aoj,claude-sonnet-5-6,precision-recall,0.9926,0.5073
+aoj,claude-sonnet-5-6,risk-coverage,0.8832,0.3467
+aoj,claude-sonnet-5-6,precision-recall,0.9933,0.4997
+aoj,claude-sonnet-5-6,risk-coverage,0.8911,0.3525
+aoj,claude-sonnet-5-6,precision-recall,0.9946,0.4931
+aoj,claude-sonnet-5-6,risk-coverage,0.9003,0.3591
+aoj,claude-sonnet-5-6,precision-recall,0.9946,0.4858
+aoj,claude-sonnet-5-6,risk-coverage,0.9091,0.3653
+aoj,claude-sonnet-5-6,precision-recall,0.9946,0.479
+aoj,claude-sonnet-5-6,risk-coverage,0.9192,0.3723
+aoj,claude-sonnet-5-6,precision-recall,0.9959,0.4729
+aoj,claude-sonnet-5-6,risk-coverage,0.929,0.3789
+aoj,claude-sonnet-5-6,precision-recall,0.9959,0.4651
+aoj,claude-sonnet-5-6,risk-coverage,0.9396,0.3859
+aoj,claude-sonnet-5-6,precision-recall,0.9971,0.4599
+aoj,claude-sonnet-5-6,risk-coverage,0.9491,0.392
+aoj,claude-sonnet-5-6,precision-recall,0.9971,0.4522
+aoj,claude-sonnet-5-6,risk-coverage,0.9573,0.3972
+aoj,claude-sonnet-5-6,precision-recall,0.9975,0.4461
+aoj,claude-sonnet-5-6,risk-coverage,0.9649,0.402
+aoj,claude-sonnet-5-6,precision-recall,0.9983,0.4397
+aoj,claude-sonnet-5-6,risk-coverage,0.9739,0.4075
+aoj,claude-sonnet-5-6,precision-recall,0.9992,0.4341
+aoj,claude-sonnet-5-6,risk-coverage,0.9828,0.4129
+aoj,claude-sonnet-5-6,precision-recall,1.0,0.4288
+aoj,claude-sonnet-5-6,risk-coverage,0.9911,0.4178
+aoj,claude-sonnet-5-6,precision-recall,1.0,0.423
+aoj,claude-sonnet-5-6,risk-coverage,1.0,0.423
+aoj,gpt + claude average,precision-recall,0.0018,1.0
+aoj,gpt + claude average,risk-coverage,0.0007,0.0
+aoj,gpt + claude average,precision-recall,0.0212,1.0
+aoj,gpt + claude average,risk-coverage,0.0138,0.0
+aoj,gpt + claude average,precision-recall,0.0426,1.0
+aoj,gpt + claude average,risk-coverage,0.0264,0.013
+aoj,gpt + claude average,precision-recall,0.0626,1.0
+aoj,gpt + claude average,risk-coverage,0.0407,0.0084
+aoj,gpt + claude average,precision-recall,0.0838,1.0
+aoj,gpt + claude average,risk-coverage,0.0532,0.0116
+aoj,gpt + claude average,precision-recall,0.1019,1.0
+aoj,gpt + claude average,risk-coverage,0.069,0.009
+aoj,gpt + claude average,precision-recall,0.1211,1.0
+aoj,gpt + claude average,risk-coverage,0.083,0.0075
+aoj,gpt + claude average,precision-recall,0.1442,1.0
+aoj,gpt + claude average,risk-coverage,0.0958,0.0081
+aoj,gpt + claude average,precision-recall,0.1685,1.0
+aoj,gpt + claude average,risk-coverage,0.1074,0.0073
+aoj,gpt + claude average,precision-recall,0.1944,1.0
+aoj,gpt + claude average,risk-coverage,0.1201,0.0065
+aoj,gpt + claude average,precision-recall,0.2164,1.0
+aoj,gpt + claude average,risk-coverage,0.1327,0.0059
+aoj,gpt + claude average,precision-recall,0.2366,1.0
+aoj,gpt + claude average,risk-coverage,0.1452,0.0063
+aoj,gpt + claude average,precision-recall,0.2575,1.0
+aoj,gpt + claude average,risk-coverage,0.1571,0.0083
+aoj,gpt + claude average,precision-recall,0.2764,1.0
+aoj,gpt + claude average,risk-coverage,0.1697,0.0106
+aoj,gpt + claude average,precision-recall,0.2954,0.9919
+aoj,gpt + claude average,risk-coverage,0.1809,0.01
+aoj,gpt + claude average,precision-recall,0.3164,0.9925
+aoj,gpt + claude average,risk-coverage,0.1914,0.0094
+aoj,gpt + claude average,precision-recall,0.3342,0.9898
+aoj,gpt + claude average,risk-coverage,0.2025,0.0108
+aoj,gpt + claude average,precision-recall,0.358,0.9904
+aoj,gpt + claude average,risk-coverage,0.2138,0.0109
+aoj,gpt + claude average,precision-recall,0.38,0.991
+aoj,gpt + claude average,risk-coverage,0.2244,0.0128
+aoj,gpt + claude average,precision-recall,0.402,0.9915
+aoj,gpt + claude average,risk-coverage,0.2339,0.0148
+aoj,gpt + claude average,precision-recall,0.4241,0.9919
+aoj,gpt + claude average,risk-coverage,0.2436,0.0153
+aoj,gpt + claude average,precision-recall,0.4447,0.9923
+aoj,gpt + claude average,risk-coverage,0.2538,0.0181
+aoj,gpt + claude average,precision-recall,0.4666,0.9926
+aoj,gpt + claude average,risk-coverage,0.2666,0.0223
+aoj,gpt + claude average,precision-recall,0.4837,0.9863
+aoj,gpt + claude average,risk-coverage,0.2788,0.0213
+aoj,gpt + claude average,precision-recall,0.5023,0.9853
+aoj,gpt + claude average,risk-coverage,0.2897,0.0226
+aoj,gpt + claude average,precision-recall,0.5232,0.9827
+aoj,gpt + claude average,risk-coverage,0.2984,0.0237
+aoj,gpt + claude average,precision-recall,0.5433,0.9834
+aoj,gpt + claude average,risk-coverage,0.3085,0.0234
+aoj,gpt + claude average,precision-recall,0.5652,0.9824
+aoj,gpt + claude average,risk-coverage,0.3193,0.0226
+aoj,gpt + claude average,precision-recall,0.5854,0.9813
+aoj,gpt + claude average,risk-coverage,0.3311,0.0218
+aoj,gpt + claude average,precision-recall,0.6059,0.9807
+aoj,gpt + claude average,risk-coverage,0.3418,0.0241
+aoj,gpt + claude average,precision-recall,0.6239,0.9779
+aoj,gpt + claude average,risk-coverage,0.352,0.0234
+aoj,gpt + claude average,precision-recall,0.6423,0.9742
+aoj,gpt + claude average,risk-coverage,0.3628,0.0238
+aoj,gpt + claude average,precision-recall,0.6627,0.9717
+aoj,gpt + claude average,risk-coverage,0.3747,0.0244
+aoj,gpt + claude average,precision-recall,0.6807,0.9713
+aoj,gpt + claude average,risk-coverage,0.3852,0.0254
+aoj,gpt + claude average,precision-recall,0.6992,0.9645
+aoj,gpt + claude average,risk-coverage,0.3952,0.026
+aoj,gpt + claude average,precision-recall,0.7176,0.9639
+aoj,gpt + claude average,risk-coverage,0.4061,0.0265
+aoj,gpt + claude average,precision-recall,0.7358,0.9534
+aoj,gpt + claude average,risk-coverage,0.4179,0.0271
+aoj,gpt + claude average,precision-recall,0.7506,0.9465
+aoj,gpt + claude average,risk-coverage,0.4302,0.028
+aoj,gpt + claude average,precision-recall,0.7653,0.9406
+aoj,gpt + claude average,risk-coverage,0.4418,0.0302
+aoj,gpt + claude average,precision-recall,0.784,0.9408
+aoj,gpt + claude average,risk-coverage,0.4542,0.0311
+aoj,gpt + claude average,precision-recall,0.7983,0.935
+aoj,gpt + claude average,risk-coverage,0.4643,0.0351
+aoj,gpt + claude average,precision-recall,0.8151,0.929
+aoj,gpt + claude average,risk-coverage,0.472,0.0367
+aoj,gpt + claude average,precision-recall,0.8247,0.9212
+aoj,gpt + claude average,risk-coverage,0.4808,0.0381
+aoj,gpt + claude average,precision-recall,0.8374,0.9151
+aoj,gpt + claude average,risk-coverage,0.4912,0.0395
+aoj,gpt + claude average,precision-recall,0.8475,0.9095
+aoj,gpt + claude average,risk-coverage,0.4995,0.0454
+aoj,gpt + claude average,precision-recall,0.86,0.9055
+aoj,gpt + claude average,risk-coverage,0.5101,0.0493
+aoj,gpt + claude average,precision-recall,0.8687,0.8976
+aoj,gpt + claude average,risk-coverage,0.5188,0.0514
+aoj,gpt + claude average,precision-recall,0.8811,0.8898
+aoj,gpt + claude average,risk-coverage,0.5295,0.0563
+aoj,gpt + claude average,precision-recall,0.8882,0.8804
+aoj,gpt + claude average,risk-coverage,0.5386,0.0611
+aoj,gpt + claude average,precision-recall,0.8919,0.8646
+aoj,gpt + claude average,risk-coverage,0.5473,0.0659
+aoj,gpt + claude average,precision-recall,0.9051,0.8624
+aoj,gpt + claude average,risk-coverage,0.5561,0.0722
+aoj,gpt + claude average,precision-recall,0.9147,0.8548
+aoj,gpt + claude average,risk-coverage,0.5636,0.0811
+aoj,gpt + claude average,precision-recall,0.9222,0.8455
+aoj,gpt + claude average,risk-coverage,0.5733,0.0825
+aoj,gpt + claude average,precision-recall,0.9295,0.8357
+aoj,gpt + claude average,risk-coverage,0.5811,0.0866
+aoj,gpt + claude average,precision-recall,0.9369,0.8235
+aoj,gpt + claude average,risk-coverage,0.5906,0.094
+aoj,gpt + claude average,precision-recall,0.9406,0.8121
+aoj,gpt + claude average,risk-coverage,0.5982,0.099
+aoj,gpt + claude average,precision-recall,0.9464,0.7999
+aoj,gpt + claude average,risk-coverage,0.6058,0.1065
+aoj,gpt + claude average,precision-recall,0.9541,0.7933
+aoj,gpt + claude average,risk-coverage,0.6129,0.1122
+aoj,gpt + claude average,precision-recall,0.9567,0.7794
+aoj,gpt + claude average,risk-coverage,0.6213,0.1194
+aoj,gpt + claude average,precision-recall,0.959,0.7683
+aoj,gpt + claude average,risk-coverage,0.6289,0.1244
+aoj,gpt + claude average,precision-recall,0.9614,0.7592
+aoj,gpt + claude average,risk-coverage,0.6389,0.1336
+aoj,gpt + claude average,precision-recall,0.9666,0.7492
+aoj,gpt + claude average,risk-coverage,0.6475,0.1411
+aoj,gpt + claude average,precision-recall,0.9684,0.7339
+aoj,gpt + claude average,risk-coverage,0.6558,0.1514
+aoj,gpt + claude average,precision-recall,0.9715,0.7213
+aoj,gpt + claude average,risk-coverage,0.6645,0.1587
+aoj,gpt + claude average,precision-recall,0.9732,0.7073
+aoj,gpt + claude average,risk-coverage,0.6735,0.1659
+aoj,gpt + claude average,precision-recall,0.9745,0.6941
+aoj,gpt + claude average,risk-coverage,0.6851,0.1744
+aoj,gpt + claude average,precision-recall,0.9757,0.6824
+aoj,gpt + claude average,risk-coverage,0.6933,0.1835
+aoj,gpt + claude average,precision-recall,0.9769,0.6721
+aoj,gpt + claude average,risk-coverage,0.7036,0.192
+aoj,gpt + claude average,precision-recall,0.9784,0.6619
+aoj,gpt + claude average,risk-coverage,0.7115,0.2005
+aoj,gpt + claude average,precision-recall,0.9796,0.6503
+aoj,gpt + claude average,risk-coverage,0.7211,0.2098
+aoj,gpt + claude average,precision-recall,0.9805,0.6401
+aoj,gpt + claude average,risk-coverage,0.7301,0.2179
+aoj,gpt + claude average,precision-recall,0.9805,0.6302
+aoj,gpt + claude average,risk-coverage,0.7387,0.2257
+aoj,gpt + claude average,precision-recall,0.9829,0.6216
+aoj,gpt + claude average,risk-coverage,0.7476,0.2346
+aoj,gpt + claude average,precision-recall,0.9829,0.6108
+aoj,gpt + claude average,risk-coverage,0.7566,0.2431
+aoj,gpt + claude average,precision-recall,0.9829,0.6013
+aoj,gpt + claude average,risk-coverage,0.7663,0.2521
+aoj,gpt + claude average,precision-recall,0.9833,0.5928
+aoj,gpt + claude average,risk-coverage,0.7748,0.2603
+aoj,gpt + claude average,precision-recall,0.9845,0.5863
+aoj,gpt + claude average,risk-coverage,0.7844,0.2684
+aoj,gpt + claude average,precision-recall,0.9859,0.5783
+aoj,gpt + claude average,risk-coverage,0.7925,0.2756
+aoj,gpt + claude average,precision-recall,0.9859,0.5687
+aoj,gpt + claude average,risk-coverage,0.8012,0.2816
+aoj,gpt + claude average,precision-recall,0.9891,0.5607
+aoj,gpt + claude average,risk-coverage,0.8104,0.2898
+aoj,gpt + claude average,precision-recall,0.9912,0.5543
+aoj,gpt + claude average,risk-coverage,0.8191,0.2974
+aoj,gpt + claude average,precision-recall,0.9918,0.5476
+aoj,gpt + claude average,risk-coverage,0.8285,0.3053
+aoj,gpt + claude average,precision-recall,0.9932,0.5417
+aoj,gpt + claude average,risk-coverage,0.8378,0.313
+aoj,gpt + claude average,precision-recall,0.9945,0.5351
+aoj,gpt + claude average,risk-coverage,0.8471,0.3206
+aoj,gpt + claude average,precision-recall,0.9948,0.5277
+aoj,gpt + claude average,risk-coverage,0.8572,0.3286
+aoj,gpt + claude average,precision-recall,0.9957,0.5209
+aoj,gpt + claude average,risk-coverage,0.8652,0.3343
+aoj,gpt + claude average,precision-recall,0.9957,0.5142
+aoj,gpt + claude average,risk-coverage,0.874,0.341
+aoj,gpt + claude average,precision-recall,0.9957,0.5073
+aoj,gpt + claude average,risk-coverage,0.8831,0.3466
+aoj,gpt + claude average,precision-recall,0.9969,0.5003
+aoj,gpt + claude average,risk-coverage,0.8911,0.3525
+aoj,gpt + claude average,precision-recall,0.9978,0.4938
+aoj,gpt + claude average,risk-coverage,0.8999,0.3588
+aoj,gpt + claude average,precision-recall,0.9982,0.4868
+aoj,gpt + claude average,risk-coverage,0.9085,0.3649
+aoj,gpt + claude average,precision-recall,0.9982,0.4798
+aoj,gpt + claude average,risk-coverage,0.9177,0.3713
+aoj,gpt + claude average,precision-recall,0.9982,0.473
+aoj,gpt + claude average,risk-coverage,0.9287,0.3787
+aoj,gpt + claude average,precision-recall,0.9982,0.467
+aoj,gpt + claude average,risk-coverage,0.939,0.3855
+aoj,gpt + claude average,precision-recall,0.9985,0.4606
+aoj,gpt + claude average,risk-coverage,0.9488,0.3919
+aoj,gpt + claude average,precision-recall,0.9985,0.4537
+aoj,gpt + claude average,risk-coverage,0.9569,0.397
+aoj,gpt + claude average,precision-recall,0.9985,0.4461
+aoj,gpt + claude average,risk-coverage,0.9645,0.4018
+aoj,gpt + claude average,precision-recall,0.9992,0.4406
+aoj,gpt + claude average,risk-coverage,0.9735,0.4073
+aoj,gpt + claude average,precision-recall,0.9992,0.4341
+aoj,gpt + claude average,risk-coverage,0.982,0.4124
+aoj,gpt + claude average,precision-recall,1.0,0.4289
+aoj,gpt + claude average,risk-coverage,0.9911,0.4178
+aoj,gpt + claude average,precision-recall,1.0,0.423
+aoj,gpt + claude average,risk-coverage,1.0,0.423
+atcoder,history predictor,precision-recall,0.0017,1.0
+atcoder,history predictor,risk-coverage,0.0006,0.0
+atcoder,history predictor,precision-recall,0.0271,0.9585
+atcoder,history predictor,risk-coverage,0.0099,0.304
+atcoder,history predictor,precision-recall,0.0473,0.9274
+atcoder,history predictor,risk-coverage,0.0213,0.2455
+atcoder,history predictor,precision-recall,0.062,0.8669
+atcoder,history predictor,risk-coverage,0.0322,0.2485
+atcoder,history predictor,precision-recall,0.082,0.853
+atcoder,history predictor,risk-coverage,0.0409,0.2991
+atcoder,history predictor,precision-recall,0.0965,0.8176
+atcoder,history predictor,risk-coverage,0.0517,0.2674
+atcoder,history predictor,precision-recall,0.1111,0.7973
+atcoder,history predictor,risk-coverage,0.0655,0.2278
+atcoder,history predictor,precision-recall,0.1301,0.8043
+atcoder,history predictor,risk-coverage,0.0766,0.22
+atcoder,history predictor,precision-recall,0.1453,0.8009
+atcoder,history predictor,risk-coverage,0.0869,0.2309
+atcoder,history predictor,precision-recall,0.1658,0.8095
+atcoder,history predictor,risk-coverage,0.0968,0.2393
+atcoder,history predictor,precision-recall,0.1804,0.7942
+atcoder,history predictor,risk-coverage,0.1074,0.2367
+atcoder,history predictor,precision-recall,0.187,0.7554
+atcoder,history predictor,risk-coverage,0.1181,0.2412
+atcoder,history predictor,precision-recall,0.2066,0.7629
+atcoder,history predictor,risk-coverage,0.1302,0.2424
+atcoder,history predictor,precision-recall,0.2234,0.7609
+atcoder,history predictor,risk-coverage,0.1413,0.2392
+atcoder,history predictor,precision-recall,0.2387,0.7536
+atcoder,history predictor,risk-coverage,0.153,0.2312
+atcoder,history predictor,precision-recall,0.257,0.759
+atcoder,history predictor,risk-coverage,0.1661,0.2194
+atcoder,history predictor,precision-recall,0.2688,0.7484
+atcoder,history predictor,risk-coverage,0.1767,0.2145
+atcoder,history predictor,precision-recall,0.285,0.7479
+atcoder,history predictor,risk-coverage,0.1875,0.2246
+atcoder,history predictor,precision-recall,0.2981,0.7428
+atcoder,history predictor,risk-coverage,0.1987,0.2246
+atcoder,history predictor,precision-recall,0.3089,0.7357
+atcoder,history predictor,risk-coverage,0.209,0.2287
+atcoder,history predictor,precision-recall,0.3252,0.737
+atcoder,history predictor,risk-coverage,0.2187,0.2293
+atcoder,history predictor,precision-recall,0.3362,0.7274
+atcoder,history predictor,risk-coverage,0.2295,0.2264
+atcoder,history predictor,precision-recall,0.3522,0.7291
+atcoder,history predictor,risk-coverage,0.2404,0.2285
+atcoder,history predictor,precision-recall,0.365,0.7273
+atcoder,history predictor,risk-coverage,0.2509,0.2343
+atcoder,history predictor,precision-recall,0.3764,0.7186
+atcoder,history predictor,risk-coverage,0.2603,0.2378
+atcoder,history predictor,precision-recall,0.3856,0.7088
+atcoder,history predictor,risk-coverage,0.2707,0.2336
+atcoder,history predictor,precision-recall,0.3978,0.7041
+atcoder,history predictor,risk-coverage,0.2813,0.2373
+atcoder,history predictor,precision-recall,0.4105,0.702
+atcoder,history predictor,risk-coverage,0.2916,0.2361
+atcoder,history predictor,precision-recall,0.4216,0.6971
+atcoder,history predictor,risk-coverage,0.3024,0.2331
+atcoder,history predictor,precision-recall,0.4283,0.6869
+atcoder,history predictor,risk-coverage,0.3115,0.232
+atcoder,history predictor,precision-recall,0.4349,0.678
+atcoder,history predictor,risk-coverage,0.3222,0.2367
+atcoder,history predictor,precision-recall,0.4469,0.6762
+atcoder,history predictor,risk-coverage,0.3333,0.2403
+atcoder,history predictor,precision-recall,0.454,0.6655
+atcoder,history predictor,risk-coverage,0.343,0.244
+atcoder,history predictor,precision-recall,0.4637,0.6613
+atcoder,history predictor,risk-coverage,0.3529,0.2462
+atcoder,history predictor,precision-recall,0.4744,0.6579
+atcoder,history predictor,risk-coverage,0.3643,0.2492
+atcoder,history predictor,precision-recall,0.4864,0.656
+atcoder,history predictor,risk-coverage,0.3745,0.2541
+atcoder,history predictor,precision-recall,0.4972,0.6508
+atcoder,history predictor,risk-coverage,0.3836,0.2617
+atcoder,history predictor,precision-recall,0.5119,0.6506
+atcoder,history predictor,risk-coverage,0.3936,0.2675
+atcoder,history predictor,precision-recall,0.5251,0.6495
+atcoder,history predictor,risk-coverage,0.403,0.27
+atcoder,history predictor,precision-recall,0.5345,0.6444
+atcoder,history predictor,risk-coverage,0.4137,0.2736
+atcoder,history predictor,precision-recall,0.5511,0.646
+atcoder,history predictor,risk-coverage,0.4245,0.2805
+atcoder,history predictor,precision-recall,0.5579,0.6377
+atcoder,history predictor,risk-coverage,0.4332,0.287
+atcoder,history predictor,precision-recall,0.569,0.636
+atcoder,history predictor,risk-coverage,0.4417,0.2875
+atcoder,history predictor,precision-recall,0.5818,0.634
+atcoder,history predictor,risk-coverage,0.4517,0.2956
+atcoder,history predictor,precision-recall,0.5889,0.6267
+atcoder,history predictor,risk-coverage,0.4615,0.2975
+atcoder,history predictor,precision-recall,0.603,0.6267
+atcoder,history predictor,risk-coverage,0.47,0.2956
+atcoder,history predictor,precision-recall,0.6107,0.6213
+atcoder,history predictor,risk-coverage,0.4802,0.2931
+atcoder,history predictor,precision-recall,0.6221,0.6189
+atcoder,history predictor,risk-coverage,0.4885,0.2965
+atcoder,history predictor,precision-recall,0.6296,0.6136
+atcoder,history predictor,risk-coverage,0.4988,0.2967
+atcoder,history predictor,precision-recall,0.641,0.6118
+atcoder,history predictor,risk-coverage,0.509,0.3011
+atcoder,history predictor,precision-recall,0.6527,0.6106
+atcoder,history predictor,risk-coverage,0.5199,0.3001
+atcoder,history predictor,precision-recall,0.6588,0.6027
+atcoder,history predictor,risk-coverage,0.5294,0.3046
+atcoder,history predictor,precision-recall,0.6705,0.6009
+atcoder,history predictor,risk-coverage,0.5391,0.3086
+atcoder,history predictor,precision-recall,0.6776,0.595
+atcoder,history predictor,risk-coverage,0.5485,0.3095
+atcoder,history predictor,precision-recall,0.6866,0.5933
+atcoder,history predictor,risk-coverage,0.5585,0.3131
+atcoder,history predictor,precision-recall,0.6907,0.5854
+atcoder,history predictor,risk-coverage,0.5678,0.3141
+atcoder,history predictor,precision-recall,0.6944,0.5792
+atcoder,history predictor,risk-coverage,0.5779,0.3195
+atcoder,history predictor,precision-recall,0.7028,0.5757
+atcoder,history predictor,risk-coverage,0.5878,0.3196
+atcoder,history predictor,precision-recall,0.7173,0.5771
+atcoder,history predictor,risk-coverage,0.5981,0.3237
+atcoder,history predictor,precision-recall,0.7232,0.5731
+atcoder,history predictor,risk-coverage,0.607,0.3271
+atcoder,history predictor,precision-recall,0.7349,0.5736
+atcoder,history predictor,risk-coverage,0.6168,0.3269
+atcoder,history predictor,precision-recall,0.748,0.5731
+atcoder,history predictor,risk-coverage,0.6274,0.3332
+atcoder,history predictor,precision-recall,0.7578,0.5701
+atcoder,history predictor,risk-coverage,0.6369,0.335
+atcoder,history predictor,precision-recall,0.7656,0.5671
+atcoder,history predictor,risk-coverage,0.6466,0.3391
+atcoder,history predictor,precision-recall,0.7765,0.5659
+atcoder,history predictor,risk-coverage,0.6569,0.3439
+atcoder,history predictor,precision-recall,0.7881,0.566
+atcoder,history predictor,risk-coverage,0.6669,0.3459
+atcoder,history predictor,precision-recall,0.7979,0.5638
+atcoder,history predictor,risk-coverage,0.6761,0.3492
+atcoder,history predictor,precision-recall,0.8066,0.5599
+atcoder,history predictor,risk-coverage,0.685,0.3516
+atcoder,history predictor,precision-recall,0.8137,0.5563
+atcoder,history predictor,risk-coverage,0.6936,0.3536
+atcoder,history predictor,precision-recall,0.8217,0.5536
+atcoder,history predictor,risk-coverage,0.7031,0.3534
+atcoder,history predictor,precision-recall,0.8302,0.5502
+atcoder,history predictor,risk-coverage,0.7119,0.3566
+atcoder,history predictor,precision-recall,0.8391,0.5474
+atcoder,history predictor,risk-coverage,0.72,0.3567
+atcoder,history predictor,precision-recall,0.8431,0.5429
+atcoder,history predictor,risk-coverage,0.7283,0.3567
+atcoder,history predictor,precision-recall,0.8467,0.5369
+atcoder,history predictor,risk-coverage,0.7373,0.3591
+atcoder,history predictor,precision-recall,0.8514,0.5321
+atcoder,history predictor,risk-coverage,0.7462,0.3625
+atcoder,history predictor,precision-recall,0.8592,0.5292
+atcoder,history predictor,risk-coverage,0.7556,0.3652
+atcoder,history predictor,precision-recall,0.8622,0.5236
+atcoder,history predictor,risk-coverage,0.7647,0.3663
+atcoder,history predictor,precision-recall,0.8692,0.5212
+atcoder,history predictor,risk-coverage,0.7746,0.3683
+atcoder,history predictor,precision-recall,0.8777,0.519
+atcoder,history predictor,risk-coverage,0.783,0.3716
+atcoder,history predictor,precision-recall,0.8843,0.5156
+atcoder,history predictor,risk-coverage,0.7924,0.3763
+atcoder,history predictor,precision-recall,0.8883,0.5107
+atcoder,history predictor,risk-coverage,0.8018,0.378
+atcoder,history predictor,precision-recall,0.8936,0.5074
+atcoder,history predictor,risk-coverage,0.8114,0.3826
+atcoder,history predictor,precision-recall,0.9007,0.5049
+atcoder,history predictor,risk-coverage,0.8197,0.3846
+atcoder,history predictor,precision-recall,0.9063,0.501
+atcoder,history predictor,risk-coverage,0.8289,0.3875
+atcoder,history predictor,precision-recall,0.9156,0.4995
+atcoder,history predictor,risk-coverage,0.8387,0.3916
+atcoder,history predictor,precision-recall,0.9189,0.4949
+atcoder,history predictor,risk-coverage,0.8479,0.3936
+atcoder,history predictor,precision-recall,0.9213,0.4886
+atcoder,history predictor,risk-coverage,0.8577,0.3987
+atcoder,history predictor,precision-recall,0.9248,0.4837
+atcoder,history predictor,risk-coverage,0.8681,0.4018
+atcoder,history predictor,precision-recall,0.9298,0.4801
+atcoder,history predictor,risk-coverage,0.8783,0.4057
+atcoder,history predictor,precision-recall,0.9366,0.477
+atcoder,history predictor,risk-coverage,0.8888,0.4109
+atcoder,history predictor,precision-recall,0.9434,0.4748
+atcoder,history predictor,risk-coverage,0.898,0.41
+atcoder,history predictor,precision-recall,0.9484,0.4717
+atcoder,history predictor,risk-coverage,0.908,0.4127
+atcoder,history predictor,precision-recall,0.9553,0.47
+atcoder,history predictor,risk-coverage,0.9185,0.418
+atcoder,history predictor,precision-recall,0.9625,0.4682
+atcoder,history predictor,risk-coverage,0.9274,0.4214
+atcoder,history predictor,precision-recall,0.9668,0.4647
+atcoder,history predictor,risk-coverage,0.9374,0.4259
+atcoder,history predictor,precision-recall,0.9692,0.4591
+atcoder,history predictor,risk-coverage,0.947,0.4286
+atcoder,history predictor,precision-recall,0.9728,0.4556
+atcoder,history predictor,risk-coverage,0.9568,0.431
+atcoder,history predictor,precision-recall,0.9822,0.4559
+atcoder,history predictor,risk-coverage,0.9679,0.4353
+atcoder,history predictor,precision-recall,0.9884,0.4536
+atcoder,history predictor,risk-coverage,0.9771,0.438
+atcoder,history predictor,precision-recall,0.9933,0.4506
+atcoder,history predictor,risk-coverage,0.9873,0.4426
+atcoder,history predictor,precision-recall,1.0,0.4492
+atcoder,history predictor,risk-coverage,1.0,0.4492
+atcoder,execution + structure,precision-recall,0.0017,1.0
+atcoder,execution + structure,risk-coverage,0.0006,0.0
+atcoder,execution + structure,precision-recall,0.0208,0.8285
+atcoder,execution + structure,risk-coverage,0.0081,0.4978
+atcoder,execution + structure,precision-recall,0.0357,0.7389
+atcoder,execution + structure,risk-coverage,0.0186,0.417
+atcoder,execution + structure,precision-recall,0.0559,0.7442
+atcoder,execution + structure,risk-coverage,0.0295,0.3689
+atcoder,execution + structure,precision-recall,0.0665,0.6996
+atcoder,execution + structure,risk-coverage,0.0397,0.3302
+atcoder,execution + structure,precision-recall,0.0839,0.7026
+atcoder,execution + structure,risk-coverage,0.049,0.3204
+atcoder,execution + structure,precision-recall,0.0992,0.7007
+atcoder,execution + structure,risk-coverage,0.0589,0.3156
+atcoder,execution + structure,precision-recall,0.1116,0.6777
+atcoder,execution + structure,risk-coverage,0.0687,0.3137
+atcoder,execution + structure,precision-recall,0.1222,0.6473
+atcoder,execution + structure,risk-coverage,0.0812,0.2797
+atcoder,execution + structure,precision-recall,0.138,0.653
+atcoder,execution + structure,risk-coverage,0.0941,0.2801
+atcoder,execution + structure,precision-recall,0.1529,0.653
+atcoder,execution + structure,risk-coverage,0.106,0.2711
+atcoder,execution + structure,precision-recall,0.1654,0.6456
+atcoder,execution + structure,risk-coverage,0.1173,0.2799
+atcoder,execution + structure,precision-recall,0.18,0.6427
+atcoder,execution + structure,risk-coverage,0.1273,0.2779
+atcoder,execution + structure,precision-recall,0.1905,0.638
+atcoder,execution + structure,risk-coverage,0.1378,0.2877
+atcoder,execution + structure,precision-recall,0.2012,0.6316
+atcoder,execution + structure,risk-coverage,0.1486,0.2773
+atcoder,execution + structure,precision-recall,0.2157,0.6363
+atcoder,execution + structure,risk-coverage,0.1578,0.2805
+atcoder,execution + structure,precision-recall,0.2262,0.6288
+atcoder,execution + structure,risk-coverage,0.1677,0.2838
+atcoder,execution + structure,precision-recall,0.2371,0.62
+atcoder,execution + structure,risk-coverage,0.1787,0.2811
+atcoder,execution + structure,precision-recall,0.2473,0.6116
+atcoder,execution + structure,risk-coverage,0.189,0.2894
+atcoder,execution + structure,precision-recall,0.2632,0.6178
+atcoder,execution + structure,risk-coverage,0.1997,0.2894
+atcoder,execution + structure,precision-recall,0.2757,0.6124
+atcoder,execution + structure,risk-coverage,0.2093,0.288
+atcoder,execution + structure,precision-recall,0.2861,0.6051
+atcoder,execution + structure,risk-coverage,0.2196,0.2889
+atcoder,execution + structure,precision-recall,0.2985,0.6029
+atcoder,execution + structure,risk-coverage,0.2287,0.2881
+atcoder,execution + structure,precision-recall,0.3044,0.5921
+atcoder,execution + structure,risk-coverage,0.2392,0.2917
+atcoder,execution + structure,precision-recall,0.3159,0.5912
+atcoder,execution + structure,risk-coverage,0.25,0.2952
+atcoder,execution + structure,precision-recall,0.329,0.5929
+atcoder,execution + structure,risk-coverage,0.2603,0.3024
+atcoder,execution + structure,precision-recall,0.3435,0.5953
+atcoder,execution + structure,risk-coverage,0.2679,0.3112
+atcoder,execution + structure,precision-recall,0.354,0.591
+atcoder,execution + structure,risk-coverage,0.2776,0.3113
+atcoder,execution + structure,precision-recall,0.3652,0.589
+atcoder,execution + structure,risk-coverage,0.2877,0.3158
+atcoder,execution + structure,precision-recall,0.3786,0.5858
+atcoder,execution + structure,risk-coverage,0.2975,0.3165
+atcoder,execution + structure,precision-recall,0.3915,0.5845
+atcoder,execution + structure,risk-coverage,0.308,0.317
+atcoder,execution + structure,precision-recall,0.4011,0.5794
+atcoder,execution + structure,risk-coverage,0.3165,0.3158
+atcoder,execution + structure,precision-recall,0.4115,0.5767
+atcoder,execution + structure,risk-coverage,0.3273,0.3144
+atcoder,execution + structure,precision-recall,0.4222,0.5752
+atcoder,execution + structure,risk-coverage,0.3352,0.3166
+atcoder,execution + structure,precision-recall,0.4351,0.5749
+atcoder,execution + structure,risk-coverage,0.3447,0.323
+atcoder,execution + structure,precision-recall,0.4496,0.5757
+atcoder,execution + structure,risk-coverage,0.3536,0.322
+atcoder,execution + structure,precision-recall,0.4613,0.5754
+atcoder,execution + structure,risk-coverage,0.3627,0.3245
+atcoder,execution + structure,precision-recall,0.4728,0.5748
+atcoder,execution + structure,risk-coverage,0.3737,0.3232
+atcoder,execution + structure,precision-recall,0.4927,0.583
+atcoder,execution + structure,risk-coverage,0.3833,0.3222
+atcoder,execution + structure,precision-recall,0.5068,0.585
+atcoder,execution + structure,risk-coverage,0.3928,0.3238
+atcoder,execution + structure,precision-recall,0.5133,0.5796
+atcoder,execution + structure,risk-coverage,0.4016,0.3311
+atcoder,execution + structure,precision-recall,0.52,0.5757
+atcoder,execution + structure,risk-coverage,0.4127,0.3303
+atcoder,execution + structure,precision-recall,0.5266,0.5702
+atcoder,execution + structure,risk-coverage,0.4228,0.3285
+atcoder,execution + structure,precision-recall,0.5343,0.5641
+atcoder,execution + structure,risk-coverage,0.4334,0.3322
+atcoder,execution + structure,precision-recall,0.5471,0.563
+atcoder,execution + structure,risk-coverage,0.4435,0.3374
+atcoder,execution + structure,precision-recall,0.5581,0.5616
+atcoder,execution + structure,risk-coverage,0.4541,0.3386
+atcoder,execution + structure,precision-recall,0.571,0.5627
+atcoder,execution + structure,risk-coverage,0.4641,0.3402
+atcoder,execution + structure,precision-recall,0.5753,0.557
+atcoder,execution + structure,risk-coverage,0.4741,0.3422
+atcoder,execution + structure,precision-recall,0.5806,0.5501
+atcoder,execution + structure,risk-coverage,0.4843,0.3468
+atcoder,execution + structure,precision-recall,0.5943,0.5517
+atcoder,execution + structure,risk-coverage,0.4947,0.3525
+atcoder,execution + structure,precision-recall,0.6062,0.551
+atcoder,execution + structure,risk-coverage,0.5058,0.3497
+atcoder,execution + structure,precision-recall,0.6118,0.5438
+atcoder,execution + structure,risk-coverage,0.5161,0.3531
+atcoder,execution + structure,precision-recall,0.6261,0.5453
+atcoder,execution + structure,risk-coverage,0.5259,0.3582
+atcoder,execution + structure,precision-recall,0.6388,0.5456
+atcoder,execution + structure,risk-coverage,0.536,0.3559
+atcoder,execution + structure,precision-recall,0.6485,0.5435
+atcoder,execution + structure,risk-coverage,0.5442,0.3541
+atcoder,execution + structure,precision-recall,0.6577,0.5411
+atcoder,execution + structure,risk-coverage,0.5536,0.3585
+atcoder,execution + structure,precision-recall,0.6668,0.5382
+atcoder,execution + structure,risk-coverage,0.5635,0.361
+atcoder,execution + structure,precision-recall,0.6794,0.5386
+atcoder,execution + structure,risk-coverage,0.5745,0.3641
+atcoder,execution + structure,precision-recall,0.6907,0.5376
+atcoder,execution + structure,risk-coverage,0.5851,0.3634
+atcoder,execution + structure,precision-recall,0.6965,0.5327
+atcoder,execution + structure,risk-coverage,0.5943,0.3628
+atcoder,execution + structure,precision-recall,0.7039,0.5284
+atcoder,execution + structure,risk-coverage,0.6022,0.363
+atcoder,execution + structure,precision-recall,0.7168,0.5303
+atcoder,execution + structure,risk-coverage,0.6109,0.3626
+atcoder,execution + structure,precision-recall,0.725,0.5281
+atcoder,execution + structure,risk-coverage,0.6204,0.3673
+atcoder,execution + structure,precision-recall,0.7311,0.5244
+atcoder,execution + structure,risk-coverage,0.6306,0.3756
+atcoder,execution + structure,precision-recall,0.738,0.5202
+atcoder,execution + structure,risk-coverage,0.6399,0.3782
+atcoder,execution + structure,precision-recall,0.7466,0.5188
+atcoder,execution + structure,risk-coverage,0.6492,0.3808
+atcoder,execution + structure,precision-recall,0.7521,0.5156
+atcoder,execution + structure,risk-coverage,0.6601,0.3844
+atcoder,execution + structure,precision-recall,0.7637,0.516
+atcoder,execution + structure,risk-coverage,0.6703,0.3872
+atcoder,execution + structure,precision-recall,0.7709,0.5147
+atcoder,execution + structure,risk-coverage,0.6795,0.389
+atcoder,execution + structure,precision-recall,0.7775,0.511
+atcoder,execution + structure,risk-coverage,0.689,0.3904
+atcoder,execution + structure,precision-recall,0.7826,0.508
+atcoder,execution + structure,risk-coverage,0.6992,0.3909
+atcoder,execution + structure,precision-recall,0.7904,0.5054
+atcoder,execution + structure,risk-coverage,0.7096,0.3933
+atcoder,execution + structure,precision-recall,0.7978,0.5031
+atcoder,execution + structure,risk-coverage,0.7215,0.3952
+atcoder,execution + structure,precision-recall,0.8077,0.5022
+atcoder,execution + structure,risk-coverage,0.7309,0.397
+atcoder,execution + structure,precision-recall,0.8144,0.4997
+atcoder,execution + structure,risk-coverage,0.7408,0.3981
+atcoder,execution + structure,precision-recall,0.8248,0.5008
+atcoder,execution + structure,risk-coverage,0.7508,0.4015
+atcoder,execution + structure,precision-recall,0.8357,0.5005
+atcoder,execution + structure,risk-coverage,0.76,0.4043
+atcoder,execution + structure,precision-recall,0.8447,0.4987
+atcoder,execution + structure,risk-coverage,0.7691,0.4063
+atcoder,execution + structure,precision-recall,0.8533,0.497
+atcoder,execution + structure,risk-coverage,0.7776,0.4052
+atcoder,execution + structure,precision-recall,0.8587,0.4943
+atcoder,execution + structure,risk-coverage,0.7876,0.4071
+atcoder,execution + structure,precision-recall,0.8658,0.4918
+atcoder,execution + structure,risk-coverage,0.7978,0.4078
+atcoder,execution + structure,precision-recall,0.8713,0.4891
+atcoder,execution + structure,risk-coverage,0.8087,0.4093
+atcoder,execution + structure,precision-recall,0.8782,0.4864
+atcoder,execution + structure,risk-coverage,0.8183,0.4131
+atcoder,execution + structure,precision-recall,0.8882,0.4857
+atcoder,execution + structure,risk-coverage,0.8282,0.4138
+atcoder,execution + structure,precision-recall,0.8941,0.4825
+atcoder,execution + structure,risk-coverage,0.8384,0.4146
+atcoder,execution + structure,precision-recall,0.9015,0.4808
+atcoder,execution + structure,risk-coverage,0.8478,0.4156
+atcoder,execution + structure,precision-recall,0.9083,0.4792
+atcoder,execution + structure,risk-coverage,0.8569,0.4187
+atcoder,execution + structure,precision-recall,0.9118,0.475
+atcoder,execution + structure,risk-coverage,0.8659,0.4199
+atcoder,execution + structure,precision-recall,0.9212,0.4742
+atcoder,execution + structure,risk-coverage,0.8742,0.4213
+atcoder,execution + structure,precision-recall,0.9269,0.4717
+atcoder,execution + structure,risk-coverage,0.8849,0.4236
+atcoder,execution + structure,precision-recall,0.936,0.4703
+atcoder,execution + structure,risk-coverage,0.8948,0.4252
+atcoder,execution + structure,precision-recall,0.9413,0.4667
+atcoder,execution + structure,risk-coverage,0.9051,0.4278
+atcoder,execution + structure,precision-recall,0.9494,0.4642
+atcoder,execution + structure,risk-coverage,0.9152,0.4308
+atcoder,execution + structure,precision-recall,0.952,0.4592
+atcoder,execution + structure,risk-coverage,0.926,0.4309
+atcoder,execution + structure,precision-recall,0.9587,0.4575
+atcoder,execution + structure,risk-coverage,0.9364,0.4321
+atcoder,execution + structure,precision-recall,0.965,0.4558
+atcoder,execution + structure,risk-coverage,0.9463,0.4348
+atcoder,execution + structure,precision-recall,0.9708,0.4541
+atcoder,execution + structure,risk-coverage,0.9573,0.438
+atcoder,execution + structure,precision-recall,0.9758,0.4516
+atcoder,execution + structure,risk-coverage,0.9663,0.4389
+atcoder,execution + structure,precision-recall,0.9828,0.4498
+atcoder,execution + structure,risk-coverage,0.9783,0.4428
+atcoder,execution + structure,precision-recall,0.991,0.4488
+atcoder,execution + structure,risk-coverage,0.9887,0.4449
+atcoder,execution + structure,precision-recall,1.0,0.4492
+atcoder,execution + structure,risk-coverage,1.0,0.4492
+atcoder,history only,precision-recall,0.0014,1.0
+atcoder,history only,risk-coverage,0.001,0.0
+atcoder,history only,precision-recall,0.0147,0.7635
+atcoder,history only,risk-coverage,0.0114,0.0309
+atcoder,history only,precision-recall,0.0337,0.8061
+atcoder,history only,risk-coverage,0.0212,0.167
+atcoder,history only,precision-recall,0.0514,0.7814
+atcoder,history only,risk-coverage,0.0311,0.209
+atcoder,history only,precision-recall,0.0645,0.7487
+atcoder,history only,risk-coverage,0.0416,0.1858
+atcoder,history only,precision-recall,0.083,0.7518
+atcoder,history only,risk-coverage,0.0519,0.1958
+atcoder,history only,precision-recall,0.0939,0.7335
+atcoder,history only,risk-coverage,0.0631,0.198
+atcoder,history only,precision-recall,0.1122,0.7367
+atcoder,history only,risk-coverage,0.0736,0.2199
+atcoder,history only,precision-recall,0.1306,0.7472
+atcoder,history only,risk-coverage,0.0857,0.2024
+atcoder,history only,precision-recall,0.1469,0.7451
+atcoder,history only,risk-coverage,0.0965,0.1992
+atcoder,history only,precision-recall,0.162,0.7407
+atcoder,history only,risk-coverage,0.1064,0.2108
+atcoder,history only,precision-recall,0.1804,0.7546
+atcoder,history only,risk-coverage,0.117,0.2212
+atcoder,history only,precision-recall,0.1941,0.7458
+atcoder,history only,risk-coverage,0.128,0.237
+atcoder,history only,precision-recall,0.2091,0.7416
+atcoder,history only,risk-coverage,0.138,0.2413
+atcoder,history only,precision-recall,0.2279,0.7479
+atcoder,history only,risk-coverage,0.1493,0.2472
+atcoder,history only,precision-recall,0.2417,0.7464
+atcoder,history only,risk-coverage,0.1588,0.2571
+atcoder,history only,precision-recall,0.2554,0.7435
+atcoder,history only,risk-coverage,0.1708,0.2515
+atcoder,history only,precision-recall,0.2673,0.7367
+atcoder,history only,risk-coverage,0.181,0.2551
+atcoder,history only,precision-recall,0.2774,0.726
+atcoder,history only,risk-coverage,0.1926,0.2534
+atcoder,history only,precision-recall,0.2911,0.719
+atcoder,history only,risk-coverage,0.2023,0.2613
+atcoder,history only,precision-recall,0.3024,0.7114
+atcoder,history only,risk-coverage,0.2107,0.268
+atcoder,history only,precision-recall,0.3149,0.7094
+atcoder,history only,risk-coverage,0.2204,0.2635
+atcoder,history only,precision-recall,0.3274,0.7072
+atcoder,history only,risk-coverage,0.2306,0.258
+atcoder,history only,precision-recall,0.34,0.7051
+atcoder,history only,risk-coverage,0.2397,0.2683
+atcoder,history only,precision-recall,0.3532,0.7053
+atcoder,history only,risk-coverage,0.2516,0.2671
+atcoder,history only,precision-recall,0.3634,0.6977
+atcoder,history only,risk-coverage,0.2627,0.2761
+atcoder,history only,precision-recall,0.3766,0.6974
+atcoder,history only,risk-coverage,0.2731,0.2781
+atcoder,history only,precision-recall,0.3872,0.6907
+atcoder,history only,risk-coverage,0.2831,0.2748
+atcoder,history only,precision-recall,0.4015,0.69
+atcoder,history only,risk-coverage,0.2931,0.2762
+atcoder,history only,precision-recall,0.4111,0.6828
+atcoder,history only,risk-coverage,0.3035,0.2756
+atcoder,history only,precision-recall,0.4233,0.6825
+atcoder,history only,risk-coverage,0.3158,0.2693
+atcoder,history only,precision-recall,0.4362,0.6788
+atcoder,history only,risk-coverage,0.326,0.2768
+atcoder,history only,precision-recall,0.4497,0.6749
+atcoder,history only,risk-coverage,0.3381,0.2841
+atcoder,history only,precision-recall,0.4595,0.6669
+atcoder,history only,risk-coverage,0.3486,0.2846
+atcoder,history only,precision-recall,0.4694,0.6611
+atcoder,history only,risk-coverage,0.3585,0.285
+atcoder,history only,precision-recall,0.4812,0.6575
+atcoder,history only,risk-coverage,0.3669,0.2882
+atcoder,history only,precision-recall,0.4886,0.6523
+atcoder,history only,risk-coverage,0.379,0.2965
+atcoder,history only,precision-recall,0.4977,0.6462
+atcoder,history only,risk-coverage,0.3898,0.2996
+atcoder,history only,precision-recall,0.5105,0.645
+atcoder,history only,risk-coverage,0.4019,0.3005
+atcoder,history only,precision-recall,0.5214,0.6429
+atcoder,history only,risk-coverage,0.4127,0.3001
+atcoder,history only,precision-recall,0.5274,0.6334
+atcoder,history only,risk-coverage,0.4229,0.3026
+atcoder,history only,precision-recall,0.5402,0.6319
+atcoder,history only,risk-coverage,0.4315,0.3078
+atcoder,history only,precision-recall,0.5509,0.6275
+atcoder,history only,risk-coverage,0.4432,0.3068
+atcoder,history only,precision-recall,0.5636,0.6269
+atcoder,history only,risk-coverage,0.4548,0.3049
+atcoder,history only,precision-recall,0.5755,0.625
+atcoder,history only,risk-coverage,0.4646,0.307
+atcoder,history only,precision-recall,0.585,0.6201
+atcoder,history only,risk-coverage,0.4752,0.3091
+atcoder,history only,precision-recall,0.5906,0.6127
+atcoder,history only,risk-coverage,0.4856,0.3087
+atcoder,history only,precision-recall,0.5977,0.6075
+atcoder,history only,risk-coverage,0.4964,0.3111
+atcoder,history only,precision-recall,0.6099,0.6049
+atcoder,history only,risk-coverage,0.5063,0.3131
+atcoder,history only,precision-recall,0.6188,0.6002
+atcoder,history only,risk-coverage,0.5166,0.315
+atcoder,history only,precision-recall,0.629,0.5982
+atcoder,history only,risk-coverage,0.5277,0.3158
+atcoder,history only,precision-recall,0.6377,0.5925
+atcoder,history only,risk-coverage,0.5369,0.3189
+atcoder,history only,precision-recall,0.6471,0.5887
+atcoder,history only,risk-coverage,0.5471,0.3202
+atcoder,history only,precision-recall,0.6562,0.5853
+atcoder,history only,risk-coverage,0.558,0.3238
+atcoder,history only,precision-recall,0.6663,0.5818
+atcoder,history only,risk-coverage,0.567,0.3243
+atcoder,history only,precision-recall,0.673,0.576
+atcoder,history only,risk-coverage,0.5762,0.3235
+atcoder,history only,precision-recall,0.6824,0.5726
+atcoder,history only,risk-coverage,0.5864,0.3251
+atcoder,history only,precision-recall,0.6912,0.5695
+atcoder,history only,risk-coverage,0.5962,0.3288
+atcoder,history only,precision-recall,0.6973,0.5625
+atcoder,history only,risk-coverage,0.6057,0.3331
+atcoder,history only,precision-recall,0.7044,0.5565
+atcoder,history only,risk-coverage,0.616,0.3353
+atcoder,history only,precision-recall,0.7151,0.5566
+atcoder,history only,risk-coverage,0.626,0.3391
+atcoder,history only,precision-recall,0.7243,0.554
+atcoder,history only,risk-coverage,0.6357,0.3382
+atcoder,history only,precision-recall,0.7312,0.5491
+atcoder,history only,risk-coverage,0.6445,0.3411
+atcoder,history only,precision-recall,0.74,0.5447
+atcoder,history only,risk-coverage,0.654,0.345
+atcoder,history only,precision-recall,0.7498,0.5424
+atcoder,history only,risk-coverage,0.6636,0.3462
+atcoder,history only,precision-recall,0.7645,0.5425
+atcoder,history only,risk-coverage,0.6713,0.3472
+atcoder,history only,precision-recall,0.7725,0.541
+atcoder,history only,risk-coverage,0.6811,0.3499
+atcoder,history only,precision-recall,0.7792,0.5373
+atcoder,history only,risk-coverage,0.6905,0.3516
+atcoder,history only,precision-recall,0.7861,0.5335
+atcoder,history only,risk-coverage,0.7007,0.3528
+atcoder,history only,precision-recall,0.7991,0.5325
+atcoder,history only,risk-coverage,0.7114,0.356
+atcoder,history only,precision-recall,0.8107,0.5322
+atcoder,history only,risk-coverage,0.7214,0.3591
+atcoder,history only,precision-recall,0.8138,0.5248
+atcoder,history only,risk-coverage,0.7296,0.3626
+atcoder,history only,precision-recall,0.8198,0.5209
+atcoder,history only,risk-coverage,0.7386,0.3639
+atcoder,history only,precision-recall,0.8269,0.518
+atcoder,history only,risk-coverage,0.7482,0.3679
+atcoder,history only,precision-recall,0.8309,0.5135
+atcoder,history only,risk-coverage,0.7575,0.3697
+atcoder,history only,precision-recall,0.8386,0.5109
+atcoder,history only,risk-coverage,0.7661,0.3733
+atcoder,history only,precision-recall,0.8504,0.5104
+atcoder,history only,risk-coverage,0.775,0.3748
+atcoder,history only,precision-recall,0.8568,0.5062
+atcoder,history only,risk-coverage,0.7834,0.3784
+atcoder,history only,precision-recall,0.8675,0.5065
+atcoder,history only,risk-coverage,0.7921,0.3814
+atcoder,history only,precision-recall,0.8707,0.5017
+atcoder,history only,risk-coverage,0.8006,0.3844
+atcoder,history only,precision-recall,0.8742,0.4975
+atcoder,history only,risk-coverage,0.8091,0.3873
+atcoder,history only,precision-recall,0.8823,0.4968
+atcoder,history only,risk-coverage,0.8182,0.3892
+atcoder,history only,precision-recall,0.8913,0.4959
+atcoder,history only,risk-coverage,0.8283,0.3918
+atcoder,history only,precision-recall,0.8972,0.4921
+atcoder,history only,risk-coverage,0.837,0.3932
+atcoder,history only,precision-recall,0.9044,0.4899
+atcoder,history only,risk-coverage,0.8457,0.3955
+atcoder,history only,precision-recall,0.9091,0.4855
+atcoder,history only,risk-coverage,0.8546,0.3986
+atcoder,history only,precision-recall,0.9178,0.4846
+atcoder,history only,risk-coverage,0.8631,0.4018
+atcoder,history only,precision-recall,0.9259,0.4824
+atcoder,history only,risk-coverage,0.8733,0.4068
+atcoder,history only,precision-recall,0.9325,0.4803
+atcoder,history only,risk-coverage,0.8831,0.4099
+atcoder,history only,precision-recall,0.9424,0.4794
+atcoder,history only,risk-coverage,0.8926,0.4124
+atcoder,history only,precision-recall,0.9501,0.4776
+atcoder,history only,risk-coverage,0.9017,0.4174
+atcoder,history only,precision-recall,0.9572,0.4759
+atcoder,history only,risk-coverage,0.9114,0.4204
+atcoder,history only,precision-recall,0.9614,0.4723
+atcoder,history only,risk-coverage,0.9215,0.4238
+atcoder,history only,precision-recall,0.964,0.4674
+atcoder,history only,risk-coverage,0.9316,0.4281
+atcoder,history only,precision-recall,0.9722,0.4661
+atcoder,history only,risk-coverage,0.9425,0.4318
+atcoder,history only,precision-recall,0.9774,0.463
+atcoder,history only,risk-coverage,0.9504,0.4334
+atcoder,history only,precision-recall,0.9828,0.4606
+atcoder,history only,risk-coverage,0.9613,0.4371
+atcoder,history only,precision-recall,0.9855,0.4569
+atcoder,history only,risk-coverage,0.9705,0.4391
+atcoder,history only,precision-recall,0.9921,0.4553
+atcoder,history only,risk-coverage,0.9812,0.4423
+atcoder,history only,precision-recall,0.9992,0.454
+atcoder,history only,risk-coverage,0.9913,0.4464
+atcoder,history only,precision-recall,1.0,0.4492
+atcoder,history only,risk-coverage,1.0,0.4492
+atcoder,"fine-tuned, code only",precision-recall,0.0014,1.0
+atcoder,"fine-tuned, code only",risk-coverage,0.0004,1.0
+atcoder,"fine-tuned, code only",precision-recall,0.0222,0.8718
+atcoder,"fine-tuned, code only",risk-coverage,0.0107,0.2815
+atcoder,"fine-tuned, code only",precision-recall,0.0393,0.8139
+atcoder,"fine-tuned, code only",risk-coverage,0.021,0.305
+atcoder,"fine-tuned, code only",precision-recall,0.058,0.8201
+atcoder,"fine-tuned, code only",risk-coverage,0.031,0.2829
+atcoder,"fine-tuned, code only",precision-recall,0.0666,0.7558
+atcoder,"fine-tuned, code only",risk-coverage,0.042,0.254
+atcoder,"fine-tuned, code only",precision-recall,0.0806,0.7454
+atcoder,"fine-tuned, code only",risk-coverage,0.054,0.2674
+atcoder,"fine-tuned, code only",precision-recall,0.093,0.7227
+atcoder,"fine-tuned, code only",risk-coverage,0.0652,0.2538
+atcoder,"fine-tuned, code only",precision-recall,0.1078,0.7147
+atcoder,"fine-tuned, code only",risk-coverage,0.0769,0.2404
+atcoder,"fine-tuned, code only",precision-recall,0.1234,0.7152
+atcoder,"fine-tuned, code only",risk-coverage,0.0883,0.2436
+atcoder,"fine-tuned, code only",precision-recall,0.1415,0.7204
+atcoder,"fine-tuned, code only",risk-coverage,0.0989,0.2401
+atcoder,"fine-tuned, code only",precision-recall,0.1528,0.7023
+atcoder,"fine-tuned, code only",risk-coverage,0.1078,0.2449
+atcoder,"fine-tuned, code only",precision-recall,0.1651,0.6867
+atcoder,"fine-tuned, code only",risk-coverage,0.1174,0.2478
+atcoder,"fine-tuned, code only",precision-recall,0.1834,0.6968
+atcoder,"fine-tuned, code only",risk-coverage,0.128,0.2605
+atcoder,"fine-tuned, code only",precision-recall,0.1972,0.6902
+atcoder,"fine-tuned, code only",risk-coverage,0.1384,0.2638
+atcoder,"fine-tuned, code only",precision-recall,0.2118,0.6931
+atcoder,"fine-tuned, code only",risk-coverage,0.1485,0.2606
+atcoder,"fine-tuned, code only",precision-recall,0.2271,0.6953
+atcoder,"fine-tuned, code only",risk-coverage,0.1591,0.2639
+atcoder,"fine-tuned, code only",precision-recall,0.2394,0.6933
+atcoder,"fine-tuned, code only",risk-coverage,0.1689,0.2677
+atcoder,"fine-tuned, code only",precision-recall,0.2522,0.687
+atcoder,"fine-tuned, code only",risk-coverage,0.1806,0.2618
+atcoder,"fine-tuned, code only",precision-recall,0.2681,0.6888
+atcoder,"fine-tuned, code only",risk-coverage,0.1908,0.2738
+atcoder,"fine-tuned, code only",precision-recall,0.2812,0.686
+atcoder,"fine-tuned, code only",risk-coverage,0.2012,0.2704
+atcoder,"fine-tuned, code only",precision-recall,0.2876,0.6685
+atcoder,"fine-tuned, code only",risk-coverage,0.213,0.2626
+atcoder,"fine-tuned, code only",precision-recall,0.2954,0.6557
+atcoder,"fine-tuned, code only",risk-coverage,0.224,0.2671
+atcoder,"fine-tuned, code only",precision-recall,0.3136,0.6621
+atcoder,"fine-tuned, code only",risk-coverage,0.2334,0.2731
+atcoder,"fine-tuned, code only",precision-recall,0.3223,0.6484
+atcoder,"fine-tuned, code only",risk-coverage,0.245,0.2772
+atcoder,"fine-tuned, code only",precision-recall,0.3357,0.6464
+atcoder,"fine-tuned, code only",risk-coverage,0.2547,0.2849
+atcoder,"fine-tuned, code only",precision-recall,0.3513,0.6511
+atcoder,"fine-tuned, code only",risk-coverage,0.2653,0.2884
+atcoder,"fine-tuned, code only",precision-recall,0.3646,0.6486
+atcoder,"fine-tuned, code only",risk-coverage,0.2754,0.2962
+atcoder,"fine-tuned, code only",precision-recall,0.3734,0.6434
+atcoder,"fine-tuned, code only",risk-coverage,0.2851,0.303
+atcoder,"fine-tuned, code only",precision-recall,0.3842,0.6364
+atcoder,"fine-tuned, code only",risk-coverage,0.2952,0.2999
+atcoder,"fine-tuned, code only",precision-recall,0.3949,0.6333
+atcoder,"fine-tuned, code only",risk-coverage,0.3062,0.3003
+atcoder,"fine-tuned, code only",precision-recall,0.4081,0.6334
+atcoder,"fine-tuned, code only",risk-coverage,0.3176,0.3067
+atcoder,"fine-tuned, code only",precision-recall,0.4189,0.6272
+atcoder,"fine-tuned, code only",risk-coverage,0.328,0.3075
+atcoder,"fine-tuned, code only",precision-recall,0.4285,0.6225
+atcoder,"fine-tuned, code only",risk-coverage,0.3393,0.3031
+atcoder,"fine-tuned, code only",precision-recall,0.4401,0.6212
+atcoder,"fine-tuned, code only",risk-coverage,0.3497,0.3045
+atcoder,"fine-tuned, code only",precision-recall,0.4536,0.6211
+atcoder,"fine-tuned, code only",risk-coverage,0.3598,0.3116
+atcoder,"fine-tuned, code only",precision-recall,0.4613,0.6146
+atcoder,"fine-tuned, code only",risk-coverage,0.3711,0.3117
+atcoder,"fine-tuned, code only",precision-recall,0.477,0.6152
+atcoder,"fine-tuned, code only",risk-coverage,0.381,0.3136
+atcoder,"fine-tuned, code only",precision-recall,0.4869,0.6099
+atcoder,"fine-tuned, code only",risk-coverage,0.3909,0.3138
+atcoder,"fine-tuned, code only",precision-recall,0.4949,0.6043
+atcoder,"fine-tuned, code only",risk-coverage,0.4015,0.3096
+atcoder,"fine-tuned, code only",precision-recall,0.5085,0.6059
+atcoder,"fine-tuned, code only",risk-coverage,0.4113,0.31
+atcoder,"fine-tuned, code only",precision-recall,0.5175,0.6033
+atcoder,"fine-tuned, code only",risk-coverage,0.4214,0.315
+atcoder,"fine-tuned, code only",precision-recall,0.5303,0.6022
+atcoder,"fine-tuned, code only",risk-coverage,0.4313,0.3148
+atcoder,"fine-tuned, code only",precision-recall,0.545,0.6029
+atcoder,"fine-tuned, code only",risk-coverage,0.4407,0.3196
+atcoder,"fine-tuned, code only",precision-recall,0.5537,0.597
+atcoder,"fine-tuned, code only",risk-coverage,0.4497,0.3203
+atcoder,"fine-tuned, code only",precision-recall,0.5628,0.5945
+atcoder,"fine-tuned, code only",risk-coverage,0.4591,0.3222
+atcoder,"fine-tuned, code only",precision-recall,0.5756,0.5937
+atcoder,"fine-tuned, code only",risk-coverage,0.4686,0.3259
+atcoder,"fine-tuned, code only",precision-recall,0.5802,0.585
+atcoder,"fine-tuned, code only",risk-coverage,0.4775,0.3258
+atcoder,"fine-tuned, code only",precision-recall,0.591,0.5839
+atcoder,"fine-tuned, code only",risk-coverage,0.4875,0.33
+atcoder,"fine-tuned, code only",precision-recall,0.6012,0.5813
+atcoder,"fine-tuned, code only",risk-coverage,0.4966,0.3284
+atcoder,"fine-tuned, code only",precision-recall,0.6074,0.5758
+atcoder,"fine-tuned, code only",risk-coverage,0.507,0.3308
+atcoder,"fine-tuned, code only",precision-recall,0.6191,0.5753
+atcoder,"fine-tuned, code only",risk-coverage,0.5166,0.3312
+atcoder,"fine-tuned, code only",precision-recall,0.6265,0.5709
+atcoder,"fine-tuned, code only",risk-coverage,0.5261,0.3351
+atcoder,"fine-tuned, code only",precision-recall,0.6369,0.5683
+atcoder,"fine-tuned, code only",risk-coverage,0.5354,0.3346
+atcoder,"fine-tuned, code only",precision-recall,0.6419,0.5626
+atcoder,"fine-tuned, code only",risk-coverage,0.5454,0.3369
+atcoder,"fine-tuned, code only",precision-recall,0.6537,0.562
+atcoder,"fine-tuned, code only",risk-coverage,0.5545,0.3401
+atcoder,"fine-tuned, code only",precision-recall,0.6601,0.5579
+atcoder,"fine-tuned, code only",risk-coverage,0.5645,0.3377
+atcoder,"fine-tuned, code only",precision-recall,0.6707,0.5569
+atcoder,"fine-tuned, code only",risk-coverage,0.5748,0.3417
+atcoder,"fine-tuned, code only",precision-recall,0.6793,0.5545
+atcoder,"fine-tuned, code only",risk-coverage,0.5834,0.3436
+atcoder,"fine-tuned, code only",precision-recall,0.6864,0.5512
+atcoder,"fine-tuned, code only",risk-coverage,0.594,0.3441
+atcoder,"fine-tuned, code only",precision-recall,0.6978,0.5511
+atcoder,"fine-tuned, code only",risk-coverage,0.6045,0.349
+atcoder,"fine-tuned, code only",precision-recall,0.7045,0.5469
+atcoder,"fine-tuned, code only",risk-coverage,0.6147,0.3525
+atcoder,"fine-tuned, code only",precision-recall,0.7161,0.5464
+atcoder,"fine-tuned, code only",risk-coverage,0.6231,0.3543
+atcoder,"fine-tuned, code only",precision-recall,0.7233,0.5428
+atcoder,"fine-tuned, code only",risk-coverage,0.6321,0.3589
+atcoder,"fine-tuned, code only",precision-recall,0.727,0.5361
+atcoder,"fine-tuned, code only",risk-coverage,0.6414,0.3593
+atcoder,"fine-tuned, code only",precision-recall,0.734,0.5326
+atcoder,"fine-tuned, code only",risk-coverage,0.6517,0.3605
+atcoder,"fine-tuned, code only",precision-recall,0.7425,0.5303
+atcoder,"fine-tuned, code only",risk-coverage,0.6629,0.365
+atcoder,"fine-tuned, code only",precision-recall,0.7504,0.5265
+atcoder,"fine-tuned, code only",risk-coverage,0.672,0.3652
+atcoder,"fine-tuned, code only",precision-recall,0.763,0.527
+atcoder,"fine-tuned, code only",risk-coverage,0.6818,0.3689
+atcoder,"fine-tuned, code only",precision-recall,0.7711,0.5242
+atcoder,"fine-tuned, code only",risk-coverage,0.6907,0.3716
+atcoder,"fine-tuned, code only",precision-recall,0.7754,0.5183
+atcoder,"fine-tuned, code only",risk-coverage,0.7,0.3729
+atcoder,"fine-tuned, code only",precision-recall,0.7832,0.5155
+atcoder,"fine-tuned, code only",risk-coverage,0.7106,0.3741
+atcoder,"fine-tuned, code only",precision-recall,0.7953,0.5149
+atcoder,"fine-tuned, code only",risk-coverage,0.7199,0.3776
+atcoder,"fine-tuned, code only",precision-recall,0.8029,0.5117
+atcoder,"fine-tuned, code only",risk-coverage,0.7288,0.3795
+atcoder,"fine-tuned, code only",precision-recall,0.8077,0.5075
+atcoder,"fine-tuned, code only",risk-coverage,0.7393,0.3807
+atcoder,"fine-tuned, code only",precision-recall,0.8184,0.5073
+atcoder,"fine-tuned, code only",risk-coverage,0.7475,0.3818
+atcoder,"fine-tuned, code only",precision-recall,0.8297,0.5072
+atcoder,"fine-tuned, code only",risk-coverage,0.7576,0.3846
+atcoder,"fine-tuned, code only",precision-recall,0.8385,0.5053
+atcoder,"fine-tuned, code only",risk-coverage,0.7667,0.3892
+atcoder,"fine-tuned, code only",precision-recall,0.8488,0.505
+atcoder,"fine-tuned, code only",risk-coverage,0.7768,0.3919
+atcoder,"fine-tuned, code only",precision-recall,0.8581,0.5028
+atcoder,"fine-tuned, code only",risk-coverage,0.7873,0.3917
+atcoder,"fine-tuned, code only",precision-recall,0.8668,0.5018
+atcoder,"fine-tuned, code only",risk-coverage,0.7977,0.3968
+atcoder,"fine-tuned, code only",precision-recall,0.8755,0.4997
+atcoder,"fine-tuned, code only",risk-coverage,0.8068,0.3967
+atcoder,"fine-tuned, code only",precision-recall,0.8789,0.4942
+atcoder,"fine-tuned, code only",risk-coverage,0.8159,0.3957
+atcoder,"fine-tuned, code only",precision-recall,0.8837,0.4905
+atcoder,"fine-tuned, code only",risk-coverage,0.8252,0.3984
+atcoder,"fine-tuned, code only",precision-recall,0.8947,0.4905
+atcoder,"fine-tuned, code only",risk-coverage,0.8351,0.4022
+atcoder,"fine-tuned, code only",precision-recall,0.8993,0.4861
+atcoder,"fine-tuned, code only",risk-coverage,0.8449,0.4044
+atcoder,"fine-tuned, code only",precision-recall,0.9065,0.4842
+atcoder,"fine-tuned, code only",risk-coverage,0.8533,0.4069
+atcoder,"fine-tuned, code only",precision-recall,0.9138,0.4821
+atcoder,"fine-tuned, code only",risk-coverage,0.8627,0.4104
+atcoder,"fine-tuned, code only",precision-recall,0.9187,0.479
+atcoder,"fine-tuned, code only",risk-coverage,0.8717,0.4137
+atcoder,"fine-tuned, code only",precision-recall,0.9258,0.4769
+atcoder,"fine-tuned, code only",risk-coverage,0.8818,0.416
+atcoder,"fine-tuned, code only",precision-recall,0.9352,0.476
+atcoder,"fine-tuned, code only",risk-coverage,0.892,0.4204
+atcoder,"fine-tuned, code only",precision-recall,0.9412,0.4739
+atcoder,"fine-tuned, code only",risk-coverage,0.9023,0.4218
+atcoder,"fine-tuned, code only",precision-recall,0.9471,0.4721
+atcoder,"fine-tuned, code only",risk-coverage,0.9118,0.4229
+atcoder,"fine-tuned, code only",precision-recall,0.9521,0.4691
+atcoder,"fine-tuned, code only",risk-coverage,0.9225,0.4268
+atcoder,"fine-tuned, code only",precision-recall,0.9588,0.4666
+atcoder,"fine-tuned, code only",risk-coverage,0.9322,0.4299
+atcoder,"fine-tuned, code only",precision-recall,0.9632,0.4628
+atcoder,"fine-tuned, code only",risk-coverage,0.9422,0.4324
+atcoder,"fine-tuned, code only",precision-recall,0.9679,0.4596
+atcoder,"fine-tuned, code only",risk-coverage,0.9514,0.4341
+atcoder,"fine-tuned, code only",precision-recall,0.9762,0.4577
+atcoder,"fine-tuned, code only",risk-coverage,0.9604,0.4365
+atcoder,"fine-tuned, code only",precision-recall,0.9805,0.4545
+atcoder,"fine-tuned, code only",risk-coverage,0.9682,0.437
+atcoder,"fine-tuned, code only",precision-recall,0.9858,0.4523
+atcoder,"fine-tuned, code only",risk-coverage,0.9783,0.4411
+atcoder,"fine-tuned, code only",precision-recall,0.9933,0.451
+atcoder,"fine-tuned, code only",risk-coverage,0.9886,0.4443
+atcoder,"fine-tuned, code only",precision-recall,1.0,0.4492
+atcoder,"fine-tuned, code only",risk-coverage,1.0,0.4492
+atcoder,"fine-tuned, statement + code",precision-recall,0.0017,1.0
+atcoder,"fine-tuned, statement + code",risk-coverage,0.0009,0.0
+atcoder,"fine-tuned, statement + code",precision-recall,0.019,0.818
+atcoder,"fine-tuned, statement + code",risk-coverage,0.0107,0.1923
+atcoder,"fine-tuned, statement + code",precision-recall,0.0397,0.8527
+atcoder,"fine-tuned, statement + code",risk-coverage,0.0188,0.325
+atcoder,"fine-tuned, statement + code",precision-recall,0.0593,0.8417
+atcoder,"fine-tuned, statement + code",risk-coverage,0.0285,0.3168
+atcoder,"fine-tuned, statement + code",precision-recall,0.0759,0.818
+atcoder,"fine-tuned, statement + code",risk-coverage,0.0407,0.2631
+atcoder,"fine-tuned, statement + code",precision-recall,0.0889,0.7868
+atcoder,"fine-tuned, statement + code",risk-coverage,0.0544,0.2254
+atcoder,"fine-tuned, statement + code",precision-recall,0.1019,0.7711
+atcoder,"fine-tuned, statement + code",risk-coverage,0.067,0.2218
+atcoder,"fine-tuned, statement + code",precision-recall,0.1148,0.7459
+atcoder,"fine-tuned, statement + code",risk-coverage,0.0773,0.2369
+atcoder,"fine-tuned, statement + code",precision-recall,0.1255,0.7176
+atcoder,"fine-tuned, statement + code",risk-coverage,0.0876,0.2341
+atcoder,"fine-tuned, statement + code",precision-recall,0.1402,0.7199
+atcoder,"fine-tuned, statement + code",risk-coverage,0.0981,0.2352
+atcoder,"fine-tuned, statement + code",precision-recall,0.1551,0.7123
+atcoder,"fine-tuned, statement + code",risk-coverage,0.1098,0.2398
+atcoder,"fine-tuned, statement + code",precision-recall,0.1605,0.6686
+atcoder,"fine-tuned, statement + code",risk-coverage,0.1207,0.2416
+atcoder,"fine-tuned, statement + code",precision-recall,0.1731,0.6647
+atcoder,"fine-tuned, statement + code",risk-coverage,0.1313,0.2442
+atcoder,"fine-tuned, statement + code",precision-recall,0.1833,0.6562
+atcoder,"fine-tuned, statement + code",risk-coverage,0.1427,0.2354
+atcoder,"fine-tuned, statement + code",precision-recall,0.1972,0.6495
+atcoder,"fine-tuned, statement + code",risk-coverage,0.1529,0.241
+atcoder,"fine-tuned, statement + code",precision-recall,0.2135,0.656
+atcoder,"fine-tuned, statement + code",risk-coverage,0.1626,0.2451
+atcoder,"fine-tuned, statement + code",precision-recall,0.2287,0.6525
+atcoder,"fine-tuned, statement + code",risk-coverage,0.172,0.253
+atcoder,"fine-tuned, statement + code",precision-recall,0.2381,0.6395
+atcoder,"fine-tuned, statement + code",risk-coverage,0.1826,0.2638
+atcoder,"fine-tuned, statement + code",precision-recall,0.2532,0.6403
+atcoder,"fine-tuned, statement + code",risk-coverage,0.1943,0.2617
+atcoder,"fine-tuned, statement + code",precision-recall,0.2606,0.6331
+atcoder,"fine-tuned, statement + code",risk-coverage,0.2046,0.261
+atcoder,"fine-tuned, statement + code",precision-recall,0.2734,0.627
+atcoder,"fine-tuned, statement + code",risk-coverage,0.2154,0.2605
+atcoder,"fine-tuned, statement + code",precision-recall,0.2898,0.6307
+atcoder,"fine-tuned, statement + code",risk-coverage,0.2255,0.2652
+atcoder,"fine-tuned, statement + code",precision-recall,0.306,0.6332
+atcoder,"fine-tuned, statement + code",risk-coverage,0.2376,0.2643
+atcoder,"fine-tuned, statement + code",precision-recall,0.3178,0.6304
+atcoder,"fine-tuned, statement + code",risk-coverage,0.246,0.2689
+atcoder,"fine-tuned, statement + code",precision-recall,0.3346,0.6341
+atcoder,"fine-tuned, statement + code",risk-coverage,0.2556,0.2725
+atcoder,"fine-tuned, statement + code",precision-recall,0.3469,0.6339
+atcoder,"fine-tuned, statement + code",risk-coverage,0.2678,0.2721
+atcoder,"fine-tuned, statement + code",precision-recall,0.3634,0.6381
+atcoder,"fine-tuned, statement + code",risk-coverage,0.2784,0.2727
+atcoder,"fine-tuned, statement + code",precision-recall,0.3745,0.637
+atcoder,"fine-tuned, statement + code",risk-coverage,0.2902,0.2708
+atcoder,"fine-tuned, statement + code",precision-recall,0.3879,0.6366
+atcoder,"fine-tuned, statement + code",risk-coverage,0.3011,0.2739
+atcoder,"fine-tuned, statement + code",precision-recall,0.4001,0.6311
+atcoder,"fine-tuned, statement + code",risk-coverage,0.3109,0.272
+atcoder,"fine-tuned, statement + code",precision-recall,0.415,0.631
+atcoder,"fine-tuned, statement + code",risk-coverage,0.3208,0.2769
+atcoder,"fine-tuned, statement + code",precision-recall,0.4232,0.6241
+atcoder,"fine-tuned, statement + code",risk-coverage,0.331,0.2832
+atcoder,"fine-tuned, statement + code",precision-recall,0.4317,0.6176
+atcoder,"fine-tuned, statement + code",risk-coverage,0.3412,0.2865
+atcoder,"fine-tuned, statement + code",precision-recall,0.4405,0.6103
+atcoder,"fine-tuned, statement + code",risk-coverage,0.3516,0.2845
+atcoder,"fine-tuned, statement + code",precision-recall,0.4521,0.608
+atcoder,"fine-tuned, statement + code",risk-coverage,0.3609,0.2913
+atcoder,"fine-tuned, statement + code",precision-recall,0.4615,0.6049
+atcoder,"fine-tuned, statement + code",risk-coverage,0.3701,0.2913
+atcoder,"fine-tuned, statement + code",precision-recall,0.4714,0.5997
+atcoder,"fine-tuned, statement + code",risk-coverage,0.379,0.2966
+atcoder,"fine-tuned, statement + code",precision-recall,0.4819,0.598
+atcoder,"fine-tuned, statement + code",risk-coverage,0.3905,0.296
+atcoder,"fine-tuned, statement + code",precision-recall,0.4915,0.5934
+atcoder,"fine-tuned, statement + code",risk-coverage,0.4012,0.2947
+atcoder,"fine-tuned, statement + code",precision-recall,0.5045,0.5925
+atcoder,"fine-tuned, statement + code",risk-coverage,0.4119,0.2973
+atcoder,"fine-tuned, statement + code",precision-recall,0.5177,0.5925
+atcoder,"fine-tuned, statement + code",risk-coverage,0.4203,0.3001
+atcoder,"fine-tuned, statement + code",precision-recall,0.5245,0.5864
+atcoder,"fine-tuned, statement + code",risk-coverage,0.4294,0.3036
+atcoder,"fine-tuned, statement + code",precision-recall,0.5429,0.5906
+atcoder,"fine-tuned, statement + code",risk-coverage,0.4373,0.3098
+atcoder,"fine-tuned, statement + code",precision-recall,0.5572,0.592
+atcoder,"fine-tuned, statement + code",risk-coverage,0.4465,0.311
+atcoder,"fine-tuned, statement + code",precision-recall,0.5666,0.5893
+atcoder,"fine-tuned, statement + code",risk-coverage,0.4546,0.3111
+atcoder,"fine-tuned, statement + code",precision-recall,0.5778,0.5881
+atcoder,"fine-tuned, statement + code",risk-coverage,0.4658,0.314
+atcoder,"fine-tuned, statement + code",precision-recall,0.5851,0.5829
+atcoder,"fine-tuned, statement + code",risk-coverage,0.477,0.3161
+atcoder,"fine-tuned, statement + code",precision-recall,0.5963,0.5822
+atcoder,"fine-tuned, statement + code",risk-coverage,0.486,0.3206
+atcoder,"fine-tuned, statement + code",precision-recall,0.6064,0.5799
+atcoder,"fine-tuned, statement + code",risk-coverage,0.4942,0.3265
+atcoder,"fine-tuned, statement + code",precision-recall,0.6135,0.5766
+atcoder,"fine-tuned, statement + code",risk-coverage,0.503,0.326
+atcoder,"fine-tuned, statement + code",precision-recall,0.6253,0.5764
+atcoder,"fine-tuned, statement + code",risk-coverage,0.5128,0.3283
+atcoder,"fine-tuned, statement + code",precision-recall,0.6349,0.5738
+atcoder,"fine-tuned, statement + code",risk-coverage,0.5221,0.3325
+atcoder,"fine-tuned, statement + code",precision-recall,0.6408,0.5691
+atcoder,"fine-tuned, statement + code",risk-coverage,0.5303,0.3334
+atcoder,"fine-tuned, statement + code",precision-recall,0.6531,0.5707
+atcoder,"fine-tuned, statement + code",risk-coverage,0.54,0.3358
+atcoder,"fine-tuned, statement + code",precision-recall,0.6643,0.5705
+atcoder,"fine-tuned, statement + code",risk-coverage,0.5491,0.3394
+atcoder,"fine-tuned, statement + code",precision-recall,0.6744,0.5671
+atcoder,"fine-tuned, statement + code",risk-coverage,0.5587,0.3394
+atcoder,"fine-tuned, statement + code",precision-recall,0.6851,0.5643
+atcoder,"fine-tuned, statement + code",risk-coverage,0.5681,0.3426
+atcoder,"fine-tuned, statement + code",precision-recall,0.6909,0.5606
+atcoder,"fine-tuned, statement + code",risk-coverage,0.5772,0.3446
+atcoder,"fine-tuned, statement + code",precision-recall,0.6984,0.5575
+atcoder,"fine-tuned, statement + code",risk-coverage,0.5871,0.3497
+atcoder,"fine-tuned, statement + code",precision-recall,0.7098,0.5587
+atcoder,"fine-tuned, statement + code",risk-coverage,0.5982,0.357
+atcoder,"fine-tuned, statement + code",precision-recall,0.7192,0.5573
+atcoder,"fine-tuned, statement + code",risk-coverage,0.6075,0.3566
+atcoder,"fine-tuned, statement + code",precision-recall,0.7274,0.5555
+atcoder,"fine-tuned, statement + code",risk-coverage,0.6176,0.3604
+atcoder,"fine-tuned, statement + code",precision-recall,0.7368,0.5527
+atcoder,"fine-tuned, statement + code",risk-coverage,0.6279,0.3637
+atcoder,"fine-tuned, statement + code",precision-recall,0.7427,0.5474
+atcoder,"fine-tuned, statement + code",risk-coverage,0.6381,0.3647
+atcoder,"fine-tuned, statement + code",precision-recall,0.7497,0.5423
+atcoder,"fine-tuned, statement + code",risk-coverage,0.6469,0.367
+atcoder,"fine-tuned, statement + code",precision-recall,0.7599,0.5419
+atcoder,"fine-tuned, statement + code",risk-coverage,0.6573,0.368
+atcoder,"fine-tuned, statement + code",precision-recall,0.7659,0.5384
+atcoder,"fine-tuned, statement + code",risk-coverage,0.666,0.3695
+atcoder,"fine-tuned, statement + code",precision-recall,0.7773,0.5385
+atcoder,"fine-tuned, statement + code",risk-coverage,0.6758,0.3719
+atcoder,"fine-tuned, statement + code",precision-recall,0.7824,0.5334
+atcoder,"fine-tuned, statement + code",risk-coverage,0.686,0.3721
+atcoder,"fine-tuned, statement + code",precision-recall,0.7913,0.5313
+atcoder,"fine-tuned, statement + code",risk-coverage,0.6954,0.3726
+atcoder,"fine-tuned, statement + code",precision-recall,0.8023,0.5305
+atcoder,"fine-tuned, statement + code",risk-coverage,0.7046,0.3729
+atcoder,"fine-tuned, statement + code",precision-recall,0.8117,0.5291
+atcoder,"fine-tuned, statement + code",risk-coverage,0.7152,0.3767
+atcoder,"fine-tuned, statement + code",precision-recall,0.8164,0.5247
+atcoder,"fine-tuned, statement + code",risk-coverage,0.7263,0.3786
+atcoder,"fine-tuned, statement + code",precision-recall,0.825,0.5221
+atcoder,"fine-tuned, statement + code",risk-coverage,0.7359,0.3818
+atcoder,"fine-tuned, statement + code",precision-recall,0.831,0.5173
+atcoder,"fine-tuned, statement + code",risk-coverage,0.7442,0.3842
+atcoder,"fine-tuned, statement + code",precision-recall,0.8378,0.514
+atcoder,"fine-tuned, statement + code",risk-coverage,0.7542,0.389
+atcoder,"fine-tuned, statement + code",precision-recall,0.8449,0.5099
+atcoder,"fine-tuned, statement + code",risk-coverage,0.763,0.3917
+atcoder,"fine-tuned, statement + code",precision-recall,0.8527,0.508
+atcoder,"fine-tuned, statement + code",risk-coverage,0.7736,0.3961
+atcoder,"fine-tuned, statement + code",precision-recall,0.8602,0.5068
+atcoder,"fine-tuned, statement + code",risk-coverage,0.783,0.3982
+atcoder,"fine-tuned, statement + code",precision-recall,0.8669,0.5027
+atcoder,"fine-tuned, statement + code",risk-coverage,0.7937,0.402
+atcoder,"fine-tuned, statement + code",precision-recall,0.8751,0.501
+atcoder,"fine-tuned, statement + code",risk-coverage,0.8041,0.4059
+atcoder,"fine-tuned, statement + code",precision-recall,0.8811,0.4976
+atcoder,"fine-tuned, statement + code",risk-coverage,0.8151,0.4074
+atcoder,"fine-tuned, statement + code",precision-recall,0.8868,0.4944
+atcoder,"fine-tuned, statement + code",risk-coverage,0.8224,0.4079
+atcoder,"fine-tuned, statement + code",precision-recall,0.8928,0.4906
+atcoder,"fine-tuned, statement + code",risk-coverage,0.8328,0.411
+atcoder,"fine-tuned, statement + code",precision-recall,0.9031,0.49
+atcoder,"fine-tuned, statement + code",risk-coverage,0.8426,0.4112
+atcoder,"fine-tuned, statement + code",precision-recall,0.9113,0.4888
+atcoder,"fine-tuned, statement + code",risk-coverage,0.8538,0.4138
+atcoder,"fine-tuned, statement + code",precision-recall,0.918,0.4868
+atcoder,"fine-tuned, statement + code",risk-coverage,0.8636,0.4175
+atcoder,"fine-tuned, statement + code",precision-recall,0.9252,0.4848
+atcoder,"fine-tuned, statement + code",risk-coverage,0.8745,0.4195
+atcoder,"fine-tuned, statement + code",precision-recall,0.9286,0.4802
+atcoder,"fine-tuned, statement + code",risk-coverage,0.883,0.4206
+atcoder,"fine-tuned, statement + code",precision-recall,0.9351,0.4777
+atcoder,"fine-tuned, statement + code",risk-coverage,0.8922,0.4227
+atcoder,"fine-tuned, statement + code",precision-recall,0.9414,0.475
+atcoder,"fine-tuned, statement + code",risk-coverage,0.9022,0.4207
+atcoder,"fine-tuned, statement + code",precision-recall,0.9486,0.4725
+atcoder,"fine-tuned, statement + code",risk-coverage,0.9125,0.4232
+atcoder,"fine-tuned, statement + code",precision-recall,0.9543,0.4698
+atcoder,"fine-tuned, statement + code",risk-coverage,0.9214,0.4263
+atcoder,"fine-tuned, statement + code",precision-recall,0.9593,0.467
+atcoder,"fine-tuned, statement + code",risk-coverage,0.9309,0.4271
+atcoder,"fine-tuned, statement + code",precision-recall,0.9669,0.4655
+atcoder,"fine-tuned, statement + code",risk-coverage,0.9407,0.4289
+atcoder,"fine-tuned, statement + code",precision-recall,0.9727,0.4621
+atcoder,"fine-tuned, statement + code",risk-coverage,0.9493,0.4311
+atcoder,"fine-tuned, statement + code",precision-recall,0.9762,0.4571
+atcoder,"fine-tuned, statement + code",risk-coverage,0.9583,0.4331
+atcoder,"fine-tuned, statement + code",precision-recall,0.9799,0.4531
+atcoder,"fine-tuned, statement + code",risk-coverage,0.9683,0.4363
+atcoder,"fine-tuned, statement + code",precision-recall,0.9864,0.4516
+atcoder,"fine-tuned, statement + code",risk-coverage,0.9791,0.4406
+atcoder,"fine-tuned, statement + code",precision-recall,0.9954,0.4519
+atcoder,"fine-tuned, statement + code",risk-coverage,0.9896,0.4453
+atcoder,"fine-tuned, statement + code",precision-recall,1.0,0.4492
+atcoder,"fine-tuned, statement + code",risk-coverage,1.0,0.4492
+atcoder,gpt-6.2-sol,precision-recall,0.0008,1.0
+atcoder,gpt-6.2-sol,risk-coverage,0.0008,0.0
+atcoder,gpt-6.2-sol,precision-recall,0.0194,1.0
+atcoder,gpt-6.2-sol,risk-coverage,0.0133,0.0
+atcoder,gpt-6.2-sol,precision-recall,0.0396,1.0
+atcoder,gpt-6.2-sol,risk-coverage,0.026,0.0108
+atcoder,gpt-6.2-sol,precision-recall,0.058,0.9798
+atcoder,gpt-6.2-sol,risk-coverage,0.0373,0.0075
+atcoder,gpt-6.2-sol,precision-recall,0.0762,0.9698
+atcoder,gpt-6.2-sol,risk-coverage,0.0488,0.0199
+atcoder,gpt-6.2-sol,precision-recall,0.0907,0.9542
+atcoder,gpt-6.2-sol,risk-coverage,0.0594,0.0164
+atcoder,gpt-6.2-sol,precision-recall,0.113,0.9582
+atcoder,gpt-6.2-sol,risk-coverage,0.0693,0.0159
+atcoder,gpt-6.2-sol,precision-recall,0.1321,0.9491
+atcoder,gpt-6.2-sol,risk-coverage,0.0803,0.0173
+atcoder,gpt-6.2-sol,precision-recall,0.1493,0.9457
+atcoder,gpt-6.2-sol,risk-coverage,0.0928,0.0193
+atcoder,gpt-6.2-sol,precision-recall,0.1664,0.9412
+atcoder,gpt-6.2-sol,risk-coverage,0.1058,0.0169
+atcoder,gpt-6.2-sol,precision-recall,0.1878,0.9475
+atcoder,gpt-6.2-sol,risk-coverage,0.1164,0.0154
+atcoder,gpt-6.2-sol,precision-recall,0.2033,0.9437
+atcoder,gpt-6.2-sol,risk-coverage,0.1265,0.0161
+atcoder,gpt-6.2-sol,precision-recall,0.219,0.9444
+atcoder,gpt-6.2-sol,risk-coverage,0.1391,0.0147
+atcoder,gpt-6.2-sol,precision-recall,0.2369,0.9368
+atcoder,gpt-6.2-sol,risk-coverage,0.1511,0.0135
+atcoder,gpt-6.2-sol,precision-recall,0.2529,0.9347
+atcoder,gpt-6.2-sol,risk-coverage,0.163,0.0125
+atcoder,gpt-6.2-sol,precision-recall,0.2704,0.9387
+atcoder,gpt-6.2-sol,risk-coverage,0.1722,0.0126
+atcoder,gpt-6.2-sol,precision-recall,0.2908,0.9392
+atcoder,gpt-6.2-sol,risk-coverage,0.1844,0.0133
+atcoder,gpt-6.2-sol,precision-recall,0.3097,0.9381
+atcoder,gpt-6.2-sol,risk-coverage,0.1945,0.0132
+atcoder,gpt-6.2-sol,precision-recall,0.335,0.9402
+atcoder,gpt-6.2-sol,risk-coverage,0.206,0.0139
+atcoder,gpt-6.2-sol,precision-recall,0.3552,0.9434
+atcoder,gpt-6.2-sol,risk-coverage,0.2191,0.0143
+atcoder,gpt-6.2-sol,precision-recall,0.3705,0.9386
+atcoder,gpt-6.2-sol,risk-coverage,0.2291,0.0143
+atcoder,gpt-6.2-sol,precision-recall,0.3909,0.9391
+atcoder,gpt-6.2-sol,risk-coverage,0.2403,0.0165
+atcoder,gpt-6.2-sol,precision-recall,0.409,0.9354
+atcoder,gpt-6.2-sol,risk-coverage,0.2527,0.0157
+atcoder,gpt-6.2-sol,precision-recall,0.4256,0.9361
+atcoder,gpt-6.2-sol,risk-coverage,0.2649,0.0149
+atcoder,gpt-6.2-sol,precision-recall,0.451,0.9395
+atcoder,gpt-6.2-sol,risk-coverage,0.2759,0.0152
+atcoder,gpt-6.2-sol,precision-recall,0.4679,0.9389
+atcoder,gpt-6.2-sol,risk-coverage,0.2876,0.0146
+atcoder,gpt-6.2-sol,precision-recall,0.4895,0.9414
+atcoder,gpt-6.2-sol,risk-coverage,0.3001,0.014
+atcoder,gpt-6.2-sol,precision-recall,0.5086,0.9416
+atcoder,gpt-6.2-sol,risk-coverage,0.3108,0.0139
+atcoder,gpt-6.2-sol,precision-recall,0.5274,0.9391
+atcoder,gpt-6.2-sol,risk-coverage,0.3233,0.0134
+atcoder,gpt-6.2-sol,precision-recall,0.5491,0.9414
+atcoder,gpt-6.2-sol,risk-coverage,0.3357,0.0129
+atcoder,gpt-6.2-sol,precision-recall,0.5642,0.9401
+atcoder,gpt-6.2-sol,risk-coverage,0.3464,0.0125
+atcoder,gpt-6.2-sol,precision-recall,0.581,0.9378
+atcoder,gpt-6.2-sol,risk-coverage,0.3578,0.0121
+atcoder,gpt-6.2-sol,precision-recall,0.6001,0.9385
+atcoder,gpt-6.2-sol,risk-coverage,0.3696,0.0117
+atcoder,gpt-6.2-sol,precision-recall,0.6185,0.9386
+atcoder,gpt-6.2-sol,risk-coverage,0.3789,0.0114
+atcoder,gpt-6.2-sol,precision-recall,0.6378,0.9369
+atcoder,gpt-6.2-sol,risk-coverage,0.3901,0.0118
+atcoder,gpt-6.2-sol,precision-recall,0.6588,0.9357
+atcoder,gpt-6.2-sol,risk-coverage,0.4,0.0115
+atcoder,gpt-6.2-sol,precision-recall,0.6757,0.9354
+atcoder,gpt-6.2-sol,risk-coverage,0.4112,0.0112
+atcoder,gpt-6.2-sol,precision-recall,0.6936,0.937
+atcoder,gpt-6.2-sol,risk-coverage,0.4219,0.0109
+atcoder,gpt-6.2-sol,precision-recall,0.7159,0.9382
+atcoder,gpt-6.2-sol,risk-coverage,0.4327,0.011
+atcoder,gpt-6.2-sol,precision-recall,0.7354,0.9378
+atcoder,gpt-6.2-sol,risk-coverage,0.4415,0.0107
+atcoder,gpt-6.2-sol,precision-recall,0.7551,0.9372
+atcoder,gpt-6.2-sol,risk-coverage,0.4511,0.0109
+atcoder,gpt-6.2-sol,precision-recall,0.7723,0.9385
+atcoder,gpt-6.2-sol,risk-coverage,0.4606,0.0136
+atcoder,gpt-6.2-sol,precision-recall,0.7928,0.94
+atcoder,gpt-6.2-sol,risk-coverage,0.4687,0.0136
+atcoder,gpt-6.2-sol,precision-recall,0.8155,0.9416
+atcoder,gpt-6.2-sol,risk-coverage,0.4783,0.0138
+atcoder,gpt-6.2-sol,precision-recall,0.8368,0.9423
+atcoder,gpt-6.2-sol,risk-coverage,0.4892,0.0157
+atcoder,gpt-6.2-sol,precision-recall,0.8586,0.9437
+atcoder,gpt-6.2-sol,risk-coverage,0.4987,0.0154
+atcoder,gpt-6.2-sol,precision-recall,0.8767,0.9444
+atcoder,gpt-6.2-sol,risk-coverage,0.51,0.0166
+atcoder,gpt-6.2-sol,precision-recall,0.8942,0.944
+atcoder,gpt-6.2-sol,risk-coverage,0.5191,0.0194
+atcoder,gpt-6.2-sol,precision-recall,0.9156,0.9442
+atcoder,gpt-6.2-sol,risk-coverage,0.5292,0.0244
+atcoder,gpt-6.2-sol,precision-recall,0.9355,0.9443
+atcoder,gpt-6.2-sol,risk-coverage,0.5372,0.0312
+atcoder,gpt-6.2-sol,precision-recall,0.9516,0.9411
+atcoder,gpt-6.2-sol,risk-coverage,0.5458,0.0399
+atcoder,gpt-6.2-sol,precision-recall,0.9627,0.9345
+atcoder,gpt-6.2-sol,risk-coverage,0.555,0.0522
+atcoder,gpt-6.2-sol,precision-recall,0.9713,0.9267
+atcoder,gpt-6.2-sol,risk-coverage,0.5644,0.0671
+atcoder,gpt-6.2-sol,precision-recall,0.9775,0.913
+atcoder,gpt-6.2-sol,risk-coverage,0.5745,0.0827
+atcoder,gpt-6.2-sol,precision-recall,0.9811,0.8995
+atcoder,gpt-6.2-sol,risk-coverage,0.583,0.095
+atcoder,gpt-6.2-sol,precision-recall,0.9829,0.8806
+atcoder,gpt-6.2-sol,risk-coverage,0.5913,0.1074
+atcoder,gpt-6.2-sol,precision-recall,0.9829,0.8643
+atcoder,gpt-6.2-sol,risk-coverage,0.6011,0.122
+atcoder,gpt-6.2-sol,precision-recall,0.9853,0.8483
+atcoder,gpt-6.2-sol,risk-coverage,0.611,0.1356
+atcoder,gpt-6.2-sol,precision-recall,0.9858,0.8334
+atcoder,gpt-6.2-sol,risk-coverage,0.6212,0.1498
+atcoder,gpt-6.2-sol,precision-recall,0.9861,0.8211
+atcoder,gpt-6.2-sol,risk-coverage,0.6304,0.1623
+atcoder,gpt-6.2-sol,precision-recall,0.9891,0.8093
+atcoder,gpt-6.2-sol,risk-coverage,0.6381,0.1724
+atcoder,gpt-6.2-sol,precision-recall,0.9894,0.7957
+atcoder,gpt-6.2-sol,risk-coverage,0.6477,0.1835
+atcoder,gpt-6.2-sol,precision-recall,0.9894,0.7834
+atcoder,gpt-6.2-sol,risk-coverage,0.6572,0.1942
+atcoder,gpt-6.2-sol,precision-recall,0.9897,0.769
+atcoder,gpt-6.2-sol,risk-coverage,0.6675,0.2062
+atcoder,gpt-6.2-sol,precision-recall,0.9897,0.755
+atcoder,gpt-6.2-sol,risk-coverage,0.6755,0.2156
+atcoder,gpt-6.2-sol,precision-recall,0.9897,0.741
+atcoder,gpt-6.2-sol,risk-coverage,0.6837,0.2241
+atcoder,gpt-6.2-sol,precision-recall,0.9897,0.7289
+atcoder,gpt-6.2-sol,risk-coverage,0.6942,0.2344
+atcoder,gpt-6.2-sol,precision-recall,0.9904,0.7162
+atcoder,gpt-6.2-sol,risk-coverage,0.704,0.2434
+atcoder,gpt-6.2-sol,precision-recall,0.9904,0.7057
+atcoder,gpt-6.2-sol,risk-coverage,0.7128,0.252
+atcoder,gpt-6.2-sol,precision-recall,0.9904,0.6927
+atcoder,gpt-6.2-sol,risk-coverage,0.7217,0.2608
+atcoder,gpt-6.2-sol,precision-recall,0.9904,0.6806
+atcoder,gpt-6.2-sol,risk-coverage,0.7304,0.268
+atcoder,gpt-6.2-sol,precision-recall,0.9904,0.6697
+atcoder,gpt-6.2-sol,risk-coverage,0.738,0.2745
+atcoder,gpt-6.2-sol,precision-recall,0.9904,0.6574
+atcoder,gpt-6.2-sol,risk-coverage,0.7478,0.2839
+atcoder,gpt-6.2-sol,precision-recall,0.9904,0.6454
+atcoder,gpt-6.2-sol,risk-coverage,0.7574,0.2914
+atcoder,gpt-6.2-sol,precision-recall,0.9906,0.6358
+atcoder,gpt-6.2-sol,risk-coverage,0.7664,0.2992
+atcoder,gpt-6.2-sol,precision-recall,0.9906,0.6246
+atcoder,gpt-6.2-sol,risk-coverage,0.7761,0.3079
+atcoder,gpt-6.2-sol,precision-recall,0.9906,0.6145
+atcoder,gpt-6.2-sol,risk-coverage,0.7844,0.3144
+atcoder,gpt-6.2-sol,precision-recall,0.9912,0.6057
+atcoder,gpt-6.2-sol,risk-coverage,0.7958,0.3242
+atcoder,gpt-6.2-sol,precision-recall,0.9912,0.5957
+atcoder,gpt-6.2-sol,risk-coverage,0.8036,0.3303
+atcoder,gpt-6.2-sol,precision-recall,0.9912,0.586
+atcoder,gpt-6.2-sol,risk-coverage,0.813,0.3365
+atcoder,gpt-6.2-sol,precision-recall,0.9927,0.5784
+atcoder,gpt-6.2-sol,risk-coverage,0.8227,0.3437
+atcoder,gpt-6.2-sol,precision-recall,0.993,0.5712
+atcoder,gpt-6.2-sol,risk-coverage,0.8309,0.3486
+atcoder,gpt-6.2-sol,precision-recall,0.9936,0.5621
+atcoder,gpt-6.2-sol,risk-coverage,0.8399,0.3556
+atcoder,gpt-6.2-sol,precision-recall,0.9943,0.5544
+atcoder,gpt-6.2-sol,risk-coverage,0.8517,0.3641
+atcoder,gpt-6.2-sol,precision-recall,0.9946,0.5477
+atcoder,gpt-6.2-sol,risk-coverage,0.8609,0.37
+atcoder,gpt-6.2-sol,precision-recall,0.9952,0.54
+atcoder,gpt-6.2-sol,risk-coverage,0.8706,0.3764
+atcoder,gpt-6.2-sol,precision-recall,0.9955,0.5342
+atcoder,gpt-6.2-sol,risk-coverage,0.8785,0.382
+atcoder,gpt-6.2-sol,precision-recall,0.9955,0.5267
+atcoder,gpt-6.2-sol,risk-coverage,0.8864,0.3867
+atcoder,gpt-6.2-sol,precision-recall,0.9955,0.5194
+atcoder,gpt-6.2-sol,risk-coverage,0.8958,0.3916
+atcoder,gpt-6.2-sol,precision-recall,0.9955,0.5119
+atcoder,gpt-6.2-sol,risk-coverage,0.9032,0.3962
+atcoder,gpt-6.2-sol,precision-recall,0.996,0.5063
+atcoder,gpt-6.2-sol,risk-coverage,0.911,0.4005
+atcoder,gpt-6.2-sol,precision-recall,0.996,0.5003
+atcoder,gpt-6.2-sol,risk-coverage,0.9206,0.4067
+atcoder,gpt-6.2-sol,precision-recall,0.996,0.4932
+atcoder,gpt-6.2-sol,risk-coverage,0.9291,0.4113
+atcoder,gpt-6.2-sol,precision-recall,0.9969,0.4869
+atcoder,gpt-6.2-sol,risk-coverage,0.9375,0.4158
+atcoder,gpt-6.2-sol,precision-recall,0.9975,0.4815
+atcoder,gpt-6.2-sol,risk-coverage,0.947,0.4207
+atcoder,gpt-6.2-sol,precision-recall,0.9978,0.4765
+atcoder,gpt-6.2-sol,risk-coverage,0.9573,0.4267
+atcoder,gpt-6.2-sol,precision-recall,0.9978,0.4712
+atcoder,gpt-6.2-sol,risk-coverage,0.9647,0.4301
+atcoder,gpt-6.2-sol,precision-recall,0.9994,0.4663
+atcoder,gpt-6.2-sol,risk-coverage,0.9734,0.4347
+atcoder,gpt-6.2-sol,precision-recall,0.9994,0.4609
+atcoder,gpt-6.2-sol,risk-coverage,0.9822,0.4392
+atcoder,gpt-6.2-sol,precision-recall,1.0,0.4552
+atcoder,gpt-6.2-sol,risk-coverage,0.9913,0.4443
+atcoder,gpt-6.2-sol,precision-recall,1.0,0.4492
+atcoder,gpt-6.2-sol,risk-coverage,1.0,0.4492
+atcoder,claude-sonnet-5-6,precision-recall,0.0005,1.0
+atcoder,claude-sonnet-5-6,risk-coverage,0.0008,0.0
+atcoder,claude-sonnet-5-6,precision-recall,0.0199,1.0
+atcoder,claude-sonnet-5-6,risk-coverage,0.0125,0.0
+atcoder,claude-sonnet-5-6,precision-recall,0.0387,1.0
+atcoder,claude-sonnet-5-6,risk-coverage,0.025,0.0
+atcoder,claude-sonnet-5-6,precision-recall,0.06,1.0
+atcoder,claude-sonnet-5-6,risk-coverage,0.0354,0.0
+atcoder,claude-sonnet-5-6,precision-recall,0.0794,1.0
+atcoder,claude-sonnet-5-6,risk-coverage,0.0471,0.0
+atcoder,claude-sonnet-5-6,precision-recall,0.0969,1.0
+atcoder,claude-sonnet-5-6,risk-coverage,0.0585,0.011
+atcoder,claude-sonnet-5-6,precision-recall,0.1135,1.0
+atcoder,claude-sonnet-5-6,risk-coverage,0.0705,0.0151
+atcoder,claude-sonnet-5-6,precision-recall,0.133,1.0
+atcoder,claude-sonnet-5-6,risk-coverage,0.082,0.013
+atcoder,claude-sonnet-5-6,precision-recall,0.1524,1.0
+atcoder,claude-sonnet-5-6,risk-coverage,0.0945,0.0113
+atcoder,claude-sonnet-5-6,precision-recall,0.1717,1.0
+atcoder,claude-sonnet-5-6,risk-coverage,0.1054,0.0128
+atcoder,claude-sonnet-5-6,precision-recall,0.1923,1.0
+atcoder,claude-sonnet-5-6,risk-coverage,0.1156,0.0116
+atcoder,claude-sonnet-5-6,precision-recall,0.2135,1.0
+atcoder,claude-sonnet-5-6,risk-coverage,0.128,0.0105
+atcoder,claude-sonnet-5-6,precision-recall,0.2336,1.0
+atcoder,claude-sonnet-5-6,risk-coverage,0.1394,0.0123
+atcoder,claude-sonnet-5-6,precision-recall,0.2508,1.0
+atcoder,claude-sonnet-5-6,risk-coverage,0.1503,0.0122
+atcoder,claude-sonnet-5-6,precision-recall,0.271,0.9937
+atcoder,claude-sonnet-5-6,risk-coverage,0.1621,0.0113
+atcoder,claude-sonnet-5-6,precision-recall,0.2879,0.9941
+atcoder,claude-sonnet-5-6,risk-coverage,0.1732,0.0114
+atcoder,claude-sonnet-5-6,precision-recall,0.3071,0.9944
+atcoder,claude-sonnet-5-6,risk-coverage,0.1858,0.0139
+atcoder,claude-sonnet-5-6,precision-recall,0.3254,0.9947
+atcoder,claude-sonnet-5-6,risk-coverage,0.1989,0.013
+atcoder,claude-sonnet-5-6,precision-recall,0.3456,0.995
+atcoder,claude-sonnet-5-6,risk-coverage,0.2083,0.013
+atcoder,claude-sonnet-5-6,precision-recall,0.3666,0.9953
+atcoder,claude-sonnet-5-6,risk-coverage,0.2192,0.0124
+atcoder,claude-sonnet-5-6,precision-recall,0.3891,0.9956
+atcoder,claude-sonnet-5-6,risk-coverage,0.2319,0.0117
+atcoder,claude-sonnet-5-6,precision-recall,0.4088,0.9958
+atcoder,claude-sonnet-5-6,risk-coverage,0.2448,0.0111
+atcoder,claude-sonnet-5-6,precision-recall,0.4273,0.995
+atcoder,claude-sonnet-5-6,risk-coverage,0.2564,0.0116
+atcoder,claude-sonnet-5-6,precision-recall,0.4494,0.9952
+atcoder,claude-sonnet-5-6,risk-coverage,0.2679,0.0111
+atcoder,claude-sonnet-5-6,precision-recall,0.4695,0.9954
+atcoder,claude-sonnet-5-6,risk-coverage,0.2802,0.0106
+atcoder,claude-sonnet-5-6,precision-recall,0.4885,0.9956
+atcoder,claude-sonnet-5-6,risk-coverage,0.2898,0.0107
+atcoder,claude-sonnet-5-6,precision-recall,0.511,0.9958
+atcoder,claude-sonnet-5-6,risk-coverage,0.3024,0.0102
+atcoder,claude-sonnet-5-6,precision-recall,0.533,0.996
+atcoder,claude-sonnet-5-6,risk-coverage,0.314,0.0098
+atcoder,claude-sonnet-5-6,precision-recall,0.5511,0.9961
+atcoder,claude-sonnet-5-6,risk-coverage,0.3257,0.0095
+atcoder,claude-sonnet-5-6,precision-recall,0.5682,0.9942
+atcoder,claude-sonnet-5-6,risk-coverage,0.338,0.0101
+atcoder,claude-sonnet-5-6,precision-recall,0.5879,0.9944
+atcoder,claude-sonnet-5-6,risk-coverage,0.3493,0.0098
+atcoder,claude-sonnet-5-6,precision-recall,0.6086,0.9918
+atcoder,claude-sonnet-5-6,risk-coverage,0.3583,0.0103
+atcoder,claude-sonnet-5-6,precision-recall,0.6322,0.9921
+atcoder,claude-sonnet-5-6,risk-coverage,0.3709,0.01
+atcoder,claude-sonnet-5-6,precision-recall,0.6535,0.9924
+atcoder,claude-sonnet-5-6,risk-coverage,0.3819,0.0097
+atcoder,claude-sonnet-5-6,precision-recall,0.6734,0.9918
+atcoder,claude-sonnet-5-6,risk-coverage,0.3938,0.0094
+atcoder,claude-sonnet-5-6,precision-recall,0.6934,0.9906
+atcoder,claude-sonnet-5-6,risk-coverage,0.4058,0.0091
+atcoder,claude-sonnet-5-6,precision-recall,0.7129,0.9908
+atcoder,claude-sonnet-5-6,risk-coverage,0.416,0.0089
+atcoder,claude-sonnet-5-6,precision-recall,0.7314,0.9892
+atcoder,claude-sonnet-5-6,risk-coverage,0.4259,0.0103
+atcoder,claude-sonnet-5-6,precision-recall,0.7492,0.9879
+atcoder,claude-sonnet-5-6,risk-coverage,0.4356,0.0116
+atcoder,claude-sonnet-5-6,precision-recall,0.7717,0.9865
+atcoder,claude-sonnet-5-6,risk-coverage,0.4459,0.0136
+atcoder,claude-sonnet-5-6,precision-recall,0.7943,0.986
+atcoder,claude-sonnet-5-6,risk-coverage,0.4532,0.0147
+atcoder,claude-sonnet-5-6,precision-recall,0.818,0.9853
+atcoder,claude-sonnet-5-6,risk-coverage,0.4633,0.0168
+atcoder,claude-sonnet-5-6,precision-recall,0.8373,0.9851
+atcoder,claude-sonnet-5-6,risk-coverage,0.4735,0.0164
+atcoder,claude-sonnet-5-6,precision-recall,0.8549,0.9854
+atcoder,claude-sonnet-5-6,risk-coverage,0.4827,0.0161
+atcoder,claude-sonnet-5-6,precision-recall,0.8741,0.9822
+atcoder,claude-sonnet-5-6,risk-coverage,0.4926,0.0158
+atcoder,claude-sonnet-5-6,precision-recall,0.892,0.9796
+atcoder,claude-sonnet-5-6,risk-coverage,0.5007,0.017
+atcoder,claude-sonnet-5-6,precision-recall,0.9062,0.9755
+atcoder,claude-sonnet-5-6,risk-coverage,0.5112,0.019
+atcoder,claude-sonnet-5-6,precision-recall,0.9269,0.9737
+atcoder,claude-sonnet-5-6,risk-coverage,0.5204,0.0187
+atcoder,claude-sonnet-5-6,precision-recall,0.9401,0.9674
+atcoder,claude-sonnet-5-6,risk-coverage,0.5293,0.0224
+atcoder,claude-sonnet-5-6,precision-recall,0.9517,0.959
+atcoder,claude-sonnet-5-6,risk-coverage,0.5385,0.0276
+atcoder,claude-sonnet-5-6,precision-recall,0.9615,0.9493
+atcoder,claude-sonnet-5-6,risk-coverage,0.5451,0.0318
+atcoder,claude-sonnet-5-6,precision-recall,0.967,0.9412
+atcoder,claude-sonnet-5-6,risk-coverage,0.5542,0.0391
+atcoder,claude-sonnet-5-6,precision-recall,0.9736,0.9291
+atcoder,claude-sonnet-5-6,risk-coverage,0.5635,0.0478
+atcoder,claude-sonnet-5-6,precision-recall,0.9784,0.9162
+atcoder,claude-sonnet-5-6,risk-coverage,0.5724,0.0573
+atcoder,claude-sonnet-5-6,precision-recall,0.9784,0.8991
+atcoder,claude-sonnet-5-6,risk-coverage,0.5827,0.0723
+atcoder,claude-sonnet-5-6,precision-recall,0.981,0.8825
+atcoder,claude-sonnet-5-6,risk-coverage,0.591,0.082
+atcoder,claude-sonnet-5-6,precision-recall,0.9827,0.8699
+atcoder,claude-sonnet-5-6,risk-coverage,0.6003,0.0942
+atcoder,claude-sonnet-5-6,precision-recall,0.9827,0.8532
+atcoder,claude-sonnet-5-6,risk-coverage,0.6103,0.1068
+atcoder,claude-sonnet-5-6,precision-recall,0.9827,0.8383
+atcoder,claude-sonnet-5-6,risk-coverage,0.6182,0.1182
+atcoder,claude-sonnet-5-6,precision-recall,0.9827,0.8224
+atcoder,claude-sonnet-5-6,risk-coverage,0.6271,0.1304
+atcoder,claude-sonnet-5-6,precision-recall,0.9851,0.8092
+atcoder,claude-sonnet-5-6,risk-coverage,0.6381,0.1448
+atcoder,claude-sonnet-5-6,precision-recall,0.9865,0.7997
+atcoder,claude-sonnet-5-6,risk-coverage,0.6486,0.1581
+atcoder,claude-sonnet-5-6,precision-recall,0.9887,0.7868
+atcoder,claude-sonnet-5-6,risk-coverage,0.6593,0.1708
+atcoder,claude-sonnet-5-6,precision-recall,0.9902,0.7748
+atcoder,claude-sonnet-5-6,risk-coverage,0.6679,0.1806
+atcoder,claude-sonnet-5-6,precision-recall,0.9918,0.7629
+atcoder,claude-sonnet-5-6,risk-coverage,0.6768,0.1905
+atcoder,claude-sonnet-5-6,precision-recall,0.9918,0.7497
+atcoder,claude-sonnet-5-6,risk-coverage,0.6856,0.2009
+atcoder,claude-sonnet-5-6,precision-recall,0.9918,0.7349
+atcoder,claude-sonnet-5-6,risk-coverage,0.695,0.2111
+atcoder,claude-sonnet-5-6,precision-recall,0.9918,0.7207
+atcoder,claude-sonnet-5-6,risk-coverage,0.7042,0.221
+atcoder,claude-sonnet-5-6,precision-recall,0.9918,0.7081
+atcoder,claude-sonnet-5-6,risk-coverage,0.7137,0.2314
+atcoder,claude-sonnet-5-6,precision-recall,0.9918,0.6943
+atcoder,claude-sonnet-5-6,risk-coverage,0.7244,0.2427
+atcoder,claude-sonnet-5-6,precision-recall,0.9924,0.6851
+atcoder,claude-sonnet-5-6,risk-coverage,0.7345,0.2521
+atcoder,claude-sonnet-5-6,precision-recall,0.9924,0.6733
+atcoder,claude-sonnet-5-6,risk-coverage,0.7433,0.2609
+atcoder,claude-sonnet-5-6,precision-recall,0.9931,0.6616
+atcoder,claude-sonnet-5-6,risk-coverage,0.7515,0.2683
+atcoder,claude-sonnet-5-6,precision-recall,0.9931,0.6502
+atcoder,claude-sonnet-5-6,risk-coverage,0.7596,0.2761
+atcoder,claude-sonnet-5-6,precision-recall,0.9931,0.6395
+atcoder,claude-sonnet-5-6,risk-coverage,0.7695,0.2854
+atcoder,claude-sonnet-5-6,precision-recall,0.9931,0.6281
+atcoder,claude-sonnet-5-6,risk-coverage,0.7796,0.2947
+atcoder,claude-sonnet-5-6,precision-recall,0.9934,0.6199
+atcoder,claude-sonnet-5-6,risk-coverage,0.7881,0.3024
+atcoder,claude-sonnet-5-6,precision-recall,0.9934,0.6095
+atcoder,claude-sonnet-5-6,risk-coverage,0.7972,0.3103
+atcoder,claude-sonnet-5-6,precision-recall,0.9934,0.6
+atcoder,claude-sonnet-5-6,risk-coverage,0.8071,0.3187
+atcoder,claude-sonnet-5-6,precision-recall,0.994,0.5912
+atcoder,claude-sonnet-5-6,risk-coverage,0.8156,0.3256
+atcoder,claude-sonnet-5-6,precision-recall,0.994,0.5813
+atcoder,claude-sonnet-5-6,risk-coverage,0.8245,0.3329
+atcoder,claude-sonnet-5-6,precision-recall,0.994,0.5718
+atcoder,claude-sonnet-5-6,risk-coverage,0.8346,0.3409
+atcoder,claude-sonnet-5-6,precision-recall,0.994,0.5639
+atcoder,claude-sonnet-5-6,risk-coverage,0.844,0.3483
+atcoder,claude-sonnet-5-6,precision-recall,0.9942,0.5575
+atcoder,claude-sonnet-5-6,risk-coverage,0.8531,0.3552
+atcoder,claude-sonnet-5-6,precision-recall,0.9942,0.5485
+atcoder,claude-sonnet-5-6,risk-coverage,0.8613,0.3614
+atcoder,claude-sonnet-5-6,precision-recall,0.9956,0.5409
+atcoder,claude-sonnet-5-6,risk-coverage,0.8699,0.3677
+atcoder,claude-sonnet-5-6,precision-recall,0.9959,0.5339
+atcoder,claude-sonnet-5-6,risk-coverage,0.8775,0.3732
+atcoder,claude-sonnet-5-6,precision-recall,0.9959,0.5265
+atcoder,claude-sonnet-5-6,risk-coverage,0.8874,0.3793
+atcoder,claude-sonnet-5-6,precision-recall,0.9962,0.52
+atcoder,claude-sonnet-5-6,risk-coverage,0.8951,0.3846
+atcoder,claude-sonnet-5-6,precision-recall,0.997,0.5135
+atcoder,claude-sonnet-5-6,risk-coverage,0.9041,0.3908
+atcoder,claude-sonnet-5-6,precision-recall,0.997,0.5064
+atcoder,claude-sonnet-5-6,risk-coverage,0.9136,0.3971
+atcoder,claude-sonnet-5-6,precision-recall,0.997,0.5006
+atcoder,claude-sonnet-5-6,risk-coverage,0.9229,0.4032
+atcoder,claude-sonnet-5-6,precision-recall,0.9976,0.4949
+atcoder,claude-sonnet-5-6,risk-coverage,0.9315,0.4087
+atcoder,claude-sonnet-5-6,precision-recall,0.9976,0.4882
+atcoder,claude-sonnet-5-6,risk-coverage,0.9402,0.4142
+atcoder,claude-sonnet-5-6,precision-recall,0.9976,0.4821
+atcoder,claude-sonnet-5-6,risk-coverage,0.949,0.4196
+atcoder,claude-sonnet-5-6,precision-recall,0.9986,0.4764
+atcoder,claude-sonnet-5-6,risk-coverage,0.9565,0.4241
+atcoder,claude-sonnet-5-6,precision-recall,1.0,0.4714
+atcoder,claude-sonnet-5-6,risk-coverage,0.9644,0.4288
+atcoder,claude-sonnet-5-6,precision-recall,1.0,0.4657
+atcoder,claude-sonnet-5-6,risk-coverage,0.973,0.4339
+atcoder,claude-sonnet-5-6,precision-recall,1.0,0.4607
+atcoder,claude-sonnet-5-6,risk-coverage,0.9826,0.4394
+atcoder,claude-sonnet-5-6,precision-recall,1.0,0.4549
+atcoder,claude-sonnet-5-6,risk-coverage,0.991,0.4442
+atcoder,claude-sonnet-5-6,precision-recall,1.0,0.4492
+atcoder,claude-sonnet-5-6,risk-coverage,1.0,0.4492
+atcoder,gpt + claude average,precision-recall,0.0005,1.0
+atcoder,gpt + claude average,risk-coverage,0.0008,0.0
+atcoder,gpt + claude average,precision-recall,0.0199,1.0
+atcoder,gpt + claude average,risk-coverage,0.0137,0.0
+atcoder,gpt + claude average,precision-recall,0.0387,1.0
+atcoder,gpt + claude average,risk-coverage,0.0257,0.0
+atcoder,gpt + claude average,precision-recall,0.0602,1.0
+atcoder,gpt + claude average,risk-coverage,0.0371,0.0
+atcoder,gpt + claude average,precision-recall,0.0791,1.0
+atcoder,gpt + claude average,risk-coverage,0.0484,0.0
+atcoder,gpt + claude average,precision-recall,0.0962,1.0
+atcoder,gpt + claude average,risk-coverage,0.0594,0.0022
+atcoder,gpt + claude average,precision-recall,0.1129,1.0
+atcoder,gpt + claude average,risk-coverage,0.0719,0.0018
+atcoder,gpt + claude average,precision-recall,0.1331,1.0
+atcoder,gpt + claude average,risk-coverage,0.0842,0.0015
+atcoder,gpt + claude average,precision-recall,0.1527,1.0
+atcoder,gpt + claude average,risk-coverage,0.0951,0.0014
+atcoder,gpt + claude average,precision-recall,0.1706,1.0
+atcoder,gpt + claude average,risk-coverage,0.107,0.0012
+atcoder,gpt + claude average,precision-recall,0.1925,1.0
+atcoder,gpt + claude average,risk-coverage,0.1182,0.0011
+atcoder,gpt + claude average,precision-recall,0.2125,1.0
+atcoder,gpt + claude average,risk-coverage,0.1307,0.001
+atcoder,gpt + claude average,precision-recall,0.2322,1.0
+atcoder,gpt + claude average,risk-coverage,0.1416,0.0018
+atcoder,gpt + claude average,precision-recall,0.251,1.0
+atcoder,gpt + claude average,risk-coverage,0.1531,0.0025
+atcoder,gpt + claude average,precision-recall,0.2705,0.9937
+atcoder,gpt + claude average,risk-coverage,0.1661,0.0023
+atcoder,gpt + claude average,precision-recall,0.2881,0.9941
+atcoder,gpt + claude average,risk-coverage,0.1794,0.0022
+atcoder,gpt + claude average,precision-recall,0.3071,0.9944
+atcoder,gpt + claude average,risk-coverage,0.1889,0.0027
+atcoder,gpt + claude average,precision-recall,0.3248,0.9947
+atcoder,gpt + claude average,risk-coverage,0.2005,0.0026
+atcoder,gpt + claude average,precision-recall,0.3458,0.995
+atcoder,gpt + claude average,risk-coverage,0.2132,0.0024
+atcoder,gpt + claude average,precision-recall,0.3672,0.9953
+atcoder,gpt + claude average,risk-coverage,0.2261,0.0034
+atcoder,gpt + claude average,precision-recall,0.3879,0.9956
+atcoder,gpt + claude average,risk-coverage,0.2379,0.0032
+atcoder,gpt + claude average,precision-recall,0.4079,0.9958
+atcoder,gpt + claude average,risk-coverage,0.2504,0.003
+atcoder,gpt + claude average,precision-recall,0.4274,0.995
+atcoder,gpt + claude average,risk-coverage,0.2604,0.0034
+atcoder,gpt + claude average,precision-recall,0.4502,0.9952
+atcoder,gpt + claude average,risk-coverage,0.2732,0.0033
+atcoder,gpt + claude average,precision-recall,0.4695,0.9954
+atcoder,gpt + claude average,risk-coverage,0.2855,0.0031
+atcoder,gpt + claude average,precision-recall,0.4891,0.9956
+atcoder,gpt + claude average,risk-coverage,0.2968,0.003
+atcoder,gpt + claude average,precision-recall,0.5101,0.9958
+atcoder,gpt + claude average,risk-coverage,0.3093,0.0029
+atcoder,gpt + claude average,precision-recall,0.5327,0.996
+atcoder,gpt + claude average,risk-coverage,0.3186,0.0037
+atcoder,gpt + claude average,precision-recall,0.5504,0.9961
+atcoder,gpt + claude average,risk-coverage,0.3313,0.0035
+atcoder,gpt + claude average,precision-recall,0.5681,0.9942
+atcoder,gpt + claude average,risk-coverage,0.3422,0.0034
+atcoder,gpt + claude average,precision-recall,0.5881,0.9944
+atcoder,gpt + claude average,risk-coverage,0.3538,0.0033
+atcoder,gpt + claude average,precision-recall,0.6094,0.9918
+atcoder,gpt + claude average,risk-coverage,0.3653,0.0032
+atcoder,gpt + claude average,precision-recall,0.6321,0.9921
+atcoder,gpt + claude average,risk-coverage,0.3763,0.0049
+atcoder,gpt + claude average,precision-recall,0.6533,0.9924
+atcoder,gpt + claude average,risk-coverage,0.3862,0.0059
+atcoder,gpt + claude average,precision-recall,0.6727,0.9918
+atcoder,gpt + claude average,risk-coverage,0.397,0.0064
+atcoder,gpt + claude average,precision-recall,0.6937,0.9906
+atcoder,gpt + claude average,risk-coverage,0.4059,0.0063
+atcoder,gpt + claude average,precision-recall,0.7115,0.9889
+atcoder,gpt + claude average,risk-coverage,0.4152,0.0068
+atcoder,gpt + claude average,precision-recall,0.7322,0.9892
+atcoder,gpt + claude average,risk-coverage,0.4248,0.0083
+atcoder,gpt + claude average,precision-recall,0.7496,0.9879
+atcoder,gpt + claude average,risk-coverage,0.4358,0.0081
+atcoder,gpt + claude average,precision-recall,0.7739,0.9866
+atcoder,gpt + claude average,risk-coverage,0.4451,0.0079
+atcoder,gpt + claude average,precision-recall,0.7967,0.986
+atcoder,gpt + claude average,risk-coverage,0.4554,0.0077
+atcoder,gpt + claude average,precision-recall,0.8182,0.9853
+atcoder,gpt + claude average,risk-coverage,0.4641,0.0078
+atcoder,gpt + claude average,precision-recall,0.8369,0.9856
+atcoder,gpt + claude average,risk-coverage,0.4736,0.009
+atcoder,gpt + claude average,precision-recall,0.8571,0.9854
+atcoder,gpt + claude average,risk-coverage,0.4844,0.0088
+atcoder,gpt + claude average,precision-recall,0.8746,0.9806
+atcoder,gpt + claude average,risk-coverage,0.493,0.0087
+atcoder,gpt + claude average,precision-recall,0.8911,0.9777
+atcoder,gpt + claude average,risk-coverage,0.5027,0.0091
+atcoder,gpt + claude average,precision-recall,0.9084,0.9756
+atcoder,gpt + claude average,risk-coverage,0.5133,0.0111
+atcoder,gpt + claude average,precision-recall,0.9271,0.9719
+atcoder,gpt + claude average,risk-coverage,0.5211,0.0167
+atcoder,gpt + claude average,precision-recall,0.9425,0.9666
+atcoder,gpt + claude average,risk-coverage,0.5294,0.0219
+atcoder,gpt + claude average,precision-recall,0.9509,0.9567
+atcoder,gpt + claude average,risk-coverage,0.537,0.0304
+atcoder,gpt + claude average,precision-recall,0.9583,0.947
+atcoder,gpt + claude average,risk-coverage,0.5455,0.0344
+atcoder,gpt + claude average,precision-recall,0.9636,0.9349
+atcoder,gpt + claude average,risk-coverage,0.5535,0.0398
+atcoder,gpt + claude average,precision-recall,0.9742,0.9299
+atcoder,gpt + claude average,risk-coverage,0.562,0.0459
+atcoder,gpt + claude average,precision-recall,0.9806,0.9198
+atcoder,gpt + claude average,risk-coverage,0.5715,0.0573
+atcoder,gpt + claude average,precision-recall,0.9873,0.9112
+atcoder,gpt + claude average,risk-coverage,0.5817,0.0707
+atcoder,gpt + claude average,precision-recall,0.9898,0.894
+atcoder,gpt + claude average,risk-coverage,0.5906,0.0828
+atcoder,gpt + claude average,precision-recall,0.9905,0.8775
+atcoder,gpt + claude average,risk-coverage,0.5994,0.094
+atcoder,gpt + claude average,precision-recall,0.9905,0.8629
+atcoder,gpt + claude average,risk-coverage,0.6093,0.1053
+atcoder,gpt + claude average,precision-recall,0.9905,0.8452
+atcoder,gpt + claude average,risk-coverage,0.6186,0.1185
+atcoder,gpt + claude average,precision-recall,0.9919,0.8314
+atcoder,gpt + claude average,risk-coverage,0.627,0.1302
+atcoder,gpt + claude average,precision-recall,0.9922,0.8184
+atcoder,gpt + claude average,risk-coverage,0.637,0.1433
+atcoder,gpt + claude average,precision-recall,0.9922,0.8031
+atcoder,gpt + claude average,risk-coverage,0.6476,0.1568
+atcoder,gpt + claude average,precision-recall,0.9922,0.7899
+atcoder,gpt + claude average,risk-coverage,0.6592,0.1706
+atcoder,gpt + claude average,precision-recall,0.9922,0.7748
+atcoder,gpt + claude average,risk-coverage,0.6675,0.1802
+atcoder,gpt + claude average,precision-recall,0.9937,0.7633
+atcoder,gpt + claude average,risk-coverage,0.6768,0.1915
+atcoder,gpt + claude average,precision-recall,0.9943,0.7517
+atcoder,gpt + claude average,risk-coverage,0.6854,0.2007
+atcoder,gpt + claude average,precision-recall,0.9943,0.7407
+atcoder,gpt + claude average,risk-coverage,0.6953,0.2114
+atcoder,gpt + claude average,precision-recall,0.995,0.7281
+atcoder,gpt + claude average,risk-coverage,0.7043,0.2211
+atcoder,gpt + claude average,precision-recall,0.9959,0.7172
+atcoder,gpt + claude average,risk-coverage,0.7138,0.2315
+atcoder,gpt + claude average,precision-recall,0.9974,0.7059
+atcoder,gpt + claude average,risk-coverage,0.724,0.2423
+atcoder,gpt + claude average,precision-recall,0.9974,0.6933
+atcoder,gpt + claude average,risk-coverage,0.7343,0.2519
+atcoder,gpt + claude average,precision-recall,0.9974,0.681
+atcoder,gpt + claude average,risk-coverage,0.7433,0.261
+atcoder,gpt + claude average,precision-recall,0.9974,0.67
+atcoder,gpt + claude average,risk-coverage,0.7518,0.2686
+atcoder,gpt + claude average,precision-recall,0.9974,0.6575
+atcoder,gpt + claude average,risk-coverage,0.7598,0.2763
+atcoder,gpt + claude average,precision-recall,0.998,0.6491
+atcoder,gpt + claude average,risk-coverage,0.7699,0.2858
+atcoder,gpt + claude average,precision-recall,0.998,0.6375
+atcoder,gpt + claude average,risk-coverage,0.7793,0.2945
+atcoder,gpt + claude average,precision-recall,0.998,0.6274
+atcoder,gpt + claude average,risk-coverage,0.7881,0.3023
+atcoder,gpt + claude average,precision-recall,0.998,0.6168
+atcoder,gpt + claude average,risk-coverage,0.7968,0.3099
+atcoder,gpt + claude average,precision-recall,0.998,0.6061
+atcoder,gpt + claude average,risk-coverage,0.807,0.3187
+atcoder,gpt + claude average,precision-recall,0.9983,0.5982
+atcoder,gpt + claude average,risk-coverage,0.816,0.3259
+atcoder,gpt + claude average,precision-recall,0.9983,0.5884
+atcoder,gpt + claude average,risk-coverage,0.825,0.3333
+atcoder,gpt + claude average,precision-recall,0.9983,0.5795
+atcoder,gpt + claude average,risk-coverage,0.8343,0.3407
+atcoder,gpt + claude average,precision-recall,0.9989,0.5702
+atcoder,gpt + claude average,risk-coverage,0.8439,0.3482
+atcoder,gpt + claude average,precision-recall,0.9989,0.5612
+atcoder,gpt + claude average,risk-coverage,0.8533,0.3554
+atcoder,gpt + claude average,precision-recall,0.9989,0.5532
+atcoder,gpt + claude average,risk-coverage,0.8613,0.3613
+atcoder,gpt + claude average,precision-recall,0.9991,0.5469
+atcoder,gpt + claude average,risk-coverage,0.8698,0.3676
+atcoder,gpt + claude average,precision-recall,0.9991,0.5382
+atcoder,gpt + claude average,risk-coverage,0.8777,0.3733
+atcoder,gpt + claude average,precision-recall,0.9991,0.5299
+atcoder,gpt + claude average,risk-coverage,0.8873,0.3792
+atcoder,gpt + claude average,precision-recall,0.9994,0.523
+atcoder,gpt + claude average,risk-coverage,0.8957,0.385
+atcoder,gpt + claude average,precision-recall,0.9997,0.5166
+atcoder,gpt + claude average,risk-coverage,0.9046,0.3911
+atcoder,gpt + claude average,precision-recall,0.9997,0.5092
+atcoder,gpt + claude average,risk-coverage,0.9135,0.397
+atcoder,gpt + claude average,precision-recall,0.9997,0.5029
+atcoder,gpt + claude average,risk-coverage,0.9234,0.4035
+atcoder,gpt + claude average,precision-recall,0.9997,0.4963
+atcoder,gpt + claude average,risk-coverage,0.9314,0.4086
+atcoder,gpt + claude average,precision-recall,0.9997,0.4903
+atcoder,gpt + claude average,risk-coverage,0.9402,0.4142
+atcoder,gpt + claude average,precision-recall,0.9997,0.4839
+atcoder,gpt + claude average,risk-coverage,0.9493,0.4198
+atcoder,gpt + claude average,precision-recall,0.9997,0.4774
+atcoder,gpt + claude average,risk-coverage,0.9568,0.4243
+atcoder,gpt + claude average,precision-recall,1.0,0.472
+atcoder,gpt + claude average,risk-coverage,0.9645,0.4289
+atcoder,gpt + claude average,precision-recall,1.0,0.4665
+atcoder,gpt + claude average,risk-coverage,0.9729,0.4339
+atcoder,gpt + claude average,precision-recall,1.0,0.461
+atcoder,gpt + claude average,risk-coverage,0.9826,0.4394
+atcoder,gpt + claude average,precision-recall,1.0,0.4554
+atcoder,gpt + claude average,risk-coverage,0.991,0.4442
+atcoder,gpt + claude average,precision-recall,1.0,0.4492
+atcoder,gpt + claude average,risk-coverage,1.0,0.4492

@@ -1,0 +1,7 @@
+setting,model,programs,within_problem_auc,lo,hi
+aoj,ft_code,2000,0.6229,0.5709,0.67
+aoj,ft_stmt,2000,0.6382,0.589,0.684
+aoj,esh,2000,0.7046,0.6536,0.7444
+atcoder,ft_code,2000,0.5657,0.5108,0.6111
+atcoder,ft_stmt,2000,0.6043,0.5544,0.65
+atcoder,esh,2000,0.6426,0.5917,0.6873

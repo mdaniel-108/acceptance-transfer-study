@@ -1,0 +1,27 @@
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llrrrrrrrr}
+\toprule
+& & \multicolumn{4}{c}{Global budget} & \multicolumn{4}{c}{Within-problem budget} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+Population & Route & Sent & Recall & Precision & \makecell{Times random\\(95\% CI)} & Sent & Recall & Precision & \makecell{Times random\\(95\% CI)} \\
+\midrule
+AOJ & gpt-6.2-sol & 0.194 & 0.313 & 0.900 & \textbf{1.71} (1.47, 1.99) & 0.183 & 0.275 & 0.917 & \textbf{1.49} (1.26, 1.65) \\
+AOJ & claude-sonnet-5-6 & 0.194 & 0.271 & 0.974 & \textbf{1.70} (1.44, 2.00) & 0.183 & 0.238 & 0.978 & \textbf{1.46} (1.21, 1.64) \\
+AOJ & Trained predictor alone & 0.194 & 0.328 & 0.714 & -- & 0.183 & 0.290 & 0.668 & -- \\
+\addlinespace
+AtCoder & gpt-6.2-sol & 0.198 & 0.322 & 0.965 & \textbf{1.68} (1.48, 1.93) & 0.184 & 0.268 & 0.960 & \textbf{1.37} (1.21, 1.49) \\
+AtCoder & claude-sonnet-5-6 & 0.198 & 0.289 & 0.982 & \textbf{1.63} (1.41, 1.89) & 0.184 & 0.241 & 0.990 & \textbf{1.34} (1.17, 1.49) \\
+AtCoder & Trained predictor alone & 0.198 & 0.325 & 0.737 & -- & 0.184 & 0.277 & 0.674 & -- \\
+\addlinespace
+PCK 2026 & gpt-6.2-sol & 0.200 & 0.257 & 0.907 & 1.30 (0.87, 2.01) & 0.204 & 0.204 & 0.899 & 1.03 (0.77, 1.46) \\
+PCK 2026 & claude-sonnet-5-6 & 0.200 & 0.234 & 0.973 & 1.26 (0.84, 1.92) & 0.204 & 0.194 & 0.952 & 1.04 (0.72, 1.46) \\
+PCK 2026 & claude-opus-5-6 & 0.200 & 0.247 & 0.974 & 1.28 (0.86, 2.00) & 0.204 & 0.201 & 0.953 & 1.04 (0.77, 1.48) \\
+PCK 2026 & Trained predictor alone & 0.200 & 0.260 & 0.745 & -- & 0.204 & 0.204 & 0.574 & -- \\
+\addlinespace
+AI answers & gpt-6.2-sol & 0.199 & 0.208 & 0.930 & 1.06 (0.52, 1.53) & 0.202 & 0.167 & 0.941 & 0.83 (0.53, 1.20) \\
+AI answers & claude-sonnet-5-6 & 0.199 & 0.172 & 0.971 & 0.95 (0.40, 1.47) & 0.202 & 0.146 & 1.000 & 0.79 (0.44, 1.21) \\
+AI answers & claude-opus-5-6 & 0.199 & 0.193 & 0.974 & 1.01 (0.51, 1.53) & 0.202 & 0.156 & 1.000 & 0.80 (0.53, 1.19) \\
+AI answers & Trained predictor alone & 0.199 & 0.208 & 0.702 & -- & 0.202 & 0.167 & 0.552 & -- \\
+\bottomrule
+\end{tabular}

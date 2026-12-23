@@ -1,0 +1,97 @@
+site,model,measure,value
+aoj,history predictor,failure recall at 5% false alarms,0.207
+aoj,history predictor,failure recall at 10% false alarms,0.3395
+aoj,history predictor,failure recall at 20% false alarms,0.5182
+aoj,history predictor,"expected cost per program, ratio 1",0.3217
+aoj,history predictor,"expected cost without a predictor, ratio 1",0.423
+aoj,history predictor,"expected cost per program, ratio 5",0.531
+aoj,history predictor,"expected cost without a predictor, ratio 5",0.577
+aoj,history predictor,"expected cost per program, ratio 10",0.5381
+aoj,history predictor,"expected cost without a predictor, ratio 10",0.577
+aoj,execution + structure,failure recall at 5% false alarms,0.083
+aoj,execution + structure,failure recall at 10% false alarms,0.1607
+aoj,execution + structure,failure recall at 20% false alarms,0.339
+aoj,history only,failure recall at 5% false alarms,0.2045
+aoj,history only,failure recall at 10% false alarms,0.3151
+aoj,history only,failure recall at 20% false alarms,0.4915
+aoj,"fine-tuned, code only",failure recall at 5% false alarms,0.0939
+aoj,"fine-tuned, code only",failure recall at 10% false alarms,0.2056
+aoj,"fine-tuned, code only",failure recall at 20% false alarms,0.3917
+aoj,"fine-tuned, statement + code",failure recall at 5% false alarms,0.1125
+aoj,"fine-tuned, statement + code",failure recall at 10% false alarms,0.2292
+aoj,"fine-tuned, statement + code",failure recall at 20% false alarms,0.4022
+aoj,gpt-6.2-sol,failure recall at 5% false alarms,0.5152
+aoj,gpt-6.2-sol,failure recall at 10% false alarms,0.8814
+aoj,gpt-6.2-sol,failure recall at 20% false alarms,0.9422
+aoj,gpt-6.2-sol,"expected cost per program, ratio 1",0.1257
+aoj,gpt-6.2-sol,"expected cost without a predictor, ratio 1",0.423
+aoj,gpt-6.2-sol,"expected cost per program, ratio 5",0.2404
+aoj,gpt-6.2-sol,"expected cost without a predictor, ratio 5",0.577
+aoj,gpt-6.2-sol,"expected cost per program, ratio 10",0.345
+aoj,gpt-6.2-sol,"expected cost without a predictor, ratio 10",0.577
+aoj,claude-sonnet-5-6,failure recall at 5% false alarms,0.8305
+aoj,claude-sonnet-5-6,failure recall at 10% false alarms,0.9095
+aoj,claude-sonnet-5-6,failure recall at 20% false alarms,0.9479
+aoj,claude-sonnet-5-6,"expected cost per program, ratio 1",0.1017
+aoj,claude-sonnet-5-6,"expected cost without a predictor, ratio 1",0.423
+aoj,claude-sonnet-5-6,"expected cost per program, ratio 5",0.2555
+aoj,claude-sonnet-5-6,"expected cost without a predictor, ratio 5",0.577
+aoj,claude-sonnet-5-6,"expected cost per program, ratio 10",0.3797
+aoj,claude-sonnet-5-6,"expected cost without a predictor, ratio 10",0.577
+aoj,gpt + claude average,failure recall at 5% false alarms,0.8212
+aoj,gpt + claude average,failure recall at 10% false alarms,0.8913
+aoj,gpt + claude average,failure recall at 20% false alarms,0.9567
+aoj,gpt + claude average,"expected cost per program, ratio 1",0.1083
+aoj,gpt + claude average,"expected cost without a predictor, ratio 1",0.423
+aoj,gpt + claude average,"expected cost per program, ratio 5",0.2038
+aoj,gpt + claude average,"expected cost without a predictor, ratio 5",0.577
+aoj,gpt + claude average,"expected cost per program, ratio 10",0.2926
+aoj,gpt + claude average,"expected cost without a predictor, ratio 10",0.577
+atcoder,history predictor,failure recall at 5% false alarms,0.1911
+atcoder,history predictor,failure recall at 10% false alarms,0.3303
+atcoder,history predictor,failure recall at 20% false alarms,0.4716
+atcoder,history predictor,"expected cost per program, ratio 1",0.3448
+atcoder,history predictor,"expected cost without a predictor, ratio 1",0.4492
+atcoder,history predictor,"expected cost per program, ratio 5",0.5885
+atcoder,history predictor,"expected cost without a predictor, ratio 5",0.5508
+atcoder,history predictor,"expected cost per program, ratio 10",0.5666
+atcoder,history predictor,"expected cost without a predictor, ratio 10",0.5508
+atcoder,execution + structure,failure recall at 5% false alarms,0.1177
+atcoder,execution + structure,failure recall at 10% false alarms,0.2146
+atcoder,execution + structure,failure recall at 20% false alarms,0.354
+atcoder,history only,failure recall at 5% false alarms,0.1833
+atcoder,history only,failure recall at 10% false alarms,0.298
+atcoder,history only,failure recall at 20% false alarms,0.4743
+atcoder,"fine-tuned, code only",failure recall at 5% false alarms,0.1465
+atcoder,"fine-tuned, code only",failure recall at 10% false alarms,0.2695
+atcoder,"fine-tuned, code only",failure recall at 20% false alarms,0.4123
+atcoder,"fine-tuned, statement + code",failure recall at 5% false alarms,0.1551
+atcoder,"fine-tuned, statement + code",failure recall at 10% false alarms,0.2287
+atcoder,"fine-tuned, statement + code",failure recall at 20% false alarms,0.4165
+atcoder,gpt-6.2-sol,failure recall at 5% false alarms,0.9528
+atcoder,gpt-6.2-sol,failure recall at 10% false alarms,0.9811
+atcoder,gpt-6.2-sol,failure recall at 20% false alarms,0.9891
+atcoder,gpt-6.2-sol,"expected cost per program, ratio 1",0.0468
+atcoder,gpt-6.2-sol,"expected cost without a predictor, ratio 1",0.4492
+atcoder,gpt-6.2-sol,"expected cost per program, ratio 5",0.098
+atcoder,gpt-6.2-sol,"expected cost without a predictor, ratio 5",0.5508
+atcoder,gpt-6.2-sol,"expected cost per program, ratio 10",0.1599
+atcoder,gpt-6.2-sol,"expected cost without a predictor, ratio 10",0.5508
+atcoder,claude-sonnet-5-6,failure recall at 5% false alarms,0.9694
+atcoder,claude-sonnet-5-6,failure recall at 10% false alarms,0.9806
+atcoder,claude-sonnet-5-6,failure recall at 20% false alarms,0.9865
+atcoder,claude-sonnet-5-6,"expected cost per program, ratio 1",0.0553
+atcoder,claude-sonnet-5-6,"expected cost without a predictor, ratio 1",0.4492
+atcoder,claude-sonnet-5-6,"expected cost per program, ratio 5",0.1383
+atcoder,claude-sonnet-5-6,"expected cost without a predictor, ratio 5",0.5508
+atcoder,claude-sonnet-5-6,"expected cost per program, ratio 10",0.2256
+atcoder,claude-sonnet-5-6,"expected cost without a predictor, ratio 10",0.5508
+atcoder,gpt + claude average,failure recall at 5% false alarms,0.9598
+atcoder,gpt + claude average,failure recall at 10% false alarms,0.9898
+atcoder,gpt + claude average,failure recall at 20% false alarms,0.9922
+atcoder,gpt + claude average,"expected cost per program, ratio 1",0.0466
+atcoder,gpt + claude average,"expected cost without a predictor, ratio 1",0.4492
+atcoder,gpt + claude average,"expected cost per program, ratio 5",0.091
+atcoder,gpt + claude average,"expected cost without a predictor, ratio 5",0.5508
+atcoder,gpt + claude average,"expected cost per program, ratio 10",0.1399
+atcoder,gpt + claude average,"expected cost without a predictor, ratio 10",0.5508

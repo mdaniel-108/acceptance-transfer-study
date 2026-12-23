@@ -1,0 +1,33 @@
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llrrrrrr}
+\caption{\SCAP}\label{\SLAB}\\
+\toprule
+Judge & Predictor & \makecell{Recall at\\5\% FA} & \makecell{Recall at\\10\% FA} & \makecell{Recall at\\20\% FA} & \makecell{Cost,\\ratio 1} & \makecell{Cost,\\ratio 5} & \makecell{Cost,\\ratio 10} \\
+\midrule
+\endfirsthead
+\toprule
+Judge & Predictor & \makecell{Recall at\\5\% FA} & \makecell{Recall at\\10\% FA} & \makecell{Recall at\\20\% FA} & \makecell{Cost,\\ratio 1} & \makecell{Cost,\\ratio 5} & \makecell{Cost,\\ratio 10} \\
+\midrule
+\endhead
+AOJ & Trained predictor (E+S+H) & 0.207 & 0.340 & 0.518 & 0.322 & 0.531 & 0.538 \\
+AOJ & History (H) & 0.204 & 0.315 & 0.491 & -- & -- & -- \\
+AOJ & Execution + structure (E+S) & 0.083 & 0.161 & 0.339 & -- & -- & -- \\
+AOJ & Fine-tuned, code & 0.094 & 0.206 & 0.392 & -- & -- & -- \\
+AOJ & Fine-tuned, statement + code & 0.113 & 0.229 & 0.402 & -- & -- & -- \\
+AOJ & LLM reviewer: gpt-6.2-sol & 0.515 & 0.881 & 0.942 & 0.126 & 0.240 & 0.345 \\
+AOJ & LLM reviewer: claude-sonnet-5-6 & 0.831 & 0.909 & 0.948 & 0.102 & 0.256 & 0.380 \\
+AOJ & Mean of the two LLM reviewers & 0.821 & 0.891 & 0.957 & 0.108 & 0.204 & 0.293 \\
+AOJ & No predictor (flag none or all) & -- & -- & -- & 0.423 & 0.577 & 0.577 \\
+\addlinespace
+AtCoder & Trained predictor (E+S+H) & 0.191 & 0.330 & 0.472 & 0.345 & 0.589 & 0.567 \\
+AtCoder & History (H) & 0.183 & 0.298 & 0.474 & -- & -- & -- \\
+AtCoder & Execution + structure (E+S) & 0.118 & 0.215 & 0.354 & -- & -- & -- \\
+AtCoder & Fine-tuned, code & 0.146 & 0.270 & 0.412 & -- & -- & -- \\
+AtCoder & Fine-tuned, statement + code & 0.155 & 0.229 & 0.416 & -- & -- & -- \\
+AtCoder & LLM reviewer: gpt-6.2-sol & 0.953 & 0.981 & 0.989 & 0.047 & 0.098 & 0.160 \\
+AtCoder & LLM reviewer: claude-sonnet-5-6 & 0.969 & 0.981 & 0.987 & 0.055 & 0.138 & 0.226 \\
+AtCoder & Mean of the two LLM reviewers & 0.960 & 0.990 & 0.992 & 0.047 & 0.091 & 0.140 \\
+AtCoder & No predictor (flag none or all) & -- & -- & -- & 0.449 & 0.551 & 0.551 \\
+\bottomrule
+\end{longtable}

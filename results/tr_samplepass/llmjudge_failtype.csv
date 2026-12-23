@@ -1,0 +1,29 @@
+setting,failure,model,problems,failures,accepted,within_problem_auc,lo,hi
+aoj,Wrong Answer,execution + structure + history,98,659,980,0.6969,0.6346,0.7478
+aoj,Wrong Answer,execution + structure,98,659,980,0.5259,0.4657,0.5815
+aoj,Wrong Answer,history,98,659,980,0.6965,0.6299,0.746
+aoj,Wrong Answer,"fine-tuned, code only",98,659,980,0.6167,0.5547,0.6688
+aoj,Wrong Answer,"fine-tuned, statement + code",98,659,980,0.6425,0.5852,0.6919
+aoj,Wrong Answer,gpt-6.2-sol,98,659,980,0.9383,0.914,0.9611
+aoj,Wrong Answer,claude-sonnet-5-6,98,659,980,0.9653,0.9423,0.9857
+aoj,Time Limit Exceeded,execution + structure + history,52,124,520,0.7744,0.6725,0.8704
+aoj,Time Limit Exceeded,execution + structure,52,124,520,0.6224,0.5153,0.7372
+aoj,Time Limit Exceeded,history,52,124,520,0.7654,0.6702,0.8582
+aoj,Time Limit Exceeded,"fine-tuned, code only",52,124,520,0.6548,0.5511,0.7622
+aoj,Time Limit Exceeded,"fine-tuned, statement + code",52,124,520,0.6567,0.5503,0.7615
+aoj,Time Limit Exceeded,gpt-6.2-sol,52,124,520,0.9312,0.8752,0.9691
+aoj,Time Limit Exceeded,claude-sonnet-5-6,52,124,520,0.965,0.9142,0.9945
+atcoder,Wrong Answer,execution + structure + history,99,731,990,0.6353,0.5763,0.6875
+atcoder,Wrong Answer,execution + structure,99,731,990,0.5394,0.4868,0.5926
+atcoder,Wrong Answer,history,99,731,990,0.6338,0.578,0.6803
+atcoder,Wrong Answer,"fine-tuned, code only",99,731,990,0.5472,0.4861,0.6075
+atcoder,Wrong Answer,"fine-tuned, statement + code",99,731,990,0.5945,0.5334,0.6475
+atcoder,Wrong Answer,gpt-6.2-sol,99,731,990,0.9591,0.9402,0.9757
+atcoder,Wrong Answer,claude-sonnet-5-6,99,731,990,0.9817,0.9644,0.9938
+atcoder,Time Limit Exceeded,execution + structure + history,45,135,450,0.6648,0.5473,0.7624
+atcoder,Time Limit Exceeded,execution + structure,45,135,450,0.5807,0.4678,0.6922
+atcoder,Time Limit Exceeded,history,45,135,450,0.6563,0.5408,0.7454
+atcoder,Time Limit Exceeded,"fine-tuned, code only",45,135,450,0.6221,0.5055,0.7309
+atcoder,Time Limit Exceeded,"fine-tuned, statement + code",45,135,450,0.6597,0.5528,0.756
+atcoder,Time Limit Exceeded,gpt-6.2-sol,45,135,450,0.9742,0.9407,0.9927
+atcoder,Time Limit Exceeded,claude-sonnet-5-6,45,135,450,0.9783,0.9392,0.9993

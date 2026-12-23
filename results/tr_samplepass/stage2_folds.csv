@@ -1,0 +1,51 @@
+judge,fold,model,programs,problems,roc_auc,within_problem_auc
+aoj,1,execution + structure + history,23460,260,0.7717,0.7156
+aoj,1,execution + structure,23460,260,0.6437,0.5778
+aoj,1,history,23460,260,0.7612,0.7075
+aoj,1,"fine-tuned, code only",23460,260,0.6938,0.6145
+aoj,1,"fine-tuned, statement + code",23460,260,0.7041,0.6384
+aoj,2,execution + structure + history,23468,264,0.7664,0.701
+aoj,2,execution + structure,23468,264,0.6421,0.5781
+aoj,2,history,23468,264,0.7537,0.6928
+aoj,2,"fine-tuned, code only",23468,264,0.705,0.6516
+aoj,2,"fine-tuned, statement + code",23468,264,0.7025,0.6543
+aoj,3,execution + structure + history,23527,266,0.7733,0.708
+aoj,3,execution + structure,23527,266,0.6593,0.5865
+aoj,3,history,23527,266,0.7542,0.6948
+aoj,3,"fine-tuned, code only",23527,266,0.7005,0.633
+aoj,3,"fine-tuned, statement + code",23527,266,0.7066,0.6482
+aoj,4,execution + structure + history,23517,272,0.7736,0.7084
+aoj,4,execution + structure,23517,272,0.6704,0.5794
+aoj,4,history,23517,272,0.7562,0.701
+aoj,4,"fine-tuned, code only",23517,272,0.7079,0.6335
+aoj,4,"fine-tuned, statement + code",23517,272,0.7114,0.6501
+aoj,5,execution + structure + history,23506,259,0.7758,0.7166
+aoj,5,execution + structure,23506,259,0.6506,0.5962
+aoj,5,history,23506,259,0.7624,0.7028
+aoj,5,"fine-tuned, code only",23506,259,0.7202,0.65
+aoj,5,"fine-tuned, statement + code",23506,259,0.7065,0.6533
+atcoder,1,execution + structure + history,22307,269,0.745,0.64
+atcoder,1,execution + structure,22307,269,0.6885,0.5715
+atcoder,1,history,22307,269,0.695,0.6185
+atcoder,1,"fine-tuned, code only",22307,269,0.7119,0.5968
+atcoder,1,"fine-tuned, statement + code",22307,269,0.7273,0.6321
+atcoder,2,execution + structure + history,22307,272,0.7269,0.6273
+atcoder,2,execution + structure,22307,272,0.6623,0.5608
+atcoder,2,history,22307,272,0.687,0.6121
+atcoder,2,"fine-tuned, code only",22307,272,0.7041,0.5985
+atcoder,2,"fine-tuned, statement + code",22307,272,0.7095,0.6067
+atcoder,3,execution + structure + history,22234,279,0.7437,0.6333
+atcoder,3,execution + structure,22234,279,0.6971,0.5761
+atcoder,3,history,22234,279,0.6886,0.6101
+atcoder,3,"fine-tuned, code only",22234,279,0.717,0.6028
+atcoder,3,"fine-tuned, statement + code",22234,279,0.7237,0.612
+atcoder,4,execution + structure + history,22317,267,0.735,0.6364
+atcoder,4,execution + structure,22317,267,0.6767,0.5768
+atcoder,4,history,22317,267,0.6876,0.6116
+atcoder,4,"fine-tuned, code only",22317,267,0.715,0.6043
+atcoder,4,"fine-tuned, statement + code",22317,267,0.7133,0.6226
+atcoder,5,execution + structure + history,22246,273,0.7354,0.6418
+atcoder,5,execution + structure,22246,273,0.6747,0.5672
+atcoder,5,history,22246,273,0.6952,0.6253
+atcoder,5,"fine-tuned, code only",22246,273,0.7016,0.6013
+atcoder,5,"fine-tuned, statement + code",22246,273,0.7114,0.623

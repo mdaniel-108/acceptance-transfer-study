@@ -1,0 +1,24 @@
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+& \multicolumn{2}{c}{AOJ, unseen problems} & \multicolumn{2}{c}{AtCoder, unseen problems} & \multicolumn{2}{c}{AOJ to AtCoder} & \multicolumn{2}{c}{AtCoder to AOJ} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Predictor & Within problem & Pooled & Within problem & Pooled & Within problem & Pooled & Within problem & Pooled \\
+\midrule
+\multicolumn{9}{l}{\emph{Trained predictors}} \\
+\quad Execution (E) & 0.518 (0.507, 0.526) & 0.530 & 0.504 (0.495, 0.511) & 0.519 & 0.511 (0.503, 0.519) & 0.521 & 0.516 (0.506, 0.524) & 0.531 \\
+\quad Structure (S) & 0.580 (0.566, 0.586) & 0.651 & 0.569 (0.558, 0.577) & 0.679 & 0.559 (0.547, 0.566) & 0.657 & 0.567 (0.554, 0.574) & 0.632 \\
+\quad Execution + structure (E+S) & 0.584 (0.570, 0.591) & 0.653 & 0.571 (0.559, 0.578) & 0.680 & 0.558 (0.547, 0.566) & 0.657 & 0.571 (0.558, 0.579) & 0.635 \\
+\quad History (H) & 0.700 (0.682, 0.705) & 0.757 & 0.616 (0.602, 0.621) & 0.691 & 0.602 (0.590, 0.606) & 0.681 & \textbf{0.691} (0.674, 0.696) & 0.744 \\
+\quad Trained predictor (E+S+H) & \textbf{0.710} (0.693, 0.714) & 0.772 & \textbf{0.636} (0.623, 0.642) & 0.737 & \textbf{0.613} (0.599, 0.616) & 0.708 & 0.683 (0.666, 0.688) & 0.742 \\
+\addlinespace
+\multicolumn{9}{l}{\emph{Reference predictors}} \\
+\quad Code tokens & 0.592 (0.580, 0.601) & 0.617 & 0.579 (0.568, 0.587) & 0.642 & 0.560 (0.548, 0.567) & 0.579 & 0.567 (0.554, 0.574) & 0.608 \\
+\quad Online Elo (code-free) & 0.651 (0.631, 0.655) & 0.684 & 0.575 (0.562, 0.578) & 0.599 & 0.575 (0.562, 0.578) & 0.599 & 0.651 (0.631, 0.655) & 0.684 \\
+\addlinespace
+\multicolumn{9}{l}{\emph{Fine-tuned code models}} \\
+\quad Fine-tuned, code & 0.637 (0.620, 0.647) & 0.705 & 0.601 (0.589, 0.609) & 0.710 & 0.552 (0.540, 0.559) & 0.627 & 0.586 (0.573, 0.594) & 0.645 \\
+\quad Fine-tuned, statement + code & 0.649 (0.634, 0.660) & 0.706 & 0.619 (0.608, 0.627) & 0.717 & 0.565 (0.554, 0.573) & 0.623 & 0.601 (0.587, 0.609) & 0.629 \\
+\bottomrule
+\end{tabular}

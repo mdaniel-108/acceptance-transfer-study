@@ -1,0 +1,13 @@
+setting,model,n,roc_auc,within_problem_auc,within_lo,within_hi,failure_recall_20,failure_precision_20
+aoj,execution + structure + history,117478,0.7721,0.7099,0.6926,0.7153,0.361,0.7201
+aoj,execution + structure,117478,0.6528,0.5836,0.5701,0.5922,0.2872,0.573
+aoj,history,117478,0.7575,0.6998,0.682,0.7054,0.3514,0.701
+aoj,"fine-tuned, code only",117478,0.7053,0.6366,0.62,0.6466,0.3097,0.6177
+aoj,"fine-tuned, statement + code",117478,0.7057,0.6489,0.6341,0.6598,0.3088,0.6159
+aoj,execution + structure minus execution + structure + history,117478,,-0.1263,-0.1343,-0.111,,
+aoj,history minus execution + structure + history,117478,,-0.0101,-0.0133,-0.0075,,
+aoj,"fine-tuned, code only minus execution + structure + history",117478,,-0.0734,-0.0801,-0.0573,,
+aoj,"fine-tuned, statement + code minus execution + structure + history",117478,,-0.061,-0.0668,-0.0458,,
+aoj,"fine-tuned, statement + code minus fine-tuned, code only",117478,,0.0123,0.0056,0.0194,,
+aoj,"fine-tuned, code only minus execution + structure",117478,,0.0529,0.0409,0.0635,,
+aoj,"fine-tuned, statement + code minus execution + structure",117478,,0.0653,0.0538,0.0758,,

@@ -1,0 +1,33 @@
+site,weighted,model,brier,reliability,resolution,uncertainty,ece
+aoj,True,history predictor,0.2007,0.0008,0.0433,0.2441,0.0227
+aoj,True,execution + structure,0.2376,0.0021,0.0098,0.2441,0.0281
+aoj,True,history only,0.2041,0.0022,0.0404,0.2441,0.0312
+aoj,True,"fine-tuned, code only",0.2235,0.0024,0.0222,0.2441,0.0367
+aoj,True,"fine-tuned, statement + code",0.2252,0.0025,0.0205,0.2441,0.0446
+aoj,True,gpt-6.2-sol,0.1132,0.0226,0.152,0.2441,0.1133
+aoj,True,claude-sonnet-5-6,0.078,0.0061,0.1707,0.2441,0.0482
+aoj,True,gpt + claude average,0.0739,0.0024,0.1713,0.2441,0.0287
+aoj,False,history predictor,0.2264,0.0089,0.0316,0.25,0.0851
+aoj,False,execution + structure,0.2646,0.0163,0.0033,0.25,0.098
+aoj,False,history only,0.2252,0.0098,0.033,0.25,0.0832
+aoj,False,"fine-tuned, code only",0.2503,0.0122,0.0117,0.25,0.0967
+aoj,False,"fine-tuned, statement + code",0.2499,0.0133,0.0125,0.25,0.0924
+aoj,False,gpt-6.2-sol,0.1293,0.0206,0.1398,0.25,0.1248
+aoj,False,claude-sonnet-5-6,0.1021,0.0142,0.1603,0.25,0.0827
+aoj,False,gpt + claude average,0.0908,0.0021,0.1599,0.25,0.0357
+atcoder,True,history predictor,0.2161,0.0029,0.0337,0.2474,0.0464
+atcoder,True,execution + structure,0.2359,0.0031,0.014,0.2474,0.0387
+atcoder,True,history only,0.2221,0.0023,0.0266,0.2474,0.0467
+atcoder,True,"fine-tuned, code only",0.2296,0.0025,0.0202,0.2474,0.0266
+atcoder,True,"fine-tuned, statement + code",0.2278,0.0019,0.0194,0.2474,0.028
+atcoder,True,gpt-6.2-sol,0.0448,0.0027,0.2047,0.2474,0.0431
+atcoder,True,claude-sonnet-5-6,0.0437,0.01,0.2125,0.2474,0.0445
+atcoder,True,gpt + claude average,0.0331,0.0021,0.2155,0.2474,0.0183
+atcoder,False,history predictor,0.2471,0.0126,0.0152,0.25,0.0846
+atcoder,False,execution + structure,0.2647,0.0174,0.0028,0.25,0.0995
+atcoder,False,history only,0.2452,0.0105,0.0147,0.25,0.0901
+atcoder,False,"fine-tuned, code only",0.2659,0.019,0.0039,0.25,0.096
+atcoder,False,"fine-tuned, statement + code",0.259,0.0149,0.0047,0.25,0.0937
+atcoder,False,gpt-6.2-sol,0.0596,0.0039,0.1937,0.25,0.0577
+atcoder,False,claude-sonnet-5-6,0.0558,0.0108,0.2035,0.25,0.0549
+atcoder,False,gpt + claude average,0.0449,0.0027,0.2066,0.25,0.0257

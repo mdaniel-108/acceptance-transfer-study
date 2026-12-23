@@ -1,0 +1,50 @@
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{lllrrrr}
+\caption{\SCAP}\label{\SLAB}\\
+\toprule
+Reviewer & Judge & Reason category & Flagged & \makecell{Flagged and\\rejected} & \makecell{Rejected\\as TLE} & \makecell{Rejected\\as WA} \\
+\midrule
+\endfirsthead
+\toprule
+Reviewer & Judge & Reason category & Flagged & \makecell{Flagged and\\rejected} & \makecell{Rejected\\as TLE} & \makecell{Rejected\\as WA} \\
+\midrule
+\endhead
+gpt-6.2-sol & AOJ & time complexity & 144 & 110 & 56 & 30 \\
+gpt-6.2-sol & AOJ & overflow or precision & 115 & 84 & 6 & 65 \\
+gpt-6.2-sol & AOJ & edge case & 66 & 55 & 2 & 43 \\
+gpt-6.2-sol & AOJ & output format & 286 & 256 & 14 & 222 \\
+gpt-6.2-sol & AOJ & memory & 35 & 22 & 2 & 5 \\
+gpt-6.2-sol & AOJ & logic & 112 & 89 & 7 & 74 \\
+gpt-6.2-sol & AOJ & other or none & 351 & 296 & 34 & 201 \\
+gpt-6.2-sol & AOJ & confident miss: p>=0.9 and rejected & 78 & 0 & 0 & 0 \\
+gpt-6.2-sol & AOJ & confident false alarm: p<=0.1 and accepted & 149 & 0 & 0 & 0 \\
+gpt-6.2-sol & AtCoder & time complexity & 106 & 102 & 75 & 19 \\
+gpt-6.2-sol & AtCoder & overflow or precision & 99 & 84 & 4 & 68 \\
+gpt-6.2-sol & AtCoder & edge case & 55 & 52 & 2 & 44 \\
+gpt-6.2-sol & AtCoder & output format & 458 & 431 & 3 & 406 \\
+gpt-6.2-sol & AtCoder & memory & 17 & 16 & 8 & 2 \\
+gpt-6.2-sol & AtCoder & logic & 68 & 60 & 4 & 47 \\
+gpt-6.2-sol & AtCoder & other or none & 229 & 209 & 26 & 126 \\
+gpt-6.2-sol & AtCoder & confident miss: p>=0.9 and rejected & 43 & 0 & 0 & 0 \\
+gpt-6.2-sol & AtCoder & confident false alarm: p<=0.1 and accepted & 73 & 0 & 0 & 0 \\
+claude-sonnet-5-6 & AOJ & time complexity & 101 & 96 & 37 & 36 \\
+claude-sonnet-5-6 & AOJ & overflow or precision & 105 & 88 & 3 & 65 \\
+claude-sonnet-5-6 & AOJ & edge case & 54 & 53 & 5 & 39 \\
+claude-sonnet-5-6 & AOJ & output format & 139 & 133 & 7 & 109 \\
+claude-sonnet-5-6 & AOJ & memory & 19 & 19 & 7 & 5 \\
+claude-sonnet-5-6 & AOJ & logic & 219 & 207 & 15 & 168 \\
+claude-sonnet-5-6 & AOJ & other or none & 196 & 186 & 16 & 147 \\
+claude-sonnet-5-6 & AOJ & confident miss: p>=0.9 and rejected & 91 & 0 & 0 & 0 \\
+claude-sonnet-5-6 & AOJ & confident false alarm: p<=0.1 and accepted & 11 & 0 & 0 & 0 \\
+claude-sonnet-5-6 & AtCoder & time complexity & 101 & 101 & 54 & 32 \\
+claude-sonnet-5-6 & AtCoder & overflow or precision & 92 & 92 & 6 & 71 \\
+claude-sonnet-5-6 & AtCoder & edge case & 72 & 71 & 4 & 56 \\
+claude-sonnet-5-6 & AtCoder & output format & 267 & 259 & 0 & 247 \\
+claude-sonnet-5-6 & AtCoder & memory & 21 & 21 & 9 & 4 \\
+claude-sonnet-5-6 & AtCoder & logic & 152 & 150 & 11 & 119 \\
+claude-sonnet-5-6 & AtCoder & other or none & 202 & 190 & 17 & 145 \\
+claude-sonnet-5-6 & AtCoder & confident miss: p>=0.9 and rejected & 62 & 0 & 0 & 0 \\
+claude-sonnet-5-6 & AtCoder & confident false alarm: p<=0.1 and accepted & 9 & 0 & 0 & 0 \\
+\bottomrule
+\end{longtable}
