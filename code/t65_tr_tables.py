@@ -130,7 +130,7 @@ def t_datasets():
         nm, yr, rl = role[p]
         rows.append(f"{nm} & {yr} & {rl} & {int(r.problems)} & {n:,} & {k:,} ({k / n:.1%}) \\\\".replace("%", "\\%"))
     write("tab_datasets", tabular("lllrrr", "Dataset & Period & Role & Problems & \\makecell{Sample-\\\\passing} & "
-                                  "\\makecell{Residual\\\\failures} \\\\", rows))
+                                  "\\makecell{Hidden-test\\\\failures} \\\\", rows))
 
 
 def t_samplepass():
@@ -407,12 +407,13 @@ def fig_cascade():
             for sp in ("top", "right"):
                 ax.spines[sp].set_visible(False)
         axs[row, 0].set_ylabel("Failure recall", fontsize=8)
-    fig.supxlabel("Nominal review budget (% of programs)", fontsize=8, y=0.01)
+    for ax in axs[1]:
+        ax.set_xlabel("Budget (% of programs)", fontsize=7.5)
     h, lab = axs[0, 2].get_legend_handles_labels()
     h += [plt.Line2D([], [], color="#555555", lw=1.5), plt.Line2D([], [], color="#555555", lw=1, ls="--")]
     lab += ["cascade", "random budget"]
     fig.legend(h, lab, fontsize=7.5, frameon=False, ncol=5, loc="upper center", bbox_to_anchor=(0.5, 1.0))
-    fig.tight_layout(rect=(0, 0.03, 1, 0.94))
+    fig.tight_layout(rect=(0, 0, 1, 0.94))
     fig.savefig(FIG / "fig_tr_cascade_curves.pdf")
     plt.close(fig)
 

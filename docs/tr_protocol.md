@@ -418,5 +418,4 @@ each with the difference stated. The manuscript is written after the fine-tuned 
   random budget now sends the realized share of programs sent by the gate (weighted to the population on the CodeNet
   sample, recomputed in each bootstrap replicate); the realized share is reported (`budget_realized`). (c) Added
   outputs: `review_evaluable_problems.csv` (problems with both outcomes) and `review_ai_oracle_crosstab.csv`. Contest
-  and cascade results, and the failure-type results over all 341 answers (`contest_stage3.csv`), were rerun with no
-  other change; no model, LLM call or data was added.
+  and cascade results were rerun with no other change; no model, LLM call or data was added.

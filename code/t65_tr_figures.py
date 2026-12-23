@@ -55,7 +55,7 @@ def card(ax, x, y, w, h, title, body, col, tsize=6.6, bsize=5.7, tag=""):
 
 def fig_method():
     from matplotlib.patches import Polygon
-    fig = plt.figure(figsize=(6.85, 3.65))  # drawn smaller than the page width so its text prints larger
+    fig = plt.figure(figsize=(7.16, 3.7))
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(0, 1)
     ax.set_ylim(0, 1)
@@ -81,14 +81,14 @@ def fig_method():
             va="center", fontsize=5.7, linespacing=1.3)
     ax.text(0.2875, 0.465, "keep programs\nthat pass all:\nAOJ 117,478\nAtCoder 111,411\nPCK 2026 529\n"
             "AI answers 287\nPCK 2025 388", ha="center", va="center", fontsize=5.6, linespacing=1.3)
-    ax.text(0.2875, 0.215, "outcome:\nresidual\nfailure", ha="center", va="center", fontsize=5.6,
+    ax.text(0.2875, 0.215, "outcome:\nhidden-test\nfailure", ha="center", va="center", fontsize=5.6,
             linespacing=1.3, style="italic")
     pred = [("Trained predictors", "execution (sample run), structure\n(22 features), history (earlier\n"
              "verdicts); gradient boosting", B),
             ("Fine-tuned code models", "Qwen2.5-Coder-0.5B, code only\nand statement + code; one epoch,\nno tuning", B),
             ("Reference predictors", "online Elo of submitter and\nproblem; hashed code tokens;\nlogistic regression",
              "#777777"),
-            ("Reference LLM reviewers", "gpt-6.2-sol, claude-sonnet-5-6,\nclaude-opus-5-6; 4,000-program\n"
+            ("LLM reviewers (reference)", "gpt-6.2-sol, claude-sonnet-5-6,\nclaude-opus-5-6; 4,000-program\n"
              "CodeNet sample, all contest rows", P)]
     for (t_, b_, c), y in zip(pred, y4):
         card(ax, 0.385, y, 0.200, h4, t_, b_, c)
@@ -99,7 +99,7 @@ def fig_method():
     ev = [("RQ1  unseen problems", "five folds grouped by problem\non each judge", B),
           ("RQ1  unseen judge", "train on one judge,\ntest on the other", B),
           ("RQ2  frozen transfer", "train on both judges; apply\nonce to PCK 2026, AI answers\nand PCK 2025; nothing fitted", O),
-          ("RQ3  review cascade", "riskiest share to a reviewer;\nglobal or within-problem\nbudget", G)]
+          ("RQ3  screening cascade", "riskiest share to a reviewer;\nglobal or within-problem\nbudget", G)]
     for (t_, b_, c), y in zip(ev, y4):
         card(ax, 0.620, y, 0.190, h4, t_, b_, c)
     ax.plot([0.6025, 0.6025], [y4[-1] + h4 / 2, y4[0] + h4 / 2], color=K, lw=0.9)

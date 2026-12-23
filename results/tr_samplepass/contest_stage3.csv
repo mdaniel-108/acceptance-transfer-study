@@ -111,12 +111,12 @@ PCK 2025 submissions,Time Limit Exceeded,"fine-tuned, code only",pooled AUC,297,
 PCK 2025 submissions,Time Limit Exceeded,"fine-tuned, code only",within-problem AUC,297,139.0,13.0,0.2507,0.0608,0.8128
 PCK 2025 submissions,Time Limit Exceeded,"fine-tuned, statement + code",pooled AUC,297,139.0,13.0,0.2934,0.1586,0.8903
 PCK 2025 submissions,Time Limit Exceeded,"fine-tuned, statement + code",within-problem AUC,297,139.0,13.0,0.5253,0.2978,1.0
-"PCK 2026 AI answers, AOJ label",all failures,history predictor,pooled AUC,341,240.0,13.0,0.5691,0.4111,0.7182
-"PCK 2026 AI answers, AOJ label",all failures,history predictor,within-problem AUC,341,240.0,13.0,0.395,0.2449,0.5347
+"PCK 2026 AI answers, AOJ label",all failures,history predictor,pooled AUC,341,240.0,13.0,0.5722,0.4142,0.7201
+"PCK 2026 AI answers, AOJ label",all failures,history predictor,within-problem AUC,341,240.0,13.0,0.4009,0.2485,0.5396
 "PCK 2026 AI answers, AOJ label",all failures,execution + structure,pooled AUC,341,240.0,13.0,0.5311,0.3384,0.7065
 "PCK 2026 AI answers, AOJ label",all failures,execution + structure,within-problem AUC,341,240.0,13.0,0.4062,0.2424,0.5948
-"PCK 2026 AI answers, AOJ label",all failures,history only,pooled AUC,341,240.0,13.0,0.5578,0.4475,0.6538
-"PCK 2026 AI answers, AOJ label",all failures,history only,within-problem AUC,341,240.0,13.0,0.4164,0.2813,0.5139
+"PCK 2026 AI answers, AOJ label",all failures,history only,pooled AUC,341,240.0,13.0,0.562,0.4522,0.6603
+"PCK 2026 AI answers, AOJ label",all failures,history only,within-problem AUC,341,240.0,13.0,0.415,0.2862,0.5203
 "PCK 2026 AI answers, AOJ label",all failures,gpt-6.2-sol,pooled AUC,341,240.0,13.0,0.9614,0.9046,0.9975
 "PCK 2026 AI answers, AOJ label",all failures,gpt-6.2-sol,within-problem AUC,341,240.0,13.0,0.9424,0.8398,0.9974
 "PCK 2026 AI answers, AOJ label",all failures,claude-sonnet-5-6,pooled AUC,341,240.0,13.0,0.9811,0.9397,1.0
@@ -131,12 +131,12 @@ PCK 2025 submissions,Time Limit Exceeded,"fine-tuned, statement + code",within-p
 "PCK 2026 AI answers, AOJ label",all failures,"fine-tuned, statement + code",within-problem AUC,341,240.0,13.0,0.4291,0.2709,0.6317
 "PCK 2026 AI answers, AOJ label",all failures,gpt minus opus,within-problem AUC difference,341,,,-0.0491,-0.1474,-0.0003
 "PCK 2026 AI answers, AOJ label",all failures,sonnet minus opus,within-problem AUC difference,341,,,-0.0167,-0.0513,0.0044
-"PCK 2026 AI answers, AOJ label",Wrong Answer,history predictor,pooled AUC,211,110.0,13.0,0.5668,0.3845,0.7862
-"PCK 2026 AI answers, AOJ label",Wrong Answer,history predictor,within-problem AUC,211,110.0,13.0,0.3927,0.2257,0.5742
+"PCK 2026 AI answers, AOJ label",Wrong Answer,history predictor,pooled AUC,211,110.0,13.0,0.567,0.388,0.7874
+"PCK 2026 AI answers, AOJ label",Wrong Answer,history predictor,within-problem AUC,211,110.0,13.0,0.3973,0.2329,0.5743
 "PCK 2026 AI answers, AOJ label",Wrong Answer,execution + structure,pooled AUC,211,110.0,13.0,0.5887,0.3807,0.8197
 "PCK 2026 AI answers, AOJ label",Wrong Answer,execution + structure,within-problem AUC,211,110.0,13.0,0.4566,0.2504,0.6745
-"PCK 2026 AI answers, AOJ label",Wrong Answer,history only,pooled AUC,211,110.0,13.0,0.5306,0.3959,0.717
-"PCK 2026 AI answers, AOJ label",Wrong Answer,history only,within-problem AUC,211,110.0,13.0,0.4011,0.2378,0.5834
+"PCK 2026 AI answers, AOJ label",Wrong Answer,history only,pooled AUC,211,110.0,13.0,0.5247,0.3862,0.7181
+"PCK 2026 AI answers, AOJ label",Wrong Answer,history only,within-problem AUC,211,110.0,13.0,0.3888,0.2239,0.5897
 "PCK 2026 AI answers, AOJ label",Wrong Answer,gpt-6.2-sol,pooled AUC,211,110.0,13.0,0.9588,0.907,0.9951
 "PCK 2026 AI answers, AOJ label",Wrong Answer,gpt-6.2-sol,within-problem AUC,211,110.0,13.0,0.9188,0.7643,0.9978
 "PCK 2026 AI answers, AOJ label",Wrong Answer,claude-sonnet-5-6,pooled AUC,211,110.0,13.0,0.9821,0.9427,1.0
@@ -149,12 +149,12 @@ PCK 2025 submissions,Time Limit Exceeded,"fine-tuned, statement + code",within-p
 "PCK 2026 AI answers, AOJ label",Wrong Answer,"fine-tuned, code only",within-problem AUC,211,110.0,13.0,0.3843,0.1537,0.603
 "PCK 2026 AI answers, AOJ label",Wrong Answer,"fine-tuned, statement + code",pooled AUC,211,110.0,13.0,0.6346,0.4252,0.7955
 "PCK 2026 AI answers, AOJ label",Wrong Answer,"fine-tuned, statement + code",within-problem AUC,211,110.0,13.0,0.4524,0.2661,0.649
-"PCK 2026 AI answers, AOJ label",Time Limit Exceeded,history predictor,pooled AUC,207,106.0,13.0,0.5899,0.4091,0.7328
-"PCK 2026 AI answers, AOJ label",Time Limit Exceeded,history predictor,within-problem AUC,207,106.0,13.0,0.3965,0.1844,0.6296
+"PCK 2026 AI answers, AOJ label",Time Limit Exceeded,history predictor,pooled AUC,207,106.0,13.0,0.5958,0.4177,0.7353
+"PCK 2026 AI answers, AOJ label",Time Limit Exceeded,history predictor,within-problem AUC,207,106.0,13.0,0.4002,0.1854,0.6372
 "PCK 2026 AI answers, AOJ label",Time Limit Exceeded,execution + structure,pooled AUC,207,106.0,13.0,0.467,0.2577,0.6623
 "PCK 2026 AI answers, AOJ label",Time Limit Exceeded,execution + structure,within-problem AUC,207,106.0,13.0,0.3307,0.1177,0.6026
-"PCK 2026 AI answers, AOJ label",Time Limit Exceeded,history only,pooled AUC,207,106.0,13.0,0.6108,0.4578,0.7271
-"PCK 2026 AI answers, AOJ label",Time Limit Exceeded,history only,within-problem AUC,207,106.0,13.0,0.4218,0.2397,0.5789
+"PCK 2026 AI answers, AOJ label",Time Limit Exceeded,history only,pooled AUC,207,106.0,13.0,0.6242,0.4677,0.7486
+"PCK 2026 AI answers, AOJ label",Time Limit Exceeded,history only,within-problem AUC,207,106.0,13.0,0.4284,0.2465,0.5952
 "PCK 2026 AI answers, AOJ label",Time Limit Exceeded,gpt-6.2-sol,pooled AUC,207,106.0,13.0,0.9646,0.9032,1.0
 "PCK 2026 AI answers, AOJ label",Time Limit Exceeded,gpt-6.2-sol,within-problem AUC,207,106.0,13.0,0.9612,0.8467,1.0
 "PCK 2026 AI answers, AOJ label",Time Limit Exceeded,claude-sonnet-5-6,pooled AUC,207,106.0,13.0,0.9869,0.9506,1.0
@@ -167,12 +167,12 @@ PCK 2025 submissions,Time Limit Exceeded,"fine-tuned, statement + code",within-p
 "PCK 2026 AI answers, AOJ label",Time Limit Exceeded,"fine-tuned, code only",within-problem AUC,207,106.0,13.0,0.3535,0.177,0.5281
 "PCK 2026 AI answers, AOJ label",Time Limit Exceeded,"fine-tuned, statement + code",pooled AUC,207,106.0,13.0,0.4864,0.2818,0.6743
 "PCK 2026 AI answers, AOJ label",Time Limit Exceeded,"fine-tuned, statement + code",within-problem AUC,207,106.0,13.0,0.3749,0.1646,0.6754
-"PCK 2026 AI answers, oracle label",all failures,history predictor,pooled AUC,341,161.0,13.0,0.4584,0.324,0.6483
-"PCK 2026 AI answers, oracle label",all failures,history predictor,within-problem AUC,341,161.0,13.0,0.4304,0.2729,0.5777
+"PCK 2026 AI answers, oracle label",all failures,history predictor,pooled AUC,341,161.0,13.0,0.4573,0.3261,0.6479
+"PCK 2026 AI answers, oracle label",all failures,history predictor,within-problem AUC,341,161.0,13.0,0.4365,0.2802,0.5841
 "PCK 2026 AI answers, oracle label",all failures,execution + structure,pooled AUC,341,161.0,13.0,0.4874,0.3222,0.6418
 "PCK 2026 AI answers, oracle label",all failures,execution + structure,within-problem AUC,341,161.0,13.0,0.4462,0.2778,0.6302
-"PCK 2026 AI answers, oracle label",all failures,history only,pooled AUC,341,161.0,13.0,0.4714,0.3537,0.6266
-"PCK 2026 AI answers, oracle label",all failures,history only,within-problem AUC,341,161.0,13.0,0.4454,0.2915,0.5654
+"PCK 2026 AI answers, oracle label",all failures,history only,pooled AUC,341,161.0,13.0,0.4725,0.3545,0.6377
+"PCK 2026 AI answers, oracle label",all failures,history only,within-problem AUC,341,161.0,13.0,0.463,0.3125,0.588
 "PCK 2026 AI answers, oracle label",all failures,gpt-6.2-sol,pooled AUC,341,161.0,13.0,0.8052,0.7135,0.9595
 "PCK 2026 AI answers, oracle label",all failures,gpt-6.2-sol,within-problem AUC,341,161.0,13.0,0.8229,0.7224,0.9583
 "PCK 2026 AI answers, oracle label",all failures,claude-sonnet-5-6,pooled AUC,341,161.0,13.0,0.9493,0.8884,0.9921
